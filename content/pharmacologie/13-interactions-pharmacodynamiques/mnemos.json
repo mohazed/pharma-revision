@@ -1,0 +1,32 @@
+[
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/mnemo-001",
+    "titre": "Compétitif réversible vs non compétitif",
+    "moyen": "« Compétitif : je perds l'Affinité mais garde le Max ; Non compétitif : je garde l'Affinité mais perds le Max »",
+    "explication": "Compétitif réversible : affinité diminuée (PD2AB < PD2A), Emax conservé, surmontable. Non compétitif : affinité conservée (PD2A = PD2AB), Emax diminué, non surmontable."
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/mnemo-002",
+    "titre": "Site, sites, récepteurs",
+    "moyen": "« Compétitif = 1 site ; Non compétitif = 2 sites ; Fonctionnel = 2 récepteurs »",
+    "explication": "Compétitif : même site dans le récepteur ; non compétitif : 2 sites différents dans le récepteur ; fonctionnel : 2 récepteurs différents (effets opposés)."
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/mnemo-003",
+    "titre": "Synergies et bronchodilatation",
+    "moyen": "« Terbu s'additionne, Théo renforce »",
+    "explication": "Salbutamol + Terbutaline = synergie additive parfaite (même récepteur β2) ; Salbutamol + Théophylline = synergie renforçatrice (inhibition de la phosphodiestérase, mécanisme différent)."
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/mnemo-004",
+    "titre": "Puissance : plus c'est haut, plus c'est fort",
+    "moyen": "« PD2 haut, agoniste costaud ; PA2 haut, antagoniste costaud »",
+    "explication": "PD2 = −Log [DE50] : le plus élevé = agoniste le plus puissant. PA2 = −Log [BA] : le plus élevé = antagoniste le plus puissant."
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/mnemo-005",
+    "titre": "Protocole sur organe isolé",
+    "moyen": "« 30 – 90 – 2 – 2 »",
+    "explication": "Repos initial 30 min ; contact avec la substance 90 s ; 2 lavages ; repos de 1 à 2 min avant de recommencer."
+  }
+]

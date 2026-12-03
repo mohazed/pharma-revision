@@ -1,0 +1,267 @@
+[
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/cas-001",
+    "titre": "Paludisme à P. vivax de retour de voyage",
+    "enonce": "Un homme de 35 ans revient d'une zone d'endémie et présente des accès fébriles violents et rythmés évoquant une fièvre tierce bénigne. Le diagnostic de paludisme à P. vivax est posé.",
+    "questions": [
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-001-q1",
+        "type": "multiple",
+        "enonce": "Quelle(s) espèce(s) donne(nt) ce type de fièvre selon le cours ?",
+        "options": [
+          "P. vivax",
+          "P. ovale",
+          "P. malariae",
+          "P. falciparum",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "La fièvre tierce bénigne est due à P. vivax et P. ovale ; P. malariae donne une fièvre quarte et P. falciparum une fièvre maligne.",
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-001-q2",
+        "type": "multiple",
+        "enonce": "Pour éviter les accès de reviviscence, il faut une molécule active sur :",
+        "options": [
+          "Les formes tissulaires quiescentes",
+          "Les stades hépatiques tardifs",
+          "Uniquement les formes intra-érythrocytaires",
+          "Uniquement les gamétocytes",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "La primaquine détruit les stades hépatiques tardifs et les formes tissulaires quiescentes de P. vivax et P. ovale, ce qui évite les reviviscences.",
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-001-q3",
+        "type": "multiple",
+        "enonce": "Concernant le traitement radical proposé :",
+        "options": [
+          "Primaquine associée à la chloroquine",
+          "Durée de 14 jours",
+          "Chloroquine seule suffisante",
+          "Méfloquine seule suffisante",
+          "Primaquine seule sans schizontocide sanguin"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Traitement radical : primaquine + chloroquine (ou quinine) pendant 14 jours. La chloroquine n'agit pas sur les formes quiescentes et la méfloquine agit uniquement sur les formes intra-érythrocytaires.",
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/cas-002",
+    "titre": "Voyageur à destination d'une zone d'endémie",
+    "enonce": "Une femme de 40 ans doit partir dans une zone d'endémie palustre. Elle consulte pour une chimioprophylaxie ; on lui propose l'association atovaquone–proguanil.",
+    "questions": [
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-002-q1",
+        "type": "multiple",
+        "enonce": "Quand débuter la chimioprophylaxie ?",
+        "options": [
+          "1 à 10 jours avant le départ",
+          "Le jour du retour",
+          "1 à 4 semaines avant le départ",
+          "Uniquement en cas de fièvre",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "La chimioprophylaxie est débutée 1 à 10 jours avant le départ pour être efficace dès le contact avec l'agent pathogène.",
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-002-q2",
+        "type": "multiple",
+        "enonce": "Après la sortie de la zone d'endémie, la chimioprophylaxie :",
+        "options": [
+          "Est poursuivie 1 à 4 semaines",
+          "Est arrêtée immédiatement",
+          "Est poursuivie 14 jours obligatoirement",
+          "Est remplacée par le vaccin",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Elle doit être poursuivie 1 à 4 semaines après la sortie de la zone d'endémie.",
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-002-q3",
+        "type": "multiple",
+        "enonce": "Concernant l'association atovaquone–proguanil :",
+        "options": [
+          "L'association est synergique",
+          "Elle limite le problème des résistances rapides à l'atovaquone",
+          "Le proguanil agit par son métabolite, le cycloguanil",
+          "L'atovaquone agit sur le complexe III mitochondrial",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "explication": "Le Plasmodium développe rapidement des résistances à l'atovaquone (complexe bc1, III), d'où l'association synergique avec le proguanil, prodrogue du cycloguanil (inhibiteur de la DHFR).",
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/cas-003",
+    "titre": "Paludisme chez une femme enceinte",
+    "enonce": "Une femme enceinte de 28 ans présente un paludisme. Le médecin discute de l'utilisation d'un antibiotique antipaludique.",
+    "questions": [
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-003-q1",
+        "type": "multiple",
+        "enonce": "Quel antibiotique est contre-indiqué chez elle ?",
+        "options": [
+          "La doxycycline",
+          "La clindamycine",
+          "L'azithromycine",
+          "Aucune réponse n'est juste",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "La doxycycline est contre-indiquée chez l'enfant et la femme enceinte.",
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-003-q2",
+        "type": "multiple",
+        "enonce": "Antibiotique(s) utilisable(s) comme médicament(s) de secours :",
+        "options": [
+          "Clindamycine",
+          "Azithromycine",
+          "Doxycycline",
+          "Tétracycline",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "La clindamycine et l'azithromycine sont des médicaments de secours utilisables chez l'enfant et la femme enceinte.",
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-003-q3",
+        "type": "multiple",
+        "enonce": "Concernant ces antibiotiques :",
+        "options": [
+          "Ils affectent la synthèse des protéines",
+          "La clindamycine est active contre les formes érythrocytaires",
+          "La clindamycine est un lincosamide",
+          "L'azithromycine est un macrolide",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "explication": "Les antibiotiques antipaludiques affectent la synthèse des protéines ; clindamycine (lincosamide) active sur les formes érythrocytaires ; azithromycine (macrolide).",
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/cas-004",
+    "titre": "Paludisme à P. falciparum chloroquinorésistant",
+    "enonce": "Un enfant de 6 ans vivant en zone de forte transmission présente une fièvre avec convulsions. Un paludisme à P. falciparum résistant à la chloroquine est diagnostiqué.",
+    "questions": [
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-004-q1",
+        "type": "multiple",
+        "enonce": "Le tableau correspond à :",
+        "options": [
+          "Une fièvre maligne",
+          "Un risque de coma hyperthermique",
+          "Une fièvre quarte",
+          "Une fièvre tierce bénigne",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "P. falciparum donne une fièvre maligne : convulsions suivies d'un coma hyperthermique.",
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-004-q2",
+        "type": "multiple",
+        "enonce": "La résistance à la chloroquine s'explique par :",
+        "options": [
+          "Un efflux de chloroquine hors de la vacuole digestive",
+          "Une incapacité à accumuler la chloroquine dans la vacuole",
+          "Une mutation de l'ATPase-Ca2+",
+          "Une inhibition de la DHFR",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "La résistance est liée à une incapacité d'accumuler la chloroquine dans la vacuole digestive, due à un efflux.",
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-004-q3",
+        "type": "multiple",
+        "enonce": "Selon la recommandation de l'OMS de 2002, on privilégie :",
+        "options": [
+          "Une ACT",
+          "Une polythérapie contenant un dérivé d'artémisinine",
+          "Par exemple artésunate–amodiaquine",
+          "Une monothérapie par chloroquine",
+          "Une monothérapie par primaquine"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "L'OMS recommande depuis 2002 les ACT (polythérapies à base de dérivés d'artémisinine, ex. artésunate–amodiaquine ou artésunate–méfloquine) à la place des monothérapies.",
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-therapeutique/10-antipaludiques/cas-004-q4",
+        "type": "multiple",
+        "enonce": "Mesure préventive recommandée par l'OMS depuis octobre 2021 chez l'enfant dans ces zones :",
+        "options": [
+          "Le vaccin RTS,S/AS01",
+          "La primaquine au long cours",
+          "La doxycycline",
+          "Le proguanil seul",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "L'OMS recommande le vaccin RTS,S/AS01 chez l'enfant dans les zones à transmission modérée à forte de P. falciparum.",
+        "origine": "genere"
+      }
+    ]
+  }
+]

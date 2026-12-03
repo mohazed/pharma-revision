@@ -1,0 +1,185 @@
+[
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/tableau-001",
+    "titre": "Classification chimique des antipaludiques",
+    "colonnes": [
+      "Classe",
+      "Molécules",
+      "Cible / mécanisme"
+    ],
+    "lignes": [
+      [
+        "4-aminoquinoléines",
+        "Chloroquine, amodiaquine, pipéraquine",
+        "Vacuole digestive : inhibition hème → hémozoïne"
+      ],
+      [
+        "Arylamino-alcools (4-quinoléinylméthanol)",
+        "Méfloquine",
+        "Identique à la chloroquine (détoxification de l'hème)"
+      ],
+      [
+        "8-aminoquinoléines",
+        "Primaquine, tafénoquine",
+        "Formes hépatiques tardives, formes quiescentes, gamétocytes"
+      ],
+      [
+        "Biguanides",
+        "Proguanil (→ cycloguanil)",
+        "Inhibition de la DHFR (antifolinique)"
+      ],
+      [
+        "Hydroxynaphtoquinone",
+        "Atovaquone",
+        "Complexe cytochrome bc1 (III) mitochondrial"
+      ],
+      [
+        "Antibiotiques",
+        "Doxycycline, tétracycline, clindamycine, azithromycine",
+        "Synthèse des protéines"
+      ],
+      [
+        "Dérivés de l'artémisinine",
+        "Artémisinine, artéméther, artésunate",
+        "ATPase-Ca2+ du parasite (groupe peroxyde)"
+      ]
+    ]
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/tableau-002",
+    "titre": "Historique des antipaludiques",
+    "colonnes": [
+      "Date",
+      "Événement"
+    ],
+    "lignes": [
+      [
+        "1630",
+        "Guérison par la poudre de quinquina (médecin péruvien)"
+      ],
+      [
+        "1820",
+        "Isolement de la quinine (Pelletier et Caventou)"
+      ],
+      [
+        "1880",
+        "Découverte du parasite en Algérie (Laveran)"
+      ],
+      [
+        "1928",
+        "Pamaquine (Schuleman et al.)"
+      ],
+      [
+        "1939",
+        "Chloroquine, antipaludique de premier choix"
+      ],
+      [
+        "1941",
+        "Préparation industrielle de la chloroquine (États-Unis)"
+      ],
+      [
+        "1944",
+        "Proguanil (Curd et al.)"
+      ],
+      [
+        "1946",
+        "Primaquine"
+      ],
+      [
+        "2002",
+        "Recommandation de l'OMS sur les ACT"
+      ],
+      [
+        "2021 (octobre)",
+        "Recommandation du vaccin RTS,S/AS01"
+      ]
+    ]
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/tableau-003",
+    "titre": "Espèces plasmodiales et clinique",
+    "colonnes": [
+      "Espèce",
+      "Tableau clinique"
+    ],
+    "lignes": [
+      [
+        "P. vivax",
+        "Fièvre tierce bénigne"
+      ],
+      [
+        "P. ovale",
+        "Fièvre tierce bénigne"
+      ],
+      [
+        "P. malariae",
+        "Fièvre quarte"
+      ],
+      [
+        "P. falciparum",
+        "Fièvre maligne : convulsions puis coma hyperthermique"
+      ]
+    ]
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/carte-001",
+    "type": "carte",
+    "titre": "Les antipaludiques",
+    "racine": {
+      "label": "Antipaludiques",
+      "enfants": [
+        {
+          "label": "Quinoléines",
+          "enfants": [
+            {
+              "label": "4-aminoquinoléines : chloroquine, amodiaquine, pipéraquine",
+              "enfants": []
+            },
+            {
+              "label": "Arylamino-alcools : méfloquine",
+              "enfants": []
+            },
+            {
+              "label": "8-aminoquinoléines : primaquine, tafénoquine",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Antifoliniques : proguanil → cycloguanil (DHFR)",
+          "enfants": []
+        },
+        {
+          "label": "Hydroxynaphtoquinone : atovaquone (complexe III)",
+          "enfants": []
+        },
+        {
+          "label": "Antibiotiques : cyclines, clindamycine, azithromycine",
+          "enfants": []
+        },
+        {
+          "label": "Artémisinine et dérivés (ATPase-Ca2+)",
+          "enfants": [
+            {
+              "label": "ACT : artésunate–amodiaquine, artésunate–méfloquine",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Prévention",
+          "enfants": [
+            {
+              "label": "Chimioprophylaxie : 1–10 j avant, 1–4 sem après",
+              "enfants": []
+            },
+            {
+              "label": "Vaccin RTS,S/AS01",
+              "enfants": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

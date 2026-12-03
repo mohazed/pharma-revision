@@ -1,0 +1,78 @@
+{
+  "id": "chimie-analytique/08-applications-chromatographie/fiche-001",
+  "titre": "Applications de la chromatographie",
+  "sections": [
+    {
+      "titre": "Analyse qualitative",
+      "points": [
+        "Détermination des **grandeurs de rétention** (temps, volume ou distance de rétention) fournies par les détecteurs.",
+        "Permet l'**identification** des substances et de mettre en évidence leur **présence ou absence** dans un mélange."
+      ]
+    },
+    {
+      "titre": "Analyse quantitative",
+      "points": [
+        "Surclasse largement le qualitatif, grâce à sa **fiabilité** et sa **précision**.",
+        "Basée sur la **reproductibilité des séparations** et la relation **masse injectée / aire du pic** (ou hauteur si le pic est étroit).",
+        "Comparaison de l'aire du pic de la substance avec celle d'une **substance étalon**.",
+        "Détecteurs le plus souvent **différentiels** ; relation de base **m = K × A** (K : coefficient de proportionnalité ou **facteur de réponse**)."
+      ]
+    },
+    {
+      "titre": "Mesure de l'aire du pic",
+      "points": [
+        "Aire (ou hauteur pour un pic étroit) **proportionnelle à la concentration** du composé.",
+        "Manuelle : **triangulation** (hauteur et largeur du pic) — très peu utilisée actuellement.",
+        "Automatique : **intégrateurs électroniques** ; aujourd'hui **logiciels de chromatographie** (pilotage, acquisition, analyse, quantification, rapport d'analyse)."
+      ]
+    },
+    {
+      "titre": "Étalonnage externe",
+      "points": [
+        "Étalon de concentration connue analysé **séparément** de l'échantillon, conditions **strictement identiques** (même volume, même K).",
+        "Comparaison de deux chromatogrammes successifs : **Céch = Créf × Aéch / Aréf**.",
+        "Précision améliorée par une **courbe d'étalonnage** (volumes égaux d'une série de solutions étalons).",
+        "Exige une **excellente reproductibilité des volumes injectés** et l'**invariance des conditions** ; erreurs réduites par la **vanne à boucle d'échantillonnage** et l'**injecteur automatique**."
+      ]
+    },
+    {
+      "titre": "Étalonnage interne",
+      "points": [
+        "Étalon interne : substance **non présente dans l'échantillon**, introduite à **concentration connue** dans l'échantillon.",
+        "Critères : **pur**, proche chimiquement et physiquement (**volatilité, polarité**) ; **inerte** vis-à-vis de la phase mobile et des composés ; **pic bien séparé** ; propriétés voisines vis-à-vis de la **détection**.",
+        "À introduire de préférence **dès le début du traitement** (extraction, concentration, dérivés) : témoin de leur bonne réalisation.",
+        "**Céch = K × CE × Aéch / AE** avec **K = Kéch / KE** (déterminés par un chromatogramme d'étalonnage) ; ou par courbe d'étalonnage.",
+        "Méthode **générale**, **meilleure précision**, erreurs d'injection et variations minimisées ; exige le **bon choix de l'étalon**."
+      ]
+    },
+    {
+      "titre": "Normalisation interne",
+      "points": [
+        "Détermine la **proportion de tous les constituants** d'un mélange.",
+        "Réservée aux mélanges dont **tous les solutés sont élués et détectés**, pics bien séparés.",
+        "Proche de l'étalon interne, mais on **choisit un des composés du mélange** comme étalon."
+      ]
+    },
+    {
+      "titre": "Ajouts dosés",
+      "points": [
+        "Dosage des **traces** en augmentant le signal de réponse.",
+        "Ajout de la **substance à doser elle-même**, en quantités **croissantes et exactement connues** ; seule l'aire du **pic à analyser** augmente.",
+        "Nécessite le **produit étalon pur en quantité suffisante** et une **grande reproductibilité d'injection**."
+      ]
+    }
+  ],
+  "aRetenir": [
+    "Qualitatif = grandeurs de rétention ; quantitatif = aire du pic.",
+    "m = K × A : toutes les méthodes de dosage en découlent.",
+    "Externe : Céch = Créf × Aéch / Aréf ; interne : Céch = K × CE × Aéch / AE.",
+    "L'étalonnage interne est la méthode générale la plus précise."
+  ],
+  "pieges": [
+    "K de m = K × A est le **facteur de réponse**, pas le facteur de rétention.",
+    "Étalon interne : **absent** de l'échantillon ; normalisation interne : un composé **du mélange** ; ajouts dosés : la **substance à doser elle-même**.",
+    "Courbe d'étalonnage externe : **volumes égaux** de solutions étalons différentes, pas des volumes croissants.",
+    "Ajouts dosés : quantités **croissantes** ; seul le pic à analyser augmente.",
+    "Étalonnage interne : K = Kéch / KE (et non KE / Kéch)."
+  ]
+}

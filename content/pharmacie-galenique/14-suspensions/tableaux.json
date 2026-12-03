@@ -1,0 +1,217 @@
+[
+  {
+    "id": "pharmacie-galenique/14-suspensions/tableau-001",
+    "titre": "Sédiment floculé et sédiment défloculé",
+    "colonnes": [
+      "Caractéristique",
+      "Sédiment floculé",
+      "Sédiment défloculé"
+    ],
+    "lignes": [
+      [
+        "Forces de répulsion",
+        "Faibles (+ floculant)",
+        "Prédominent"
+      ],
+      [
+        "Vitesse de sédimentation",
+        "Rapide",
+        "Lente"
+      ],
+      [
+        "Liquide surnageant",
+        "Clair",
+        "Opalescent"
+      ],
+      [
+        "Sédiment",
+        "Volumineux, poreux, facile à redisperser",
+        "Compact, difficile à redisperser"
+      ],
+      [
+        "Phénomène",
+        "Flocons",
+        "Caking (prise en gâteau)"
+      ],
+      [
+        "Potentiel zêta",
+        "ζ = 0 : état floculé optimal",
+        "|ζ| élevé : électrorépulsion"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/tableau-002",
+    "titre": "Instabilités des suspensions",
+    "colonnes": [
+      "Instabilité",
+      "Cause",
+      "Conséquences / correction"
+    ],
+    "lignes": [
+      [
+        "Croissance de cristaux",
+        "Très légère solubilité des particules dans le liquide dispersant (suspensions cristallines)",
+        "Gros cristaux, changement des propriétés physiques et thérapeutiques, polymorphisme"
+      ],
+      [
+        "Flottation",
+        "Mauvais mouillage (nul ou imparfait), ex. PA hydrophobe dans l'eau",
+        "Mouillant (surfactifs, polymères hydrophiles) : ↓ tension superficielle, ↓ θ"
+      ],
+      [
+        "Sédimentation",
+        "Différence de densité entre les phases + gravité",
+        "↓ taille, ↓ différence de densité, ↑ viscosité ; floculation"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/tableau-003",
+    "titre": "Carbonate de calcium léger et lourd",
+    "colonnes": [
+      "",
+      "Sel léger",
+      "Sel lourd"
+    ],
+    "lignes": [
+      [
+        "Composition",
+        "CaCO3",
+        "CaCO3"
+      ],
+      [
+        "Densité",
+        "< 0,7 g/mL",
+        "[0,7 – 1,3] g/mL"
+      ],
+      [
+        "Mode de préparation",
+        "Précipitation",
+        "Broyage"
+      ],
+      [
+        "Exemples",
+        "Suspensions et comprimés antiacides",
+        "Gélules 1,25 g (officinale), comprimé (Calcidose)"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/tableau-004",
+    "titre": "Mécanismes de floculation",
+    "colonnes": [
+      "Agent",
+      "Mécanisme"
+    ],
+    "lignes": [
+      [
+        "Électrolytes (méthode de Martin)",
+        "Charge opposée aux particules, quantité optimale → ζ = 0"
+      ],
+      [
+        "Tensioactifs ioniques",
+        "Comme les électrolytes : ↓ potentiel zêta, coagulation"
+      ],
+      [
+        "Tensioactifs non ioniques",
+        "Encombrement (stabilisation) stérique"
+      ],
+      [
+        "Polymères hydrophiles",
+        "Ponts d'ancrage, encombrement stérique, ↑ viscosité du véhicule"
+      ],
+      [
+        "Liquides (eau)",
+        "Particules hydrophiles en milieu hydrophobe : pont liquide, ↑ importante de la viscosité"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/carte",
+    "type": "carte",
+    "titre": "Suspensions pharmaceutiques",
+    "racine": {
+      "label": "Suspensions",
+      "enfants": [
+        {
+          "label": "Définition",
+          "enfants": [
+            {
+              "label": "Solide dispersé insoluble",
+              "enfants": []
+            },
+            {
+              "label": "Structurée / floculée",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Instabilités",
+          "enfants": [
+            {
+              "label": "Croissance de cristaux",
+              "enfants": []
+            },
+            {
+              "label": "Flottation",
+              "enfants": []
+            },
+            {
+              "label": "Sédimentation (Stokes)",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Formulation",
+          "enfants": [
+            {
+              "label": "Floculation (Martin, ζ)",
+              "enfants": []
+            },
+            {
+              "label": "Augmentation de la viscosité",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Préparation",
+          "enfants": [
+            {
+              "label": "Chimique (précipitation)",
+              "enfants": []
+            },
+            {
+              "label": "Physique (dispersion, microbroyage)",
+              "enfants": []
+            },
+            {
+              "label": "Désaération",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Contrôles",
+          "enfants": [
+            {
+              "label": "Granulométrie, viscosité, pH",
+              "enfants": []
+            },
+            {
+              "label": "Stabilité physique (Hu/H0)",
+              "enfants": []
+            },
+            {
+              "label": "Potentiel zêta, dosage du PA",
+              "enfants": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

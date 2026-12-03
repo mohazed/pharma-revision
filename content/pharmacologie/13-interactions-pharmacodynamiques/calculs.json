@@ -1,0 +1,131 @@
+[
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/calc-001",
+    "titre": "Affinité d'un agoniste (PD2)",
+    "enonce": "La DE50 d'un agoniste vaut {m} × 10^-{e} mol/L. Calculez son affinité PD2.",
+    "variables": {
+      "m": {
+        "min": 1,
+        "max": 9,
+        "pas": 1,
+        "unite": ""
+      },
+      "e": {
+        "min": 5,
+        "max": 9,
+        "pas": 1,
+        "unite": ""
+      }
+    },
+    "formule": "-Math.log10(m * Math.pow(10, -e))",
+    "unite": "",
+    "decimales": 2,
+    "etapes": [
+      "PD2 = −Log [DE50]",
+      "PD2 = −Log ({m} × 10^-{e}) = {e} − Log {m}"
+    ],
+    "rappel": "Affinité = PD2 = −Log [DE50] ; plus le PD2 est important, plus le médicament est puissant."
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/calc-002",
+    "titre": "PA2 d'un antagoniste à partir de BA",
+    "enonce": "La concentration d'antagoniste qui provoque un déplacement égal à 2 de la DE50 de l'agoniste (BA) vaut {m} × 10^-{e} mol/L. Calculez le PA2.",
+    "variables": {
+      "m": {
+        "min": 1,
+        "max": 9,
+        "pas": 1,
+        "unite": ""
+      },
+      "e": {
+        "min": 6,
+        "max": 10,
+        "pas": 1,
+        "unite": ""
+      }
+    },
+    "formule": "-Math.log10(m * Math.pow(10, -e))",
+    "unite": "",
+    "decimales": 2,
+    "etapes": [
+      "PA2 = −Log [BA]",
+      "PA2 = −Log ({m} × 10^-{e}) = {e} − Log {m}"
+    ],
+    "rappel": "PA2 = −Log [BA] ; l'antagoniste ayant le PA2 le plus élevé est le plus puissant."
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/calc-003",
+    "titre": "PA2 à partir de PAx et du déplacement x",
+    "enonce": "Une concentration Bx d'antagoniste déplace la DE50 de l'agoniste d'un facteur x = {x}. Le PAx correspondant vaut {pax}. Calculez le PA2.",
+    "variables": {
+      "x": {
+        "min": 3,
+        "max": 30,
+        "pas": 1,
+        "unite": ""
+      },
+      "pax": {
+        "min": 5,
+        "max": 9,
+        "pas": 0.1,
+        "unite": ""
+      }
+    },
+    "formule": "pax + Math.log10(x - 1)",
+    "unite": "",
+    "decimales": 2,
+    "etapes": [
+      "PA2 = PAx + log (x − 1)",
+      "PA2 = {pax} + log ({x} − 1)"
+    ],
+    "rappel": "PA2 = PAx + log (x – 1), avec PAx = −Log [Bx]."
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/calc-004",
+    "titre": "Rapport de déplacement x",
+    "enonce": "En présence d'un antagoniste compétitif réversible, la DE50 d'un agoniste passe de {a} µmol/L (A) à {ap} µmol/L (A'). Calculez le rapport de déplacement x.",
+    "variables": {
+      "a": {
+        "min": 1,
+        "max": 10,
+        "pas": 0.5,
+        "unite": "µmol/L"
+      },
+      "ap": {
+        "min": 20,
+        "max": 200,
+        "pas": 5,
+        "unite": "µmol/L"
+      }
+    },
+    "formule": "ap / a",
+    "unite": "",
+    "decimales": 2,
+    "etapes": [
+      "x = [A'] / [A]",
+      "x = {ap} / {a}"
+    ],
+    "rappel": "Dans l'antagonisme compétitif réversible, la courbe est déplacée : x = [A'] / [A]."
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/calc-005",
+    "titre": "Activité intrinsèque α",
+    "enonce": "Un agoniste produit un effet maximal EM = {em} % alors que l'effet maximal indépassable du système (Emax) vaut 100 %. Calculez α.",
+    "variables": {
+      "em": {
+        "min": 10,
+        "max": 100,
+        "pas": 5,
+        "unite": "%"
+      }
+    },
+    "formule": "em / 100",
+    "unite": "",
+    "decimales": 2,
+    "etapes": [
+      "α = EM / Emax",
+      "α = {em} / 100 ; α = 1 : agoniste parfait ; 0 < α < 1 : agoniste partiel"
+    ],
+    "rappel": "α = EM / Emax ; α = 1 agoniste parfait, 0 < α < 1 agoniste partiel, α = 0 antagoniste."
+  }
+]

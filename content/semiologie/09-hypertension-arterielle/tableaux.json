@@ -1,0 +1,265 @@
+[
+  {
+    "id": "semiologie/09-hypertension-arterielle/tableau-001",
+    "titre": "Seuils de définition de l'HTA (ESH 2023)",
+    "colonnes": [
+      "Pression artérielle",
+      "Systolique (mmHg)",
+      "Liaison",
+      "Diastolique (mmHg)"
+    ],
+    "lignes": [
+      [
+        "Consultation : optimale",
+        "< 120",
+        "et/ou",
+        "< 80"
+      ],
+      [
+        "Consultation : normale",
+        "120–129",
+        "et/ou",
+        "81–84"
+      ],
+      [
+        "Consultation : normale haute",
+        "130–139",
+        "et/ou",
+        "85–89"
+      ],
+      [
+        "Consultation : HTA grade I",
+        "140–159",
+        "et/ou",
+        "90–99"
+      ],
+      [
+        "Consultation : HTA grade II",
+        "160–179",
+        "et/ou",
+        "100–109"
+      ],
+      [
+        "Consultation : HTA grade III",
+        "≥ 180",
+        "et/ou",
+        "≥ 110"
+      ],
+      [
+        "Ambulatoire : HTA diurne (AMT/MAPA)",
+        "≥ 135",
+        "et/ou",
+        "≥ 85"
+      ],
+      [
+        "Ambulatoire : HTA nocturne (AMT/MAPA)",
+        "≥ 120",
+        "et/ou",
+        "≥ 70"
+      ],
+      [
+        "Ambulatoire : HTA sur 24 h (MAPA)",
+        "≥ 130",
+        "et/ou",
+        "≥ 80"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/09-hypertension-arterielle/tableau-002",
+    "titre": "Techniques de mesure de la PA",
+    "colonnes": [
+      "Technique",
+      "Modalités",
+      "Valeur retenue / intérêt"
+    ],
+    "lignes": [
+      [
+        "Cabinet (auscultatoire ou oscillométrique)",
+        "3 mesures (2 si normales) à 1 min ; ≥ 2 mesures à 2 visites pour le diagnostic",
+        "Moyenne des 2 dernières ; méthode de référence ; effet blouse blanche, ne détecte pas l'HTA masquée"
+      ],
+      [
+        "Automesure (confirmation)",
+        "4 à 7 jours ; 2 mesures matin et soir ; 1er jour exclu",
+        "Moyenne de toutes les prises"
+      ],
+      [
+        "Automesure (suivi)",
+        "3 jours ; matin et soir, avant la prise du médicament",
+        "Moyenne de toutes les prises"
+      ],
+      [
+        "MAPA",
+        "Mesures toutes les 20 à 30 min jour et nuit ; formulaire d'activités",
+        "Moyennes diurne, nocturne, 24 h ; détecte blouse blanche et HTA masquée"
+      ],
+      [
+        "Pharmacie",
+        "Dispositif à 3 mesures automatiques ; entretien annuel",
+        "Moyenne ≥ 135/85 = HTA non contrôlée ; pas d'effet blouse blanche"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/09-hypertension-arterielle/tableau-003",
+    "titre": "HTA essentielle et HTA secondaire",
+    "colonnes": [
+      "",
+      "HTA essentielle",
+      "HTA secondaire"
+    ],
+    "lignes": [
+      [
+        "Fréquence",
+        "95 % des cas",
+        "5 % des cas"
+      ],
+      [
+        "Étiologie",
+        "Aucune",
+        "Étiologie spécifique"
+      ],
+      [
+        "Éléments / causes",
+        "Facteurs génétiques et/ou acquis ; > 40 ans ; prise de poids ; sédentarité",
+        "Médicaments (AINS, amphétamines, sympathomimétiques, contraceptifs oraux) ; toxiques ; causes rénales, surrénaliennes, thyroïdiennes ou parathyroïdiennes ; coarctation de l'aorte, sténose de l'artère rénale"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/09-hypertension-arterielle/tableau-004",
+    "titre": "Évaluation du risque cardiovasculaire (ESH 2018)",
+    "colonnes": [
+      "Stade / autres FDRCV",
+      "Normale haute",
+      "Grade 1",
+      "Grade 2",
+      "Grade 3"
+    ],
+    "lignes": [
+      [
+        "Stade 1 : pas d'autre FDRCV",
+        "RCV bas",
+        "RCV bas",
+        "RCV modéré",
+        "RCV haut"
+      ],
+      [
+        "Stade 1 : 1 ou 2 FDRCV",
+        "RCV bas",
+        "RCV modéré",
+        "RCV modéré/haut",
+        "RCV haut"
+      ],
+      [
+        "Stade 1 : ≥ 3 FDRCV",
+        "RCV bas/modéré",
+        "RCV modéré/haut",
+        "RCV haut",
+        "RCV haut"
+      ],
+      [
+        "Stade 2 : AOC, néphropathie chronique stade 3 ou diabète sans AOC",
+        "RCV modéré/haut",
+        "RCV haut",
+        "RCV haut",
+        "RCV haut/très haut"
+      ],
+      [
+        "Stade 3 : MCV établie, néphropathie chronique grade ≥ 4 ou diabète avec AOC",
+        "RCV très haut",
+        "RCV très haut",
+        "RCV très haut",
+        "RCV très haut"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/09-hypertension-arterielle/carte",
+    "type": "carte",
+    "titre": "Sémiologie de l'HTA",
+    "racine": {
+      "label": "HTA",
+      "enfants": [
+        {
+          "label": "Mesure",
+          "enfants": [
+            {
+              "label": "Cabinet : auscultatoire, oscillométrique",
+              "enfants": []
+            },
+            {
+              "label": "Ambulatoire : automesure, MAPA",
+              "enfants": []
+            },
+            {
+              "label": "Pharmacie",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Clinique",
+          "enfants": [
+            {
+              "label": "Circonstances de découverte",
+              "enfants": []
+            },
+            {
+              "label": "Interrogatoire : facteurs de risque",
+              "enfants": []
+            },
+            {
+              "label": "Examen physique",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Retentissement",
+          "enfants": [
+            {
+              "label": "Œil, cœur, rein, vaisseaux",
+              "enfants": []
+            },
+            {
+              "label": "Risque cardiovasculaire (ESH 2018)",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Étiologies",
+          "enfants": [
+            {
+              "label": "Essentielle 95 %",
+              "enfants": []
+            },
+            {
+              "label": "Secondaire 5 %",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Prise en charge",
+          "enfants": [
+            {
+              "label": "Hygiéno-diététique",
+              "enfants": []
+            },
+            {
+              "label": "Médicaments, objectif < 130/80",
+              "enfants": []
+            },
+            {
+              "label": "Rôle du pharmacien",
+              "enfants": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

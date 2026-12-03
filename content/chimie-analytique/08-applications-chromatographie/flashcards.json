@@ -1,0 +1,278 @@
+[
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-001",
+    "recto": "Sur quoi repose l'analyse qualitative en chromatographie ?",
+    "verso": "Sur la détermination des grandeurs de rétention (temps, volume ou distance de rétention) fournies par les détecteurs.",
+    "tags": [
+      "analyse qualitative"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-002",
+    "recto": "Que permet l'analyse qualitative en chromatographie ?",
+    "verso": "Identifier les substances à partir des grandeurs de rétention ; mettre en évidence la présence ou l'absence de substances dans un mélange.",
+    "tags": [
+      "analyse qualitative"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-003",
+    "recto": "À quoi est dû le développement de la chromatographie quantitative ?",
+    "verso": "Essentiellement à sa fiabilité et sa précision (elle surclasse largement les applications qualitatives).",
+    "tags": [
+      "analyse quantitative"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-004",
+    "recto": "Sur quoi est basée la chromatographie quantitative ?",
+    "verso": "Sur la reproductibilité des séparations et la relation entre la masse du composé injecté et l'aire du pic (ou la hauteur si le pic est étroit).",
+    "tags": [
+      "analyse quantitative"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-005",
+    "recto": "Quand peut-on utiliser la hauteur du pic au lieu de l'aire ?",
+    "verso": "Lorsque le pic est étroit.",
+    "tags": [
+      "analyse quantitative"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-006",
+    "recto": "Relation de base de l'analyse quantitative",
+    "verso": "m = K × A (m : quantité ayant traversé la colonne ; A : aire du pic ; K : facteur de réponse).",
+    "tags": [
+      "relation de base"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-007",
+    "recto": "Que représente K dans m = K × A ?",
+    "verso": "Le coefficient de proportionnalité ou facteur de réponse.",
+    "tags": [
+      "facteur de réponse"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-008",
+    "recto": "Type de la plupart des détecteurs utilisés en chromatographie analytique",
+    "verso": "Des détecteurs différentiels.",
+    "tags": [
+      "détecteur"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-009",
+    "recto": "L'aire d'un pic est proportionnelle à…",
+    "verso": "La concentration (c) du composé donnant le pic.",
+    "tags": [
+      "mesure de l'aire"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-010",
+    "recto": "Méthode manuelle de mesure de l'aire d'un pic",
+    "verso": "La triangulation, utilisant la hauteur et la largeur du pic.",
+    "tags": [
+      "triangulation"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-011",
+    "recto": "Pourquoi les méthodes manuelles sont-elles très peu utilisées ?",
+    "verso": "Les appareils modernes sont équipés d'intégrateurs électroniques qui fournissent des mesures précises des aires.",
+    "tags": [
+      "intégrateur"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-012",
+    "recto": "Rôles des logiciels de chromatographie",
+    "verso": "Pilotage du chromatographe, acquisition des chromatogrammes, analyse des données, quantification et rapport d'analyse selon une méthode préprogrammée.",
+    "tags": [
+      "logiciels"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-013",
+    "recto": "Sur quelle relation reposent toutes les méthodes de détermination des concentrations ?",
+    "verso": "La relation de proportionnalité m = K.A.",
+    "tags": [
+      "méthodes quantitatives"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-014",
+    "recto": "Les quatre méthodes de détermination des concentrations du cours",
+    "verso": "Étalonnage externe, étalonnage interne, normalisation interne, ajouts dosés.",
+    "tags": [
+      "méthodes quantitatives"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-015",
+    "recto": "Principe de l'étalonnage externe",
+    "verso": "Une solution étalon de concentration connue est analysée séparément de l'échantillon, dans des conditions strictement identiques ; on compare les deux chromatogrammes.",
+    "tags": [
+      "étalonnage externe"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-016",
+    "recto": "Formule de l'étalonnage externe",
+    "verso": "Céch = Créf × Aéch / Aréf.",
+    "tags": [
+      "étalonnage externe",
+      "formule"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-017",
+    "recto": "Étalonnage externe : deux conditions de la remarque 1",
+    "verso": "Même volume injecté et même facteur K.",
+    "tags": [
+      "étalonnage externe"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-018",
+    "recto": "Comment améliorer la précision de l'étalonnage externe ?",
+    "verso": "Tracer une courbe d'étalonnage en injectant des volumes égaux d'une série de solutions étalons, puis lire Céch sur la droite.",
+    "tags": [
+      "étalonnage externe",
+      "courbe d'étalonnage"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-019",
+    "recto": "Exigences de l'étalonnage externe",
+    "verso": "Excellente reproductibilité des volumes injectés et invariance des conditions chromatographiques pendant les deux étapes.",
+    "tags": [
+      "étalonnage externe"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-020",
+    "recto": "Comment ont été réduites les erreurs sur le volume injecté ?",
+    "verso": "Grâce à la vanne à boucle d'échantillonnage et à l'injecteur automatique.",
+    "tags": [
+      "injection"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-021",
+    "recto": "Définition de l'étalon interne",
+    "verso": "Composé de référence, substance non présente dans l'échantillon, introduit à une concentration connue dans l'échantillon.",
+    "tags": [
+      "étalonnage interne"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-022",
+    "recto": "Quatre critères de choix de l'étalon interne",
+    "verso": "Pur et proche chimiquement/physiquement (volatilité, polarité) ; inerte vis-à-vis de la phase mobile et des composés ; pic bien séparé ; propriétés voisines vis-à-vis de la détection.",
+    "tags": [
+      "étalonnage interne",
+      "critères"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-023",
+    "recto": "Pourquoi introduire l'étalon interne dès le début du traitement ?",
+    "verso": "Il devient le témoin de la bonne réalisation des étapes (extraction, concentration, formation des dérivés).",
+    "tags": [
+      "étalonnage interne"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-024",
+    "recto": "Formule de l'étalonnage interne",
+    "verso": "Céch = CE × (Kéch / KE) × (Aéch / AE), soit Céch = K × CE × Aéch / AE avec K = Kéch / KE.",
+    "tags": [
+      "étalonnage interne",
+      "formule"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-025",
+    "recto": "Comment sont déterminés KE et Kéch ?",
+    "verso": "À l'aide d'un chromatogramme d'étalonnage.",
+    "tags": [
+      "étalonnage interne"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-026",
+    "recto": "Avantages de l'étalonnage interne",
+    "verso": "Méthode générale, meilleure précision ; erreurs d'injection et variations des conditions chromatographiques minimisées.",
+    "tags": [
+      "étalonnage interne"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-027",
+    "recto": "Inconvénient de l'étalonnage interne",
+    "verso": "Il exige la recherche et le bon choix de l'étalon interne.",
+    "tags": [
+      "étalonnage interne"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-028",
+    "recto": "Définition de la normalisation interne",
+    "verso": "Méthode déterminant la proportion de tous les constituants d'un mélange donné.",
+    "tags": [
+      "normalisation interne"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-029",
+    "recto": "Condition d'application de la normalisation interne",
+    "verso": "Tous les solutés doivent être élués et détectés, sous forme de pics bien séparés.",
+    "tags": [
+      "normalisation interne"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-030",
+    "recto": "Différence entre normalisation interne et étalonnage interne",
+    "verso": "En normalisation interne, on n'ajoute pas d'étalon : on choisit un des composés du mélange comme étalon interne.",
+    "tags": [
+      "normalisation interne"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-031",
+    "recto": "Définition de la méthode des ajouts dosés",
+    "verso": "Dosage des traces (concentration très faible) d'un produit en augmentant le signal de réponse par des ajouts dosés.",
+    "tags": [
+      "ajouts dosés"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-032",
+    "recto": "Ajouts dosés : nature de l'étalon ajouté",
+    "verso": "La substance à doser elle-même, en quantités croissantes et exactement connues.",
+    "tags": [
+      "ajouts dosés"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-033",
+    "recto": "Ajouts dosés : que montre le deuxième chromatogramme ?",
+    "verso": "L'accroissement de l'aire du pic à analyser uniquement.",
+    "tags": [
+      "ajouts dosés"
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/flashcard-034",
+    "recto": "Exigences de la méthode des ajouts dosés",
+    "verso": "Produit étalon pur en quantité suffisante pour répéter l'injection ; grande reproductibilité d'injection.",
+    "tags": [
+      "ajouts dosés"
+    ]
+  }
+]

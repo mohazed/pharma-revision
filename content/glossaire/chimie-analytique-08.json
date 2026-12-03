@@ -1,0 +1,67 @@
+[
+  {
+    "terme": "Analyse qualitative (chromatographie)",
+    "definition": "Identification des substances et mise en évidence de leur présence ou absence à partir des grandeurs de rétention (temps, volume ou distance).",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Analyse quantitative (chromatographie)",
+    "definition": "Détermination de la quantité d'un composé à partir de l'aire (ou de la hauteur) de son pic, comparée à celle d'une substance étalon.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Facteur de réponse",
+    "definition": "Coefficient de proportionnalité K de la relation m = K × A reliant la quantité de substance ayant traversé la colonne à l'aire de son pic.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Détecteur différentiel",
+    "definition": "Type de la plupart des détecteurs utilisés en analyse chromatographique ; l'aire des pics est liée à la quantité de soluté.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Triangulation",
+    "definition": "Méthode manuelle de mesure de l'aire d'un pic utilisant sa hauteur et sa largeur ; très peu utilisée actuellement.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Intégrateur électronique",
+    "definition": "Dispositif équipant les appareils modernes et fournissant des mesures précises des aires des pics.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Étalonnage externe",
+    "definition": "Méthode de dosage comparant le chromatogramme d'une solution de référence, analysée séparément dans des conditions identiques, à celui de l'échantillon : Céch = Créf × Aéch / Aréf.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Courbe d'étalonnage",
+    "definition": "Droite obtenue en injectant des volumes égaux d'une série de solutions étalons, permettant de déduire la concentration de l'échantillon.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Étalon interne",
+    "definition": "Substance non présente dans l'échantillon, introduite à concentration connue dans celui-ci, servant de référence pour le dosage.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Étalonnage interne",
+    "definition": "Méthode générale de dosage comparant l'aire du pic du produit à celle d'un étalon interne : Céch = K × CE × Aéch / AE.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Normalisation interne",
+    "definition": "Méthode déterminant la proportion de tous les constituants d'un mélange, dont tous les solutés sont élués et détectés ; un des composés sert d'étalon interne.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Méthode des ajouts dosés",
+    "definition": "Méthode de dosage des traces par ajout, en quantités croissantes et connues, de la substance à doser elle-même.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  },
+  {
+    "terme": "Vanne à boucle d'échantillonnage",
+    "definition": "Dispositif d'injection réduisant les erreurs liées à l'imprécision du volume injecté.",
+    "cours": "chimie-analytique/08-applications-chromatographie"
+  }
+]

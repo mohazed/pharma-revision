@@ -1,0 +1,392 @@
+[
+  {
+    "id": "semiologie/10-diabete-sucre/cas-001",
+    "titre": "Femme sous corticoïdes avec soif intense",
+    "enonce": "Mme K., 48 ans, consulte pour polyurie, polydipsie et fatigue. Elle prend de la prednisone au long cours pour une maladie inflammatoire. Poids 88 kg, taille 1,62 m, tour de taille 96 cm. Bilan : glycémie à jeun 1,34 g/L ; HbA1c 6,8 % (méthode certifiée). Pas d'anémie ni d'insuffisance rénale.",
+    "questions": [
+      {
+        "id": "semiologie/10-diabete-sucre/cas-001-q1",
+        "type": "multiple",
+        "enonce": "Concernant le diagnostic :",
+        "options": [
+          "Le diabète est confirmé par deux tests différents anormaux",
+          "La GAJ dépasse le seuil de 1,26 g/L",
+          "L'HbA1c dépasse le seuil de 6,5 %",
+          "Il faut obligatoirement une HGPO pour confirmer",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "GAJ ≥ 1,26 g/L et HbA1c ≥ 6,5 % : deux tests différents anormaux suffisent à confirmer le diagnostic ; l'HGPO n'est pas nécessaire.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-001-q2",
+        "type": "unique",
+        "enonce": "Avant de conclure à un DT2, il faut d'abord évoquer :",
+        "options": [
+          "Un diabète secondaire cortico-induit",
+          "Un diabète MODY",
+          "Un diabète gestationnel",
+          "Un diabète LADA",
+          "Une acidose lactique"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Le DT2 est un diagnostic d'élimination ; les corticoïdes sont la cause majeure de diabète médicamenteux.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-001-q3",
+        "type": "multiple",
+        "enonce": "Concernant son examen anthropométrique :",
+        "options": [
+          "Son IMC est d'environ 33,5 kg/m²",
+          "Elle est obèse (IMC ≥ 30)",
+          "Son tour de taille traduit une obésité abdominale (> 88 cm)",
+          "Son tour de taille est normal car < 102 cm",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "88 ÷ (1,62 × 1,62) = 88 ÷ 2,62 ≈ 33,5 kg/m² : obésité. Chez la femme, le seuil ATP III est > 88 cm ; 102 cm est le seuil masculin.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-001-q4",
+        "type": "multiple",
+        "enonce": "L'examen clinique doit comporter :",
+        "options": [
+          "L'examen des pieds nus",
+          "Le test au monofilament 10 g",
+          "La palpation des pouls et la mesure de l'IPS",
+          "La recherche d'une hypotension orthostatique",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Message clé : ne jamais oublier les pieds nus, le monofilament, les pouls/IPS et l'hypotension orthostatique.",
+        "difficulte": 1,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/cas-002",
+    "titre": "Patient âgé confus sous glibenclamide",
+    "enonce": "M. B., 76 ans, diabétique de type 2 avec insuffisance rénale chronique, traité par glibenclamide. Sa fille le trouve confus, tenant des propos incohérents, couvert de sueurs. Glycémie capillaire : 0,45 g/L. Il ne peut pas se resucrer seul.",
+    "questions": [
+      {
+        "id": "semiologie/10-diabete-sucre/cas-002-q1",
+        "type": "unique",
+        "enonce": "Le niveau de cette hypoglycémie est :",
+        "options": [
+          "Niveau 1",
+          "Niveau 2",
+          "Niveau 3",
+          "Pas d'hypoglycémie",
+          "Prédiabète"
+        ],
+        "correctes": [
+          2
+        ],
+        "explication": "La glycémie est < 0,54 g/L, mais l'assistance d'un tiers est nécessaire : c'est par définition un niveau 3 (sévère), quel que soit le chiffre.",
+        "difficulte": 3,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-002-q2",
+        "type": "multiple",
+        "enonce": "Les signes présentés relèvent :",
+        "options": [
+          "De la neuroglycopénie (confusion, propos incohérents)",
+          "De signes adrénergiques (sueurs)",
+          "D'un syndrome hyperosmolaire",
+          "D'une acidocétose",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Confusion et propos incohérents = neuroglycopénie ; sueurs profuses = signe adrénergique.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-002-q3",
+        "type": "multiple",
+        "enonce": "Concernant la conduite à tenir après la correction initiale :",
+        "options": [
+          "Le risque de récidive dure 24 à 72 heures",
+          "L'âge et l'IRC aggravent ce risque",
+          "Une hospitalisation de 24–72 h est obligatoire",
+          "Une perfusion continue de G10 % est nécessaire",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Piège des sulfamides : récidive prolongée 24–72 h, surtout chez le sujet âgé ou en IRC → hospitalisation obligatoire sous G10 % en continu.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-002-q4",
+        "type": "unique",
+        "enonce": "La molécule en cause appartient à la classe :",
+        "options": [
+          "Des sulfamides hypoglycémiants",
+          "Des iSGLT2",
+          "Des biguanides",
+          "Des corticoïdes",
+          "Des glinides"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Le glibenclamide est cité parmi les sulfamides hypoglycémiants (avec glimépiride et gliclazide).",
+        "difficulte": 1,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/cas-003",
+    "titre": "Nausées après chirurgie sous dapagliflozine",
+    "enonce": "Mme S., 54 ans, DT2 traitée par metformine et dapagliflozine, opérée hier d'une cholécystectomie ; la dapagliflozine n'a pas été arrêtée. Elle est à jeun depuis 36 h et présente nausées, vomissements et dyspnée. Glycémie : 1,60 g/L.",
+    "questions": [
+      {
+        "id": "semiologie/10-diabete-sucre/cas-003-q1",
+        "type": "unique",
+        "enonce": "Le diagnostic à évoquer en priorité est :",
+        "options": [
+          "Une acidocétose euglycémique sous iSGLT2",
+          "Un syndrome hyperosmolaire",
+          "Une hypoglycémie de niveau 2",
+          "Une simple intolérance digestive post-opératoire, la glycémie étant < 2 g/L",
+          "Un diabète gestationnel"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Sous iSGLT2, la glycosurie obligatoire maintient la glycémie < 2,0 g/L malgré une cétoacidose sévère : ne pas exclure une CAD devant une glycémie normale.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-003-q2",
+        "type": "multiple",
+        "enonce": "Les examens réflexes à demander sont :",
+        "options": [
+          "Le dosage du β-OHB",
+          "Le pH veineux",
+          "La recherche d'un β-OHB ≥ 3 mmol/L",
+          "L'HbA1c en urgence pour confirmer la CAD",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Réflexe : doser le β-OHB (≥ 3 mmol/L) et le pH veineux devant nausées, vomissements ou dyspnée.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-003-q3",
+        "type": "multiple",
+        "enonce": "Les facteurs favorisants présents chez cette patiente sont :",
+        "options": [
+          "La chirurgie",
+          "Le jeûne prolongé",
+          "La poursuite de l'iSGLT2 avant l'intervention",
+          "Un apport glucosé excessif",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Jeûne prolongé et chirurgie favorisent la CAD euglycémique ; l'iSGLT2 aurait dû être arrêté 3 à 4 jours avant la chirurgie.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-003-q4",
+        "type": "multiple",
+        "enonce": "Selon la règle SADMANS, en cas de déshydratation, il faut suspendre :",
+        "options": [
+          "La dapagliflozine",
+          "La metformine",
+          "Les AINS éventuels",
+          "Les diurétiques éventuels",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "SADMANS : suspendre iSGLT2, metformine, sulfamides, IEC/ARA2, diurétiques, AINS en cas de déshydratation.",
+        "difficulte": 1,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/cas-004",
+    "titre": "Coma calme chez un homme âgé",
+    "enonce": "M. H., 81 ans, DT2 sous metformine, vit seul. Depuis une semaine, fièvre et brûlures mictionnelles ; il boit peu. Il est retrouvé somnolent, très déshydraté, sans dyspnée. Bilan : glycémie 7,2 g/L ; β-OHB 1,1 mmol/L ; pH 7,36 ; HCO3⁻ 21 mmol/L ; osmolalité efficace 335 mOsm/kg ; DFGe 26 mL/min.",
+    "questions": [
+      {
+        "id": "semiologie/10-diabete-sucre/cas-004-q1",
+        "type": "unique",
+        "enonce": "Le diagnostic le plus probable est :",
+        "options": [
+          "Un syndrome hyperosmolaire (SHH)",
+          "Une acidocétose diabétique",
+          "Une hypoglycémie sévère",
+          "Une acidose lactique pure",
+          "Un état normal"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "DT2 âgé, installation insidieuse, déshydratation majeure, glycémie ≥ 6,0 g/L, β-OHB < 3,0, pH ≥ 7,30, HCO3⁻ ≥ 15 et osmolalité efficace > 300 : SHH.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-004-q2",
+        "type": "unique",
+        "enonce": "Dans « ACIDITES », le facteur déclenchant probable correspond à la lettre :",
+        "options": [
+          "I – Infections aiguës (infection urinaire)",
+          "T – Thyréotoxicose",
+          "E – Enceinte",
+          "A – Alimentation inadaptée",
+          "D – Dose d'insuline"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Fièvre et brûlures mictionnelles orientent vers une infection urinaire : I = Infections aiguës.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-004-q3",
+        "type": "multiple",
+        "enonce": "Concernant la metformine chez ce patient :",
+        "options": [
+          "Le DFGe < 30 mL/min la contre-indique de façon absolue",
+          "La déshydratation est un facteur déclenchant de MALA",
+          "Le sepsis est un facteur déclenchant de MALA",
+          "Il suffit de réduire la dose à 1 000 mg/j",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "DFGe < 30 mL/min : contre-indication absolue. Déshydratation et sepsis sont des facteurs déclenchants de MALA. La réduction à 1 000 mg/j concerne un DFGe de 30–44.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-004-q4",
+        "type": "unique",
+        "enonce": "La mortalité du SHH indiquée dans le cours est de :",
+        "options": [
+          "< 1 %",
+          "< 1 % à 5 %",
+          "5–20 %",
+          "30–50 %",
+          "> 80 %"
+        ],
+        "correctes": [
+          2
+        ],
+        "explication": "SHH : mortalité 5–20 % (CAD < 1 % à 5 % ; MALA 30–50 %).",
+        "difficulte": 1,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/cas-005",
+    "titre": "Deux jeunes adultes non obèses",
+    "enonce": "Patient 1 : M. R., 22 ans, IMC 21 kg/m², hyperglycémie modérée découverte fortuitement ; son père, sa grand-mère et sa tante sont diabétiques depuis leur jeunesse ; anticorps anti-GAD négatifs. Patient 2 : Mme L., 38 ans, mince, étiquetée DT2 il y a un an, sans cétose initiale ; anticorps anti-GAD positifs, peptide C bas.",
+    "questions": [
+      {
+        "id": "semiologie/10-diabete-sucre/cas-005-q1",
+        "type": "unique",
+        "enonce": "Le diagnostic le plus probable pour M. R. est :",
+        "options": [
+          "Un diabète MODY",
+          "Un diabète LADA",
+          "Un DT2 classique",
+          "Un diabète gestationnel",
+          "Un diabète cortico-induit"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Début avant 25 ans, sujet non obèse, histoire familiale +++, anticorps négatifs : MODY.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-005-q2",
+        "type": "unique",
+        "enonce": "Le diagnostic le plus probable pour Mme L. est :",
+        "options": [
+          "Un diabète LADA",
+          "Un diabète MODY",
+          "Un DT2 classique",
+          "Un syndrome hyperosmolaire",
+          "Un prédiabète"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Adulte > 30 ans, confondu avec un DT2, sans cétose initiale, anti-GAD positifs et peptide C bas : LADA.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/10-diabete-sucre/cas-005-q3",
+        "type": "multiple",
+        "enonce": "Concernant l'évolution et la génétique de ces formes :",
+        "options": [
+          "Le LADA évolue vers l'insulinodépendance en ≥ 6 mois à 2–10 ans",
+          "Le MODY est monogénique autosomique dominant",
+          "MODY 2 et MODY 3 représentent environ 80 % des cas",
+          "Le MODY comporte une destruction auto-immune des cellules β",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "LADA : insulinodépendance en ≥ 6 mois à 2–10 ans. MODY : monogénique autosomique dominant, MODY 2 + MODY 3 ≈ 80 %, sans destruction auto-immune.",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  }
+]

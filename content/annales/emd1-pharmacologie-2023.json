@@ -137,7 +137,7 @@
       "correctes": [
         4
       ],
-      "explication": "Question non couverte par les cours de pharmacologie disponibles (relève de la pharmacodynamie ou d'un autre enseignement) : réponse proposée sans vérification possible dans le cours, à confirmer. a) Fausse : une interaction pharmacodynamique survient sans modification des concentrations (c'est le propre des interactions pharmacocinétiques). b) Fausse : une association contre-indiquée ne doit pas être réalisée ; les recommandations décrites concernent les précautions d'emploi. c) Fausse : elles peuvent concerner des molécules agissant sur des récepteurs différents mais des effets communs ou opposés. d) Fausse : un effet égal à la somme définit l'additivité ; la potentialisation correspond à un effet supérieur à la somme. e) Juste : les associations d'antibiotiques recherchent souvent une synergie potentialisatrice.",
+      "explication": "Le cours sur les interactions pharmacodynamiques confirme que c et d sont fausses (synergie additive = même récepteur, effet égal à la somme ; potentialisation = effet supérieur à la somme, mécanismes différents) ; les propositions a, b et e ne sont pas traitées dans le cours : réponse à confirmer. a) Fausse : une interaction pharmacodynamique survient sans modification des concentrations (c'est le propre des interactions pharmacocinétiques). b) Fausse : une association contre-indiquée ne doit pas être réalisée ; les recommandations décrites concernent les précautions d'emploi. c) Fausse : elles peuvent concerner des molécules agissant sur des récepteurs différents mais des effets communs ou opposés. d) Fausse : un effet égal à la somme définit l'additivité ; la potentialisation correspond à un effet supérieur à la somme. e) Juste : les associations d'antibiotiques recherchent souvent une synergie potentialisatrice.",
       "difficulte": 2,
       "tags": [
         "interactions",
@@ -145,7 +145,7 @@
       ],
       "origine": "annale",
       "annale": "EMD1 Pharmacologie 2023",
-      "cours": null,
+      "cours": "pharmacologie/13-interactions-pharmacodynamiques",
       "verifie": false
     },
     {

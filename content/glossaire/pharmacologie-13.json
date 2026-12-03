@@ -1,0 +1,82 @@
+[
+  {
+    "terme": "Interaction pharmacodynamique",
+    "definition": "Modification de la pharmacodynamie d'un médicament lors de la prise concomitante d'un ou plusieurs autres médicaments, sans modification des concentrations plasmatiques des médicaments en cause.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Synergie",
+    "definition": "Augmentation des effets d'un médicament en rapidité, en intensité ou en durée par l'administration simultanée d'un médicament B.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Synergie additive",
+    "definition": "Synergie entre deux médicaments agissant sur le même récepteur ; parfaite si l'effet de l'association est égal à la somme des effets, partielle s'il lui est inférieur.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Potentialisation",
+    "definition": "Synergie renforçatrice : deux médicaments agissent dans le même sens par des mécanismes différents et l'effet de l'association est supérieur à la somme des effets.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Antagonisme",
+    "definition": "Diminution (antagonisme partiel) ou annulation (antagonisme total) de l'activité d'un médicament A par l'administration simultanée d'un médicament B.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Antagonisme total",
+    "definition": "Compensation totale des effets de deux médicaments (effet global nul), utilisée surtout en toxicologie comme antidote (ex. : naloxone).",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Activité intrinsèque",
+    "definition": "Intensité de l'effet d'un médicament (efficacité), α = EM / Emax : 1 pour un agoniste parfait, entre 0 et 1 pour un agoniste partiel, 0 pour un antagoniste.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Agoniste partiel",
+    "definition": "Agoniste dont l'activité intrinsèque est inférieure à 1 : son efficacité est inférieure à celle d'un agoniste entier.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "PD2",
+    "definition": "Mesure de l'affinité d'un agoniste : PD2 = −Log [DE50] ; plus il est élevé, plus le médicament est puissant.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Antagonisme compétitif réversible",
+    "definition": "Antagonisme sur le même site du récepteur, diminuant l'affinité de l'agoniste sans modifier l'effet maximal, surmontable par augmentation de la concentration de l'agoniste.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Antagonisme compétitif irréversible",
+    "definition": "Antagonisme où l'antagoniste se lie irréversiblement au même récepteur : récepteurs plus rares, effet diminué, insurmontable (ex. : phénoxybenzamine).",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Antagonisme non compétitif",
+    "definition": "Antagonisme via des sites de fixation différents : affinité de l'agoniste non modifiée, effet maximal diminué, non surmontable (ex. : acétylcholine + anesthésiques locaux).",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Antagonisme fonctionnel",
+    "definition": "Antagonisme physiologique : deux médicaments agissent sur la même fonction en sens inverse via des récepteurs différents (ex. : insuline / glucagon).",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "PA2",
+    "definition": "Caractérisation d'un antagoniste : PA2 = −Log [BA], BA étant la concentration d'antagoniste qui déplace d'un facteur 2 la DE50 ; le PA2 le plus élevé désigne l'antagoniste le plus puissant.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Organe isolé",
+    "definition": "Préparation d'un organe prélevé sur un animal fraîchement sacrifié, utilisée pour étudier le mécanisme d'action d'une substance et quantifier la réponse pharmacologique.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  },
+  {
+    "terme": "Kymographe",
+    "definition": "Appareil du montage sur organe isolé, arrêté après le contact avec la substance avant l'évacuation du bain et les lavages.",
+    "cours": "pharmacologie/13-interactions-pharmacodynamiques"
+  }
+]

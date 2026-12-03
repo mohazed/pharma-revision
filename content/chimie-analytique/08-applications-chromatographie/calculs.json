@@ -1,0 +1,208 @@
+[
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/calcul-001",
+    "titre": "Relation de base m = K × A",
+    "enonce": "Le facteur de réponse d'un composé vaut K = {k} µg par unité d'aire. Son pic a une aire A = {a}. Calculer la quantité m de substance ayant traversé la colonne.",
+    "variables": {
+      "k": {
+        "min": 0.01,
+        "max": 0.1,
+        "pas": 0.01,
+        "unite": "µg/unité d'aire"
+      },
+      "a": {
+        "min": 100,
+        "max": 5000,
+        "pas": 50,
+        "unite": ""
+      }
+    },
+    "formule": "k * a",
+    "unite": "µg",
+    "decimales": 2,
+    "etapes": [
+      "Étape 1 : m = K × A",
+      "Étape 2 : remplacer K et A par leurs valeurs"
+    ],
+    "rappel": "m = K × A (K : facteur de réponse, A : aire du pic)."
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/calcul-002",
+    "titre": "Facteur de réponse",
+    "enonce": "Une quantité m = {m} µg d'un composé donne un pic d'aire A = {a}. Calculer le facteur de réponse K.",
+    "variables": {
+      "m": {
+        "min": 1,
+        "max": 100,
+        "pas": 1,
+        "unite": "µg"
+      },
+      "a": {
+        "min": 200,
+        "max": 5000,
+        "pas": 100,
+        "unite": ""
+      }
+    },
+    "formule": "m / a",
+    "unite": "µg/unité d'aire",
+    "decimales": 4,
+    "etapes": [
+      "Étape 1 : m = K × A",
+      "Étape 2 : K = m / A"
+    ],
+    "rappel": "m = K × A."
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/calcul-003",
+    "titre": "Étalonnage externe",
+    "enonce": "Une solution de référence à {cref} mg/L donne un pic d'aire {aref}. L'échantillon, injecté dans les mêmes conditions et au même volume, donne une aire de {aech}. Calculer Céch.",
+    "variables": {
+      "cref": {
+        "min": 5,
+        "max": 100,
+        "pas": 5,
+        "unite": "mg/L"
+      },
+      "aref": {
+        "min": 500,
+        "max": 5000,
+        "pas": 100,
+        "unite": ""
+      },
+      "aech": {
+        "min": 200,
+        "max": 6000,
+        "pas": 100,
+        "unite": ""
+      }
+    },
+    "formule": "cref * aech / aref",
+    "unite": "mg/L",
+    "decimales": 2,
+    "etapes": [
+      "Étape 1 : mréf = Créf V = K Aréf et méch = Céch V = K Aéch",
+      "Étape 2 : Céch / Créf = Aéch / Aréf",
+      "Étape 3 : Céch = Créf × Aéch / Aréf"
+    ],
+    "rappel": "Étalonnage externe : Céch = Créf × Aéch / Aréf (même volume, même K)."
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/calcul-004",
+    "titre": "Étalonnage externe : concentration de la référence",
+    "enonce": "En étalonnage externe, l'échantillon de concentration {cech} mg/L donne une aire de {aech}. Quelle aire Aréf donnerait une solution de référence à {cref} mg/L injectée dans les mêmes conditions ?",
+    "variables": {
+      "cech": {
+        "min": 5,
+        "max": 80,
+        "pas": 5,
+        "unite": "mg/L"
+      },
+      "aech": {
+        "min": 500,
+        "max": 5000,
+        "pas": 100,
+        "unite": ""
+      },
+      "cref": {
+        "min": 10,
+        "max": 100,
+        "pas": 10,
+        "unite": "mg/L"
+      }
+    },
+    "formule": "aech * cref / cech",
+    "unite": "",
+    "decimales": 0,
+    "etapes": [
+      "Étape 1 : Céch / Créf = Aéch / Aréf",
+      "Étape 2 : Aréf = Aéch × Créf / Céch"
+    ],
+    "rappel": "Céch = Créf × Aéch / Aréf."
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/calcul-005",
+    "titre": "Étalonnage interne",
+    "enonce": "On ajoute un étalon interne à la concentration CE = {ce} mg/L. Le chromatogramme d'étalonnage donne K = Kéch/KE = {k}. Sur le chromatogramme de l'échantillon : Aéch = {aech} et AE = {ae}. Calculer Céch.",
+    "variables": {
+      "ce": {
+        "min": 5,
+        "max": 100,
+        "pas": 5,
+        "unite": "mg/L"
+      },
+      "k": {
+        "min": 0.5,
+        "max": 2,
+        "pas": 0.1,
+        "unite": ""
+      },
+      "aech": {
+        "min": 200,
+        "max": 5000,
+        "pas": 100,
+        "unite": ""
+      },
+      "ae": {
+        "min": 500,
+        "max": 5000,
+        "pas": 100,
+        "unite": ""
+      }
+    },
+    "formule": "k * ce * aech / ae",
+    "unite": "mg/L",
+    "decimales": 2,
+    "etapes": [
+      "Étape 1 : Céch / CE = (Kéch / KE) × (Aéch / AE)",
+      "Étape 2 : K = Kéch / KE",
+      "Étape 3 : Céch = K × CE × Aéch / AE"
+    ],
+    "rappel": "Étalonnage interne : Céch = K × CE × Aéch / AE avec K = Kéch / KE."
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/calcul-006",
+    "titre": "Étalonnage interne avec Kéch et KE",
+    "enonce": "Les coefficients de réponse valent Kéch = {kech} et KE = {ke}. L'étalon interne est à CE = {ce} mg/L ; Aéch = {aech} et AE = {ae}. Calculer Céch.",
+    "variables": {
+      "kech": {
+        "min": 0.5,
+        "max": 2,
+        "pas": 0.1,
+        "unite": ""
+      },
+      "ke": {
+        "min": 0.5,
+        "max": 2,
+        "pas": 0.1,
+        "unite": ""
+      },
+      "ce": {
+        "min": 10,
+        "max": 100,
+        "pas": 10,
+        "unite": "mg/L"
+      },
+      "aech": {
+        "min": 200,
+        "max": 5000,
+        "pas": 100,
+        "unite": ""
+      },
+      "ae": {
+        "min": 500,
+        "max": 5000,
+        "pas": 100,
+        "unite": ""
+      }
+    },
+    "formule": "ce * (kech / ke) * (aech / ae)",
+    "unite": "mg/L",
+    "decimales": 2,
+    "etapes": [
+      "Étape 1 : K = Kéch / KE",
+      "Étape 2 : Céch = CE × K × Aéch / AE"
+    ],
+    "rappel": "Céch = CE × (Kéch / KE) × (Aéch / AE)."
+  }
+]

@@ -1,0 +1,334 @@
+[
+  {
+    "id": "semiologie/09-hypertension-arterielle/cas-001",
+    "titre": "Une tension élevée mesurée à l'officine",
+    "enonce": "M. K., 55 ans, fumeur, sédentaire, vient à la pharmacie pour un rhume. Il se plaint de céphalées postérieures le matin. Vous mesurez sa PA dans de bonnes conditions : la moyenne de 3 mesures automatiques est de 152/96 mmHg. Il n'a jamais été traité.",
+    "questions": [
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-001-q1",
+        "type": "multiple",
+        "enonce": "Pour que la mesure soit fiable, il fallait :",
+        "options": [
+          "Qu'il n'ait pas fumé dans les 30 minutes précédentes",
+          "Qu'il reste assis et détendu 3 à 5 minutes avant",
+          "Qu'il ne parle pas pendant les mesures",
+          "Un brassard adapté à la circonférence de son bras",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Ce sont les conditions de mesure décrites dans le cours (p. 11).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-001-q2",
+        "type": "multiple",
+        "enonce": "Que pouvez-vous dire de ce résultat ?",
+        "options": [
+          "Il suffit pour poser le diagnostic d'HTA",
+          "La mesure en pharmacie n'induit pas d'effet blouse blanche",
+          "Elle a un faible niveau de preuve quant au seuil diagnostique",
+          "Le patient doit être orienté vers le médecin pour confirmation",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          1,
+          2,
+          3
+        ],
+        "explication": "En pharmacie, pas d'effet blouse blanche, mais faible niveau de preuve pour le diagnostic : le pharmacien oriente vers le médecin pour confirmation (p. 19, 29).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-001-q3",
+        "type": "unique",
+        "enonce": "Ses céphalées postérieures du matin font partie :",
+        "options": [
+          "Des signes pouvant révéler une HTA (forme symptomatique)",
+          "Des signes d'une coarctation aortique",
+          "Des signes d'atteinte rénale",
+          "Des effets de la réglisse",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Les céphalées postérieures du matin sont un signe pouvant faire découvrir une HTA (p. 21).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-001-q4",
+        "type": "multiple",
+        "enonce": "Quels conseils hygiéno-diététiques lui donner ?",
+        "options": [
+          "Limiter le sel à moins de 6 g/j",
+          "Arrêter le tabac, avec si besoin un accompagnement",
+          "Pratiquer au moins 30 minutes d'activité physique par jour",
+          "Privilégier les graisses d'origine animale",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Le régime doit être pauvre en graisses saturées (d'origine animale) ; les autres mesures sont celles du cours (p. 27).",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/09-hypertension-arterielle/cas-002",
+    "titre": "Normal au cabinet, élevé à la maison",
+    "enonce": "Mme S., 48 ans, a une PA normale à chaque consultation. Pourtant, son appareil d'automesure affiche souvent des valeurs élevées. Son médecin lui demande une automesure selon les règles puis une MAPA.",
+    "questions": [
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-002-q1",
+        "type": "unique",
+        "enonce": "Une PA normale au cabinet et élevée en ambulatoire évoque :",
+        "options": [
+          "Une HTA blouse blanche",
+          "Une HTA masquée",
+          "Une hypotension orthostatique",
+          "Une HTA secondaire",
+          "Une erreur de brassard systématique"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "L'HTA masquée est normale uniquement au cabinet et élevée en ambulatoire ; la mesure au cabinet ne permet pas de la détecter (p. 16).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-002-q2",
+        "type": "multiple",
+        "enonce": "Pour confirmer l'HTA par automesure, elle doit :",
+        "options": [
+          "Mesurer pendant 4 à 7 jours",
+          "Faire 2 mesures le matin au lever et 2 le soir au coucher",
+          "Exclure les chiffres du 1er jour",
+          "Retenir la valeur la plus élevée",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "On retient la moyenne de toutes les prises, pas la valeur la plus élevée (p. 17).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-002-q3",
+        "type": "multiple",
+        "enonce": "Concernant la MAPA prescrite :",
+        "options": [
+          "Les mesures sont faites toutes les 20 à 30 minutes jour et nuit",
+          "Elle permet de détecter l'HTA masquée",
+          "Elle fournit une moyenne diurne, nocturne et des 24 heures",
+          "Elle peut être réalisée en pharmacie",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Toutes ces propositions figurent dans le cours (p. 18).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-002-q4",
+        "type": "unique",
+        "enonce": "Sa MAPA retrouve une moyenne nocturne de 126/74 mmHg. Selon l'ESH 2023, c'est :",
+        "options": [
+          "Normal la nuit",
+          "Une HTA nocturne",
+          "Une HTA grade II",
+          "Une PA optimale",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "HTA nocturne si PAS ≥ 120 et/ou PAD ≥ 70 mmHg (p. 20).",
+        "difficulte": 3,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/09-hypertension-arterielle/cas-003",
+    "titre": "Jeune hypertendu sans pouls fémoraux",
+    "enonce": "Un homme de 24 ans, non obèse, est adressé pour une HTA découverte lors d'une visite de médecine du travail. À l'examen, la PA est élevée aux membres supérieurs et les pouls fémoraux sont absents.",
+    "questions": [
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-003-q1",
+        "type": "unique",
+        "enonce": "Ce tableau évoque :",
+        "options": [
+          "Une coarctation aortique",
+          "Un anévrisme de l'aorte abdominale",
+          "Une polykystose rénale",
+          "Une HTA blouse blanche",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "HTA aux membres supérieurs et absence de pouls fémoraux = signes de coarctation aortique (p. 23).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-003-q2",
+        "type": "multiple",
+        "enonce": "Concernant l'orientation étiologique :",
+        "options": [
+          "Il s'agit d'une HTA secondaire",
+          "L'HTA secondaire représente 5 % des cas",
+          "La coarctation de l'aorte est une affection vasculaire",
+          "L'HTA essentielle reconnaît une étiologie spécifique",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "C'est l'HTA secondaire (5 %) qui reconnaît une étiologie spécifique ; l'HTA essentielle n'en reconnaît aucune (p. 26).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-003-q3",
+        "type": "multiple",
+        "enonce": "Lors de la première visite, la mesure de PA doit :",
+        "options": [
+          "Être faite aux 2 bras",
+          "Retenir le côté le plus élevé en cas de différence",
+          "Commencer par une mesure palpatoire pour repérer la PAS",
+          "Comporter une déflation rapide de 10 mmHg par seconde",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "La déflation doit être lente, 2 mmHg par seconde ou par battement (p. 13, 14, 16).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-003-q4",
+        "type": "multiple",
+        "enonce": "Cette HTA a été découverte de façon asymptomatique. Parmi les autres circonstances de découverte asymptomatique :",
+        "options": [
+          "Bilan préopératoire",
+          "Grossesse",
+          "Campagne de dépistage",
+          "Œdème aigu du poumon",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "L'OAP est une circonstance de découverte symptomatique (accident cardiovasculaire) (p. 21).",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/09-hypertension-arterielle/cas-004",
+    "titre": "Hypertendu traité qui prend des anti-inflammatoires",
+    "enonce": "Mme B., 66 ans, diabétique, hypertendue traitée, vient renouveler son traitement et demande un anti-inflammatoire non stéroïdien pour des douleurs articulaires. Elle consomme aussi beaucoup de réglisse. Sa moyenne de PA mesurée à l'officine est de 142/88 mmHg.",
+    "questions": [
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-004-q1",
+        "type": "multiple",
+        "enonce": "Parmi ses habitudes, celles qui peuvent favoriser l'HTA selon le cours sont :",
+        "options": [
+          "La prise d'anti-inflammatoires non stéroïdiens",
+          "La consommation de réglisse",
+          "Une alimentation riche en sel",
+          "Une activité physique régulière",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "AINS, réglisse et sel figurent parmi les facteurs recherchés à l'interrogatoire ; l'activité physique fait partie du traitement (p. 22, 27).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-004-q2",
+        "type": "unique",
+        "enonce": "Sa moyenne de 142/88 mmHg à l'officine :",
+        "options": [
+          "Suggère une HTA non contrôlée (≥ 135/85)",
+          "Est conforme à l'objectif < 140/90",
+          "Définit une HTA grade III",
+          "Est sans signification",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "En pharmacie, une moyenne de 2 ou 3 mesures ≥ 135/85 mmHg suggère une HTA non contrôlée ; l'objectif sous traitement est < 130/80 (p. 19, 28).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-004-q3",
+        "type": "multiple",
+        "enonce": "Étant âgée et diabétique, on recherchera aussi :",
+        "options": [
+          "Une hypotension orthostatique",
+          "Par une mesure debout après 1 et 3 minutes",
+          "Une chute de PAS de plus de 20 mmHg",
+          "Une HTA aux membres inférieurs",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Chez les sujets âgés et diabétiques, mesure debout à 1 et 3 minutes à la recherche d'une hypotension orthostatique (p. 16).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/09-hypertension-arterielle/cas-004-q4",
+        "type": "multiple",
+        "enonce": "Le rôle du pharmacien ici comprend :",
+        "options": [
+          "Vérifier la tolérance et les interactions médicamenteuses",
+          "Optimiser l'observance thérapeutique",
+          "Orienter vers le médecin pour HTA non contrôlée",
+          "Promouvoir l'automesure tensionnelle",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Ce sont des missions du pharmacien citées dans le cours (p. 29).",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-001",
+    "type": "multiple",
+    "enonce": "L'analyse qualitative en chromatographie :",
+    "options": [
+      "Repose sur la détermination des grandeurs de rétention fournies par les détecteurs",
+      "Permet l'identification des substances à partir des grandeurs de rétention",
+      "Permet de mettre en évidence la présence ou l'absence de substances dans un mélange",
+      "Repose sur la mesure de l'aire des pics",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'analyse qualitative utilise les grandeurs de rétention (temps, volume ou distance) pour identifier les substances et mettre en évidence leur présence ou absence. La mesure de l'aire relève de l'analyse quantitative.",
+    "source": {
+      "page": 1,
+      "extrait": "La détermination des grandeurs de rétention fournies par les différents détecteurs."
+    },
+    "difficulte": 1,
+    "tags": [
+      "analyse qualitative"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-002",
+    "type": "multiple",
+    "enonce": "Parmi les grandeurs suivantes, lesquelles sont citées comme grandeurs de rétention utilisées en analyse qualitative ?",
+    "options": [
+      "Le temps de rétention",
+      "Le volume de rétention",
+      "La distance de rétention",
+      "L'aire du pic",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le cours cite le temps, le volume ou la distance de rétention. L'aire du pic est le paramètre de l'analyse quantitative.",
+    "source": {
+      "page": 1,
+      "extrait": "(Temps, volume, ou distance de rétention)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "analyse qualitative",
+      "grandeurs de rétention"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-003",
+    "type": "unique",
+    "enonce": "L'identification d'une substance dans un mélange par chromatographie se fait à partir :",
+    "options": [
+      "De sa grandeur de rétention",
+      "De l'aire de son pic",
+      "Du facteur de réponse K",
+      "De la masse injectée",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "L'identification (analyse qualitative) se fait à partir des grandeurs de rétention ; l'aire, K et la masse injectée concernent l'analyse quantitative.",
+    "source": {
+      "page": 1,
+      "extrait": "Permet l'identification des substances à partir de ces grandeurs de rétention."
+    },
+    "difficulte": 1,
+    "tags": [
+      "analyse qualitative"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-004",
+    "type": "multiple",
+    "enonce": "Concernant l'analyse quantitative en chromatographie :",
+    "options": [
+      "Elle surclasse largement les applications qualitatives",
+      "Son développement est dû essentiellement à sa fiabilité et à sa précision",
+      "Elle est basée sur la reproductibilité des séparations",
+      "Elle repose sur la relation entre la masse du composé injecté et l'aire du pic correspondant",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Toutes ces affirmations figurent dans le cours : l'analyse quantitative surclasse largement le qualitatif grâce à sa fiabilité et sa précision ; elle repose sur la reproductibilité des séparations et la relation masse injectée / aire du pic.",
+    "source": {
+      "page": 1,
+      "extrait": "L'analyse quantitative surclasse largement les applications qualitatives."
+    },
+    "difficulte": 1,
+    "tags": [
+      "analyse quantitative"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-005",
+    "type": "multiple",
+    "enonce": "Le développement considérable de la chromatographie en analyse quantitative est dû essentiellement :",
+    "options": [
+      "À sa fiabilité",
+      "À sa précision",
+      "À sa rapidité",
+      "À son faible coût",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le cours attribue ce développement essentiellement à la fiabilité et à la précision de la méthode ; la rapidité et le coût ne sont pas cités.",
+    "source": {
+      "page": 1,
+      "extrait": "est dû essentiellement à sa fiabilité et sa précision."
+    },
+    "difficulte": 1,
+    "tags": [
+      "analyse quantitative"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-006",
+    "type": "multiple",
+    "enonce": "La chromatographie quantitative est basée sur la relation entre deux paramètres :",
+    "options": [
+      "La masse du composé injecté dans le chromatographe",
+      "L'aire du pic correspondant",
+      "Le temps de rétention du composé",
+      "Le volume mort de la colonne",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Les deux paramètres sont la masse du composé injecté et l'aire du pic correspondant (ou parfois sa hauteur). Le temps de rétention sert à l'identification.",
+    "source": {
+      "page": 1,
+      "extrait": "la masse du composé injecté dans le chromatographe. L'aire du pic correspondant"
+    },
+    "difficulte": 1,
+    "tags": [
+      "analyse quantitative"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-007",
+    "type": "unique",
+    "enonce": "La hauteur du pic peut remplacer l'aire pour la mesure quantitative :",
+    "options": [
+      "Lorsque le pic est étroit",
+      "Lorsque le pic est large",
+      "Lorsque le pic est asymétrique",
+      "Jamais",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours précise que l'on utilise l'aire du pic, ou parfois la hauteur lorsque le pic est étroit.",
+    "source": {
+      "page": 1,
+      "extrait": "L'aire du pic correspondant (ou parfois la hauteur du pic lorsqu'il est étroit)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "analyse quantitative",
+      "hauteur du pic"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-008",
+    "type": "unique",
+    "enonce": "En analyse quantitative, l'aire (ou la hauteur) du pic de la substance est comparée à celle :",
+    "options": [
+      "D'une substance étalon",
+      "Du pic du temps mort",
+      "De la ligne de base",
+      "Du pic de la phase mobile",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La quantification repose sur la comparaison de l'aire du pic (ou de la hauteur) de la substance avec celle d'une substance étalon.",
+    "source": {
+      "page": 1,
+      "extrait": "Comparaison de l'aire du pic (ou la hauteur) de la substance avec celle d'une substance étalon."
+    },
+    "difficulte": 1,
+    "tags": [
+      "analyse quantitative",
+      "étalon"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-009",
+    "type": "multiple",
+    "enonce": "Concernant la relation de base de l'analyse quantitative :",
+    "options": [
+      "La plupart des détecteurs utilisés en chromatographie sont des détecteurs différentiels",
+      "L'aire des pics est liée à la quantité de soluté ayant traversé la colonne",
+      "Elle s'écrit m = K × A",
+      "Elle s'écrit m = K / A",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La plupart des détecteurs sont différentiels ; l'aire est liée à la quantité de soluté ayant traversé la colonne par m = K × A (et non K / A).",
+    "source": {
+      "page": 1,
+      "extrait": "L'aire des pics obtenus est liée à la quantité de soluté ayant traversé la colonne, par la relation : m =KxA"
+    },
+    "difficulte": 1,
+    "tags": [
+      "relation de base"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-010",
+    "type": "multiple",
+    "enonce": "Dans la relation m = K × A :",
+    "options": [
+      "m est la quantité de substance ayant traversé la colonne",
+      "A est l'aire du pic de la substance",
+      "K est le coefficient de proportionnalité ou facteur de réponse",
+      "K est le facteur de rétention",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "m = quantité de substance ayant traversé la colonne, A = aire du pic, K = coefficient de proportionnalité ou facteur de réponse. K n'est pas ici le facteur de rétention.",
+    "source": {
+      "page": 1,
+      "extrait": "K : coefficient de proportionnalité ou facteur de réponse."
+    },
+    "difficulte": 2,
+    "tags": [
+      "relation de base",
+      "facteur de réponse"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-011",
+    "type": "unique",
+    "enonce": "La plupart des détecteurs utilisés en analyse chromatographique sont des détecteurs :",
+    "options": [
+      "Différentiels",
+      "Intégraux",
+      "Destructifs",
+      "Spécifiques",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours indique que la plupart des détecteurs utilisés sont des détecteurs différentiels.",
+    "source": {
+      "page": 1,
+      "extrait": "La plupart des détecteurs utilisés en analyse chromatographique sont des détecteurs différentiels."
+    },
+    "difficulte": 1,
+    "tags": [
+      "relation de base",
+      "détecteur"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-012",
+    "type": "unique",
+    "enonce": "Si la quantité de substance ayant traversé la colonne double (K constant), l'aire du pic :",
+    "options": [
+      "Double",
+      "Est divisée par deux",
+      "Reste inchangée",
+      "Est multipliée par quatre",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "D'après m = K × A, l'aire est proportionnelle à la quantité m : si m double, A double.",
+    "source": {
+      "page": 1,
+      "extrait": "m =KxA"
+    },
+    "difficulte": 2,
+    "tags": [
+      "relation de base"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-013",
+    "type": "unique",
+    "enonce": "L'utilisation de l'aire d'un pic pour les mesures quantitatives est basée sur le fait que :",
+    "options": [
+      "Sa valeur est proportionnelle à la concentration du composé donnant le pic",
+      "Sa valeur est inversement proportionnelle à la concentration du composé",
+      "Sa valeur est indépendante de la concentration",
+      "Sa valeur est proportionnelle au temps de rétention",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "L'aire (ou la hauteur pour un pic étroit) est proportionnelle à la concentration (c) du composé donnant le pic.",
+    "source": {
+      "page": 2,
+      "extrait": "sa valeur est proportionnelle à la concentration (c) du composé donnant le pic considéré."
+    },
+    "difficulte": 1,
+    "tags": [
+      "mesure de l'aire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-014",
+    "type": "multiple",
+    "enonce": "La mesure de l'aire d'un pic :",
+    "options": [
+      "Peut se faire par des méthodes manuelles",
+      "Peut se faire de manière automatique",
+      "Par triangulation utilise la hauteur et la largeur du pic",
+      "Par méthodes manuelles est très utilisée actuellement",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La mesure peut être manuelle (triangulation, hauteur et largeur du pic) ou automatique. Les méthodes manuelles sont très peu utilisées actuellement.",
+    "source": {
+      "page": 2,
+      "extrait": "Méthodes manuelles : par triangulation en utilisant la hauteur et la largeur du pic"
+    },
+    "difficulte": 1,
+    "tags": [
+      "mesure de l'aire",
+      "triangulation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-015",
+    "type": "multiple",
+    "enonce": "Les méthodes manuelles de mesure de l'aire des pics sont très peu utilisées actuellement car :",
+    "options": [
+      "De nombreux appareils modernes sont équipés d'intégrateurs électroniques",
+      "Les intégrateurs électroniques fournissent des mesures précises des aires",
+      "La triangulation n'est applicable qu'aux pics asymétriques",
+      "Les pics ne sont jamais gaussiens",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Les appareils modernes sont équipés d'intégrateurs électroniques fournissant des mesures précises des aires. Les deux autres raisons ne figurent pas dans le cours.",
+    "source": {
+      "page": 2,
+      "extrait": "de nombreux appareils modernes sont équipés d'intégrateurs électroniques qui fournissent des mesures précises des aires."
+    },
+    "difficulte": 1,
+    "tags": [
+      "mesure de l'aire",
+      "intégrateur"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-016",
+    "type": "unique",
+    "enonce": "La méthode manuelle de mesure de l'aire d'un pic décrite dans le cours est :",
+    "options": [
+      "La triangulation",
+      "La pesée du papier",
+      "La planimétrie",
+      "L'intégration électronique",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours décrit la triangulation, utilisant la hauteur et la largeur du pic (courbe de Gauss). L'intégration électronique est automatique.",
+    "source": {
+      "page": 2,
+      "extrait": "par triangulation en utilisant la hauteur et la largeur du pic"
+    },
+    "difficulte": 1,
+    "tags": [
+      "triangulation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-017",
+    "type": "multiple",
+    "enonce": "Les logiciels de chromatographie actuels :",
+    "options": [
+      "Assurent le pilotage du chromatographe",
+      "Assurent l'acquisition des chromatogrammes",
+      "Peuvent analyser les données et quantifier",
+      "Peuvent fournir le rapport d'analyse correspondant à une méthode quantitative préprogrammée",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Les logiciels assurent le pilotage du chromatographe et, en plus de l'acquisition des chromatogrammes, peuvent analyser les données, quantifier et fournir le rapport d'analyse.",
+    "source": {
+      "page": 2,
+      "extrait": "analyser les données, quantifier et fournir le rapport d'analyse correspondant à l'une des méthodes d'analyse quantitative préprogrammées."
+    },
+    "difficulte": 1,
+    "tags": [
+      "logiciels"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-018",
+    "type": "unique",
+    "enonce": "Actuellement, pour déterminer les aires des pics, on utilise :",
+    "options": [
+      "Les fonctions spécialement prévues des logiciels de chromatographie",
+      "Exclusivement la triangulation",
+      "Exclusivement la mesure de la hauteur",
+      "La mesure du temps de rétention",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Actuellement on utilise les fonctions spécialement prévues des logiciels de chromatographie.",
+    "source": {
+      "page": 2,
+      "extrait": "on utilise les fonctions spécialement prévues des logiciels de chromatographie"
+    },
+    "difficulte": 1,
+    "tags": [
+      "logiciels"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-019",
+    "type": "multiple",
+    "enonce": "Les différents procédés de détermination des concentrations des solutés en chromatographie :",
+    "options": [
+      "Sont tous basés sur la relation de proportionnalité m = K.A",
+      "Comprennent la méthode de l'étalonnage externe",
+      "Comprennent la méthode de l'étalonnage interne",
+      "Comprennent la normalisation interne et la méthode des ajouts dosés",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Tous les procédés reposent sur m = K.A ; le cours décrit l'étalonnage externe, l'étalonnage interne, la normalisation interne et les ajouts dosés.",
+    "source": {
+      "page": 3,
+      "extrait": "sont tous basés sur la relation de proportionnalité : m = K. A"
+    },
+    "difficulte": 1,
+    "tags": [
+      "méthodes quantitatives"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-020",
+    "type": "multiple",
+    "enonce": "La méthode de l'étalonnage externe :",
+    "options": [
+      "Fait intervenir une solution d'étalon externe de concentration connue",
+      "La solution étalon est analysée séparément de l'échantillon",
+      "Les analyses se font dans des conditions strictement identiques",
+      "L'étalon est ajouté directement dans l'échantillon",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'étalon externe, de concentration connue, est analysé séparément de l'échantillon dans des conditions strictement identiques. L'ajout de l'étalon dans l'échantillon caractérise l'étalonnage interne (ou les ajouts dosés).",
+    "source": {
+      "page": 3,
+      "extrait": "une solution d'étalon externe de concentration connue analysé séparément de l'échantillon dans des conditions strictement identiques"
+    },
+    "difficulte": 1,
+    "tags": [
+      "étalonnage externe"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-021",
+    "type": "multiple",
+    "enonce": "Le procédé de l'étalonnage externe repose sur :",
+    "options": [
+      "La comparaison de deux chromatogrammes obtenus successivement",
+      "L'absence de changement des conditions de réglage de l'appareil entre les deux analyses",
+      "L'ajout d'une substance non présente dans l'échantillon",
+      "Le choix d'un des composés du mélange comme étalon",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Il compare deux chromatogrammes (référence puis échantillon) obtenus successivement sans changer les réglages. L'ajout d'une substance absente de l'échantillon correspond à l'étalonnage interne ; le choix d'un composé du mélange, à la normalisation interne.",
+    "source": {
+      "page": 3,
+      "extrait": "la comparaison de deux chromatogrammes obtenus successivement sans changer les conditions de réglage de l'appareil."
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage externe"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-022",
+    "type": "multiple",
+    "enonce": "En étalonnage externe, le chromatogramme de référence est obtenu :",
+    "options": [
+      "En injectant un volume V contenant la substance de référence du composé à doser",
+      "À une concentration connue Créf",
+      "En mesurant ensuite l'aire du pic Aréf",
+      "En injectant un volume différent de celui de l'échantillon",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "On injecte un volume V contenant la substance de référence à concentration connue Créf puis on mesure Aréf. Le volume doit être le même que pour l'échantillon.",
+    "source": {
+      "page": 3,
+      "extrait": "On injecte dans la colonne un volume V contenant un composé M (substance de référence du composé qui fait l'objet du dosage)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage externe"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-023",
+    "type": "unique",
+    "enonce": "En étalonnage externe, la concentration de l'échantillon s'écrit :",
+    "options": [
+      "Céch = Créf × Aéch / Aréf",
+      "Céch = Créf × Aréf / Aéch",
+      "Céch = Aéch / (Créf × Aréf)",
+      "Céch = K × CE × Aéch / AE",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "mréf = Créf V = K Aréf et méch = Céch V = K Aéch ; d'où Céch = Créf × Aéch / Aréf. La formule avec CE et AE est celle de l'étalonnage interne.",
+    "source": {
+      "page": 3,
+      "extrait": "Céch = Créf  Aéch / Aréf"
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage externe",
+      "formule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-024",
+    "type": "multiple",
+    "enonce": "En étalonnage externe, la relation mréf = Créf V = K Aréf :",
+    "options": [
+      "Concerne le chromatogramme de référence",
+      "Fait intervenir le même facteur K que pour l'échantillon",
+      "Suppose le même volume injecté V que pour l'échantillon",
+      "Permet d'éliminer K dans le rapport Céch / Créf",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Pour le chromatogramme de référence mréf = Créf V = K Aréf ; avec le même volume et le même facteur K pour l'échantillon, K et V s'éliminent dans le rapport.",
+    "source": {
+      "page": 3,
+      "extrait": "REMARQUE 1 : même volume et même facteur K"
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage externe"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-025",
+    "type": "multiple",
+    "enonce": "Pour améliorer la précision de l'étalonnage externe :",
+    "options": [
+      "On trace une courbe d'étalonnage",
+      "On injecte des volumes égaux d'une série de plusieurs solutions étalons",
+      "On déduit Céch à partir de la droite d'étalonnage",
+      "On injecte des volumes croissants d'une même solution étalon",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Remarque 2 du cours : courbe d'étalonnage obtenue en injectant des volumes égaux d'une série de solutions étalons, puis lecture de Céch sur la droite. Les volumes ne sont pas croissants.",
+    "source": {
+      "page": 3,
+      "extrait": "on trace une courbe d'étalonnage en injectant des volumes égaux d'une série de plusieurs solutions étalons"
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage externe",
+      "courbe d'étalonnage"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-026",
+    "type": "multiple",
+    "enonce": "La méthode de l'étalonnage externe exige :",
+    "options": [
+      "Une excellente reproductibilité des volumes injectés",
+      "L'invariance des conditions chromatographiques pendant les deux étapes de l'analyse",
+      "Un étalon non présent dans l'échantillon",
+      "Que tous les solutés du mélange soient élués et détectés",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "L'étalonnage externe exige une excellente reproductibilité des volumes injectés et l'invariance des conditions chromatographiques. Les deux autres exigences concernent l'étalonnage interne et la normalisation interne.",
+    "source": {
+      "page": 4,
+      "extrait": "exige une excellente reproductibilité des volumes injectés, nécessite aussi l'invariance des conditions chromatographiques"
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage externe"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-027",
+    "type": "multiple",
+    "enonce": "Les erreurs liées à l'imprécision sur le volume d'échantillon injecté en étalonnage externe ont été réduites grâce :",
+    "options": [
+      "À la vanne à boucle d'échantillonnage",
+      "À l'injecteur automatique",
+      "Aux intégrateurs électroniques",
+      "À l'ajout d'un étalon interne",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le cours cite l'utilisation de la vanne à boucle d'échantillonnage et de l'injecteur automatique. Les intégrateurs servent à la mesure des aires.",
+    "source": {
+      "page": 4,
+      "extrait": "grâce à l'utilisation de vanne à boucle d'échantillonnage et d'injecteur automatique."
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage externe",
+      "injection"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-028",
+    "type": "unique",
+    "enonce": "En étalonnage externe, une solution de référence à 10 mg/L donne une aire de 500 ; l'échantillon, injecté dans les mêmes conditions, donne une aire de 750. La concentration de l'échantillon vaut :",
+    "options": [
+      "15 mg/L",
+      "6,67 mg/L",
+      "7,5 mg/L",
+      "37,5 mg/L",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Céch = Créf × Aéch / Aréf = 10 × 750 / 500 = 15 mg/L.",
+    "source": {
+      "page": 3,
+      "extrait": "Céch = Créf  Aéch / Aréf"
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage externe",
+      "calcul"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-029",
+    "type": "multiple",
+    "enonce": "La méthode de l'étalonnage interne :",
+    "options": [
+      "Compare les aires des pics des produits à analyser avec l'aire d'un étalon interne",
+      "Utilise un étalon interne non présent dans l'échantillon",
+      "L'étalon interne est introduit à une concentration connue dans l'échantillon",
+      "L'étalon interne est analysé séparément de l'échantillon",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'étalon interne, substance non présente dans l'échantillon, est introduit à concentration connue dans l'échantillon ; on compare les aires. L'analyse séparée caractérise l'étalonnage externe.",
+    "source": {
+      "page": 4,
+      "extrait": "l'aire d'un composé de référence ou étalon interne (substance non présente dans l'échantillon), introduit à une concentration connu dans l'échantillon."
+    },
+    "difficulte": 1,
+    "tags": [
+      "étalonnage interne"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-030",
+    "type": "multiple",
+    "enonce": "Critères de choix de l'étalon interne :",
+    "options": [
+      "Il doit être pur",
+      "Il doit être proche chimiquement et physiquement du composé à analyser (volatilité, polarité)",
+      "Il doit être inerte vis-à-vis de la phase mobile et des composés de l'échantillon",
+      "Son pic doit être bien séparé de tous ceux qui forment le chromatogramme",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Les quatre critères du cours : pur et proche chimiquement/physiquement ; inerte vis-à-vis de la phase mobile et des composés ; pic bien séparé ; propriétés voisines vis-à-vis du système de détection.",
+    "source": {
+      "page": 4,
+      "extrait": "doit être pur, proche chimiquement et physiquement du composé à analyser (volatilité, polarité)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "étalonnage interne",
+      "critères"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-031",
+    "type": "multiple",
+    "enonce": "L'étalon interne doit :",
+    "options": [
+      "Être présent naturellement dans l'échantillon",
+      "Avoir des propriétés voisines du composé à analyser vis-à-vis du système de détection",
+      "Être réactif vis-à-vis des composés de l'échantillon",
+      "Avoir un pic confondu avec celui du composé à doser",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "L'étalon interne est une substance non présente dans l'échantillon, inerte, dont le pic est bien séparé, et ayant des propriétés voisines vis-à-vis du système de détection.",
+    "source": {
+      "page": 4,
+      "extrait": "propriétés voisines vis-à-vis du système de détection."
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage interne",
+      "critères"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-032",
+    "type": "multiple",
+    "enonce": "Les propriétés citées pour la proximité physique entre l'étalon interne et le composé à analyser sont :",
+    "options": [
+      "La volatilité",
+      "La polarité",
+      "La couleur",
+      "La masse molaire",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le cours cite entre parenthèses la volatilité et la polarité.",
+    "source": {
+      "page": 4,
+      "extrait": "proche chimiquement et physiquement du composé à analyser (volatilité, polarité)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage interne",
+      "critères"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-033",
+    "type": "multiple",
+    "enonce": "Concernant le moment d'introduction de l'étalon interne :",
+    "options": [
+      "Il est préférable, si nécessaire, de l'introduire dès le début du traitement des échantillons",
+      "Le traitement des échantillons peut comprendre extraction, concentration et formation des dérivés",
+      "Introduit dès le début, il devient le témoin de la bonne réalisation de ces étapes",
+      "Il doit obligatoirement être ajouté juste avant l'injection",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "N.B. du cours : il est préférable d'introduire l'étalon dès le début du traitement (extraction, concentration, formation des dérivés) ; il devient alors le témoin de leur bonne réalisation.",
+    "source": {
+      "page": 4,
+      "extrait": "devient donc le témoin de leur bonne réalisation."
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage interne"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-034",
+    "type": "unique",
+    "enonce": "En étalonnage interne, la concentration de l'échantillon s'écrit :",
+    "options": [
+      "Céch = CE × (Kéch / KE) × (Aéch / AE)",
+      "Céch = CE × (KE / Kéch) × (Aéch / AE)",
+      "Céch = CE × (Kéch / KE) × (AE / Aéch)",
+      "Céch = Créf × Aéch / Aréf",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Céch / CE = (Kéch / KE) × (Aéch / AE), d'où Céch = CE × (Kéch / KE) × (Aéch / AE). La dernière formule est celle de l'étalonnage externe.",
+    "source": {
+      "page": 5,
+      "extrait": "KE et Kéch : coefficient de proportionnalité ou de réponse pour l'étalon et pour la substance."
+    },
+    "difficulte": 3,
+    "tags": [
+      "étalonnage interne",
+      "formule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-035",
+    "type": "multiple",
+    "enonce": "Dans la formule de l'étalonnage interne :",
+    "options": [
+      "CE est la concentration connue de l'étalon interne",
+      "AE est l'aire de l'étalon interne",
+      "Aéch est l'aire de la substance",
+      "KE et Kéch sont déterminés à l'aide d'un chromatogramme d'étalonnage",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "CE : concentration de l'étalon (connue) ; AE : aire de l'étalon ; Aéch : aire de la substance ; KE et Kéch : coefficients de réponse déterminés à l'aide d'un chromatogramme d'étalonnage.",
+    "source": {
+      "page": 5,
+      "extrait": "Ces coefficients sont déterminés à l'aide d'un chromatogramme d'étalonnage."
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage interne",
+      "formule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-036",
+    "type": "unique",
+    "enonce": "En étalonnage interne, on pose K égal à :",
+    "options": [
+      "Kéch / KE",
+      "KE / Kéch",
+      "Kéch × KE",
+      "AE / Aéch",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "On pose K = Kéch / KE, d'où Céch = K × CE × Aéch / AE (équation 1).",
+    "source": {
+      "page": 5,
+      "extrait": "On pose K = Kéch / KE"
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage interne",
+      "formule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-037",
+    "type": "multiple",
+    "enonce": "En étalonnage interne, la concentration inconnue Céch est déterminée :",
+    "options": [
+      "À partir de l'équation Céch = K × CE × Aéch / AE",
+      "À partir d'une courbe d'étalonnage",
+      "Uniquement par triangulation",
+      "Sans connaître la concentration de l'étalon",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Céch est déterminée soit à partir de l'équation (1), soit à partir d'une courbe d'étalonnage ; CE doit être connue.",
+    "source": {
+      "page": 5,
+      "extrait": "La concentration inconnue Céch est déterminée soit à partir de l'équation (1), soit à partir d'une courbe d'étalonnage."
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage interne"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-038",
+    "type": "multiple",
+    "enonce": "Avantages de la méthode de l'étalonnage interne :",
+    "options": [
+      "C'est une méthode générale",
+      "Elle offre une meilleure précision",
+      "Les erreurs introduites par l'injection de l'échantillon sont minimisées",
+      "Le risque de variation des conditions chromatographiques est minimisé",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "L'étalonnage interne est une méthode générale offrant une meilleure précision ; les erreurs d'injection et le risque de variation des conditions sont minimisés.",
+    "source": {
+      "page": 5,
+      "extrait": "est une méthode générale qui offre une meilleure précision."
+    },
+    "difficulte": 1,
+    "tags": [
+      "étalonnage interne",
+      "avantages"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-039",
+    "type": "unique",
+    "enonce": "L'inconvénient principal de l'étalonnage interne cité dans le cours est :",
+    "options": [
+      "Qu'il exige la recherche et le bon choix de l'étalon interne",
+      "Qu'il exige une excellente reproductibilité des volumes injectés",
+      "Qu'il est réservé aux mélanges dont tous les solutés sont élués",
+      "Qu'il ne s'applique qu'aux traces",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "L'étalonnage interne exige la recherche et le bon choix de l'étalon interne. La reproductibilité des volumes est l'exigence de l'étalonnage externe.",
+    "source": {
+      "page": 5,
+      "extrait": "Elle exige néanmoins la recherche et le bon choix de l'étalon interne."
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage interne"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-040",
+    "type": "multiple",
+    "enonce": "Réalisation de l'étalonnage interne :",
+    "options": [
+      "On injecte un volume V contenant l'échantillon",
+      "On ajoute à l'échantillon une quantité connue d'étalon interne",
+      "On mesure les aires des deux pics (substance et étalon)",
+      "On réalise deux injections successives séparées (étalon puis échantillon)",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "On injecte un volume V de l'échantillon auquel on a ajouté une quantité connue d'étalon interne, puis on mesure les aires des deux pics sur le même chromatogramme.",
+    "source": {
+      "page": 5,
+      "extrait": "On injecte un volume V contenant l'échantillon à analyser dans le quel on ajoute une quantité connue de l'étalon interne"
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage interne"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-041",
+    "type": "unique",
+    "enonce": "En étalonnage interne, avec CE = 20 mg/L, K = Kéch/KE = 1, Aéch = 300 et AE = 600, la concentration de l'échantillon vaut :",
+    "options": [
+      "10 mg/L",
+      "40 mg/L",
+      "20 mg/L",
+      "0,5 mg/L",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Céch = K × CE × Aéch / AE = 1 × 20 × 300 / 600 = 10 mg/L.",
+    "source": {
+      "page": 5,
+      "extrait": "Céch = K. CE Aéch / AE (1)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "étalonnage interne",
+      "calcul"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-042",
+    "type": "multiple",
+    "enonce": "Comparaison des méthodes d'étalonnage externe et interne :",
+    "options": [
+      "L'étalonnage interne minimise les erreurs liées à l'injection de l'échantillon",
+      "L'étalonnage externe exige une excellente reproductibilité des volumes injectés",
+      "En étalonnage externe, l'étalon est analysé séparément de l'échantillon",
+      "En étalonnage interne, l'étalon est une substance non présente dans l'échantillon",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Toutes les affirmations sont conformes au cours.",
+    "source": {
+      "page": 5,
+      "extrait": "Les erreurs introduites par l'injection de l'échantillon et le risque de variation des conditions chromatographiques sont minimisées."
+    },
+    "difficulte": 2,
+    "tags": [
+      "comparaison des méthodes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-043",
+    "type": "unique",
+    "enonce": "La méthode qui offre une meilleure précision et minimise les erreurs d'injection est :",
+    "options": [
+      "L'étalonnage interne",
+      "L'étalonnage externe",
+      "La triangulation",
+      "L'analyse qualitative",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours présente l'étalonnage interne comme une méthode générale offrant une meilleure précision, minimisant les erreurs d'injection.",
+    "source": {
+      "page": 5,
+      "extrait": "est une méthode générale qui offre une meilleure précision."
+    },
+    "difficulte": 2,
+    "tags": [
+      "comparaison des méthodes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-044",
+    "type": "multiple",
+    "enonce": "La normalisation interne :",
+    "options": [
+      "Consiste à déterminer la proportion de tous les constituants d'un mélange donné",
+      "Est réservée aux mélanges dont tous les solutés ont été élués et détectés",
+      "Exige des pics bien séparés",
+      "Utilise un étalon interne ajouté, non présent dans le mélange",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La normalisation interne détermine la proportion de tous les constituants ; elle est réservée aux mélanges entièrement élués et détectés, avec des pics bien séparés. On n'ajoute pas d'étalon : on choisit un des composés du mélange comme étalon interne.",
+    "source": {
+      "page": 6,
+      "extrait": "Méthode consistant à déterminer la proportion de tous les constituants d'un mélange donné."
+    },
+    "difficulte": 1,
+    "tags": [
+      "normalisation interne"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-045",
+    "type": "unique",
+    "enonce": "En normalisation interne, l'étalon interne est :",
+    "options": [
+      "Un des composés du mélange",
+      "Une substance ajoutée non présente dans l'échantillon",
+      "La substance à doser ajoutée en quantités croissantes",
+      "Une solution analysée séparément",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La méthode est proche de l'étalon interne, mais au lieu d'ajouter un étalon, on choisit un des composés du mélange comme étalon interne.",
+    "source": {
+      "page": 6,
+      "extrait": "au lieu d'ajouter un étalon interne, on choisit un des composés du mélange comme étalon interne."
+    },
+    "difficulte": 2,
+    "tags": [
+      "normalisation interne"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-046",
+    "type": "unique",
+    "enonce": "La normalisation interne est une méthode proche de :",
+    "options": [
+      "L'étalonnage interne",
+      "L'étalonnage externe",
+      "La méthode des ajouts dosés",
+      "La triangulation",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours précise que la normalisation interne est proche de l'étalon interne.",
+    "source": {
+      "page": 6,
+      "extrait": "La méthode est proche de l'étalon interne"
+    },
+    "difficulte": 1,
+    "tags": [
+      "normalisation interne"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-047",
+    "type": "multiple",
+    "enonce": "La normalisation interne ne peut pas être appliquée :",
+    "options": [
+      "Lorsqu'un des solutés du mélange n'est pas élué",
+      "Lorsqu'un des solutés n'est pas détecté",
+      "Lorsque les pics ne sont pas bien séparés",
+      "Lorsque tous les solutés sont élués, détectés et donnent des pics bien séparés",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Elle est réservée aux mélanges dont tous les solutés ont été élués et détectés sous forme de pics bien séparés ; elle est donc inapplicable dans les trois premiers cas.",
+    "source": {
+      "page": 6,
+      "extrait": "réservée aux mélanges dont tous les solutés ont été élués et détectés se présentant sous forme de pics bien séparés."
+    },
+    "difficulte": 2,
+    "tags": [
+      "normalisation interne"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-048",
+    "type": "multiple",
+    "enonce": "La méthode des ajouts dosés :",
+    "options": [
+      "Permet le dosage des traces d'un produit dans un échantillon",
+      "Augmente le signal de réponse par des ajouts dosés",
+      "Utilise comme étalon la substance à doser elle-même",
+      "Utilise des quantités croissantes et exactement connues d'étalon",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Les ajouts dosés permettent le dosage des traces en augmentant le signal par ajout, en quantités croissantes et exactement connues, d'un étalon qui est la substance à doser elle-même.",
+    "source": {
+      "page": 6,
+      "extrait": "Méthode permettant le dosage des traces d'un produit (concentration très faible) dans un échantillon"
+    },
+    "difficulte": 1,
+    "tags": [
+      "ajouts dosés"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-049",
+    "type": "unique",
+    "enonce": "Dans la méthode des ajouts dosés, l'étalon ajouté à la solution échantillon est :",
+    "options": [
+      "La substance à doser elle-même",
+      "Une substance non présente dans l'échantillon",
+      "Un des autres composés du mélange",
+      "La phase mobile pure",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "On additionne à la solution échantillon un étalon qui représente la substance à doser elle-même.",
+    "source": {
+      "page": 6,
+      "extrait": "Addition à la solution échantillon, d'un étalon qui représente la substance à doser elle-même."
+    },
+    "difficulte": 1,
+    "tags": [
+      "ajouts dosés"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-050",
+    "type": "unique",
+    "enonce": "Après un ajout dosé, sur le deuxième chromatogramme :",
+    "options": [
+      "On constate l'accroissement de l'aire du pic à analyser uniquement",
+      "Tous les pics du chromatogramme augmentent",
+      "Un nouveau pic apparaît, bien séparé du pic à analyser",
+      "L'aire du pic à analyser diminue",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Seule l'aire du pic à analyser augmente, puisque l'étalon ajouté est la substance à doser elle-même.",
+    "source": {
+      "page": 6,
+      "extrait": "on constate l'accroissement de l'aire du pic à analyser uniquement."
+    },
+    "difficulte": 2,
+    "tags": [
+      "ajouts dosés"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-051",
+    "type": "multiple",
+    "enonce": "La méthode des ajouts dosés nécessite :",
+    "options": [
+      "De posséder le produit étalon pur",
+      "Un produit étalon en quantité suffisante pour répéter l'injection",
+      "Une grande reproductibilité d'injection",
+      "Que tous les solutés du mélange soient élués et détectés",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Elle nécessite le produit étalon pur en quantité suffisante pour répéter l'injection et une grande reproductibilité d'injection. L'élution de tous les solutés est l'exigence de la normalisation interne.",
+    "source": {
+      "page": 6,
+      "extrait": "De posséder le produit étalon pur en quantité suffisante pour répéter l'injection."
+    },
+    "difficulte": 2,
+    "tags": [
+      "ajouts dosés"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-052",
+    "type": "unique",
+    "enonce": "La méthode la plus adaptée au dosage d'un produit présent à l'état de traces (concentration très faible) est :",
+    "options": [
+      "La méthode des ajouts dosés",
+      "La normalisation interne",
+      "L'étalonnage externe",
+      "L'analyse qualitative",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La méthode des ajouts dosés permet le dosage des traces en augmentant le signal de réponse.",
+    "source": {
+      "page": 6,
+      "extrait": "le dosage des traces d'un produit (concentration très faible) dans un échantillon en augmentant le signal de réponse"
+    },
+    "difficulte": 1,
+    "tags": [
+      "ajouts dosés"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-053",
+    "type": "multiple",
+    "enonce": "Principe de la méthode des ajouts dosés :",
+    "options": [
+      "On analyse d'abord l'échantillon seul et on obtient un premier chromatogramme",
+      "On ajoute l'étalon en quantités décroissantes",
+      "On obtient un deuxième chromatogramme après ajout",
+      "L'étalon est ajouté en quantités exactement connues",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      2,
+      3
+    ],
+    "explication": "Premier chromatogramme de l'échantillon, puis ajout de l'étalon en quantités croissantes (et non décroissantes) et exactement connues, d'où un deuxième chromatogramme.",
+    "source": {
+      "page": 6,
+      "extrait": "L'étalon est ajouté en quantités croissantes et exactement connues"
+    },
+    "difficulte": 2,
+    "tags": [
+      "ajouts dosés"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-054",
+    "type": "multiple",
+    "enonce": "Associez correctement méthode et étalon utilisé :",
+    "options": [
+      "Étalonnage externe : solution étalon analysée séparément de l'échantillon",
+      "Étalonnage interne : substance non présente dans l'échantillon, ajoutée à concentration connue",
+      "Normalisation interne : un des composés du mélange",
+      "Ajouts dosés : la substance à doser elle-même",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Chaque association est conforme au cours.",
+    "source": {
+      "page": 6,
+      "extrait": "on choisit un des composés du mélange comme étalon interne."
+    },
+    "difficulte": 2,
+    "tags": [
+      "comparaison des méthodes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-055",
+    "type": "multiple",
+    "enonce": "Méthodes exigeant une grande (ou excellente) reproductibilité des injections :",
+    "options": [
+      "L'étalonnage externe",
+      "La méthode des ajouts dosés",
+      "L'étalonnage interne",
+      "La normalisation interne",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le cours exige une excellente reproductibilité des volumes injectés pour l'étalonnage externe et une grande reproductibilité d'injection pour les ajouts dosés. L'étalonnage interne minimise au contraire les erreurs d'injection.",
+    "source": {
+      "page": 6,
+      "extrait": "une grande reproductibilité d'injection."
+    },
+    "difficulte": 3,
+    "tags": [
+      "comparaison des méthodes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/qcm-056",
+    "type": "multiple",
+    "enonce": "Concernant l'analyse quantitative en chromatographie, quelle(s) proposition(s) est (sont) fausse(s) ?",
+    "options": [
+      "L'aire du pic est inversement proportionnelle à la quantité injectée",
+      "L'étalonnage externe exige l'invariance des conditions chromatographiques",
+      "La normalisation interne détermine la proportion de tous les constituants",
+      "La méthode des ajouts dosés sert au dosage des traces",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "L'aire est proportionnelle (et non inversement) à la quantité : m = K × A. Les autres propositions sont exactes.",
+    "source": {
+      "page": 1,
+      "extrait": "m =KxA"
+    },
+    "difficulte": 2,
+    "tags": [
+      "synthèse"
+    ],
+    "origine": "genere"
+  }
+]

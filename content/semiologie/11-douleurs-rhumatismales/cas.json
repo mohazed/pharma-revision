@@ -1,0 +1,286 @@
+[
+  {
+    "id": "semiologie/11-douleurs-rhumatismales/cas-001",
+    "titre": "Genoux douloureux le soir chez une patiente en surpoids",
+    "enonce": "Mme K., 63 ans, en surpoids, vient à l'officine pour des douleurs des deux genoux. Elles sont aggravées par la marche et les escaliers, calmées par le repos, maximales en fin de journée ; elles ne la réveillent pas la nuit. Elle ressent une raideur en début de journée. Pas de rougeur, pas de fièvre, pas d'altération de l'état général. Elle prend du paracétamol « quand ça fait mal » et souhaite acheter un anti-inflammatoire par voie orale.",
+    "questions": [
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-001-q1",
+        "type": "unique",
+        "enonce": "Le type de douleur décrit est :",
+        "options": [
+          "Mécanique",
+          "Inflammatoire",
+          "Traumatique",
+          "Neurologique",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Aggravée par l'activité, calmée par le repos, prédominant en fin de journée, sans recrudescence nocturne : douleur mécanique.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-001-q2",
+        "type": "multiple",
+        "enonce": "Les éléments qui orientent vers une arthrose sont :",
+        "options": [
+          "La douleur mécanique",
+          "L'absence de rougeur locale",
+          "L'absence de signes généraux",
+          "Le surpoids, facteur aggravant",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Douleur mécanique, absence de rougeur et de signes généraux, et surpoids (facteur aggravant de l'arthrose) orientent vers une arthrose des genoux, articulations très sollicitées.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-001-q3",
+        "type": "multiple",
+        "enonce": "Les conseils non médicamenteux adaptés sont :",
+        "options": [
+          "Perdre du poids",
+          "Pratiquer une activité physique douce et régulière",
+          "Modérer le port de charges lourdes",
+          "Rester immobile le plus longtemps possible",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Perte de poids, activité physique douce et régulière et modération des charges lourdes sont conseillées ; il faut au contraire éviter la station immobile trop longtemps.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-001-q4",
+        "type": "multiple",
+        "enonce": "Concernant son traitement :",
+        "options": [
+          "Il faut lui faire respecter la posologie du paracétamol pour éviter le surdosage",
+          "Les AINS par voie orale exposent à des troubles digestifs",
+          "La glucosamine chondroïtine vise à renforcer le cartilage",
+          "Il existe un traitement spécifique qui guérit l'arthrose",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Le pharmacien veille à la posologie du paracétamol et signale les troubles digestifs des AINS oraux. L'arthrose n'a pas de traitement spécifique : on cherche à ralentir la progression (glucosamine chondroïtine, acide hyaluronique intra-articulaire).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-001-q5",
+        "type": "unique",
+        "enonce": "La prise en charge globale de l'arthrose est :",
+        "options": [
+          "Étiologique",
+          "Symptomatique",
+          "Immunosuppressive",
+          "Antibiotique",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "L'arthrose, douleur mécanique, requiert une prise en charge symptomatique.",
+        "difficulte": 1,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/11-douleurs-rhumatismales/cas-002",
+    "titre": "Mains gonflées et réveils nocturnes",
+    "enonce": "M. B., 41 ans, présente depuis 4 mois des douleurs des poignets et des petites articulations des mains. Elles le réveillent la nuit et s'accompagnent d'un dérouillage matinal d'environ une heure ; elles s'améliorent quand il bouge. Les articulations sont rouges et gonflées. Il se sent fatigué et a perdu du poids. Son bilan montre un syndrome inflammatoire biologique.",
+    "questions": [
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-002-q1",
+        "type": "unique",
+        "enonce": "Le type de douleur est :",
+        "options": [
+          "Mécanique",
+          "Inflammatoire",
+          "Traumatique",
+          "Dégénératif",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "Douleur nocturne, améliorée par l'activité, avec dérouillage matinal de plus de 30 minutes : douleur inflammatoire.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-002-q2",
+        "type": "unique",
+        "enonce": "Selon sa durée d'évolution, cette douleur est :",
+        "options": [
+          "Aiguë",
+          "Chronique",
+          "Récente",
+          "Transitoire",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "Plus de 3 mois d'évolution : douleur chronique.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-002-q3",
+        "type": "multiple",
+        "enonce": "Les éléments en faveur d'une arthrite plutôt que d'une arthrose sont :",
+        "options": [
+          "La rougeur locale",
+          "Les signes généraux (fatigue, perte de poids)",
+          "Le syndrome inflammatoire biologique",
+          "La douleur inflammatoire",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Rougeur, signes généraux, syndrome inflammatoire biologique et douleur inflammatoire caractérisent l'arthrite.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-002-q4",
+        "type": "multiple",
+        "enonce": "Parmi les étiologies d'arthrite de type rhumatisme inflammatoire chronique citées dans le cours :",
+        "options": [
+          "La polyarthrite rhumatoïde",
+          "Le lupus",
+          "Les spondyloarthrites",
+          "La chondrocalcinose",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Polyarthrite rhumatoïde, lupus et spondyloarthrites sont des rhumatismes inflammatoires chroniques ; la chondrocalcinose est un rhumatisme microcristallin.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-002-q5",
+        "type": "multiple",
+        "enonce": "Le rôle du pharmacien comprend :",
+        "options": [
+          "L'orienter vers un spécialiste (rhumatologie)",
+          "Lui expliquer qu'un traitement de fond par immunosuppresseur ou biothérapie relève d'une prescription spécialisée",
+          "Améliorer l'observance thérapeutique",
+          "Lui conseiller une activité physique intense pendant la poussée",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Le pharmacien oriente vers le spécialiste, explique la maladie et le traitement, et améliore l'observance. L'activité physique est douce et régulière, hormis lors des poussées inflammatoires.",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/11-douleurs-rhumatismales/cas-003",
+    "titre": "Patient goutteux en crise",
+    "enonce": "M. S., 55 ans, connu pour une goutte, se présente avec un genou droit douloureux, rouge et gonflé depuis la veille. La douleur est présente au repos et la nuit. Il demande un anti-inflammatoire par voie orale et veut savoir s'il doit continuer son footing quotidien.",
+    "questions": [
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-003-q1",
+        "type": "unique",
+        "enonce": "La goutte est classée parmi les :",
+        "options": [
+          "Rhumatismes inflammatoires chroniques",
+          "Rhumatismes microcristallins",
+          "Arthrites réactionnelles",
+          "Pathologies dégénératives",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "Le cours classe la goutte, avec la chondrocalcinose, parmi les rhumatismes microcristallins, cause d'arthrite.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-003-q2",
+        "type": "multiple",
+        "enonce": "Le tableau actuel comporte :",
+        "options": [
+          "Une rougeur locale, en faveur d'une arthrite",
+          "Un gonflement articulaire",
+          "Une douleur de type inflammatoire",
+          "Une douleur de type mécanique",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Douleur au repos et nocturne, rougeur et gonflement : arthrite avec douleur inflammatoire.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-003-q3",
+        "type": "multiple",
+        "enonce": "Les conseils du pharmacien sont :",
+        "options": [
+          "Rappeler l'hygiène alimentaire",
+          "Signaler que les AINS par voie orale causent des troubles digestifs",
+          "Suspendre l'activité physique pendant la poussée inflammatoire",
+          "Se déplacer avec une canne lors de la crise",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Le cours cite l'hygiène alimentaire (goutte), les troubles digestifs des AINS oraux, l'activité physique hormis lors des poussées et la canne lors des crises.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/11-douleurs-rhumatismales/cas-003-q4",
+        "type": "multiple",
+        "enonce": "En cas de crise aiguë, le cours mentionne la possibilité d'utiliser :",
+        "options": [
+          "Les anti-inflammatoires",
+          "Les corticoïdes",
+          "L'acide hyaluronique intra-articulaire",
+          "La glucosamine chondroïtine",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Anti-inflammatoires et corticoïdes (en cas de crise aiguë) gèrent l'inflammation. L'acide hyaluronique et la glucosamine chondroïtine concernent l'arthrose.",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  }
+]

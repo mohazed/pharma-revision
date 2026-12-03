@@ -1,0 +1,267 @@
+[
+  {
+    "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-001",
+    "titre": "Cas pratique : choix d'une forme orale pour un enfant diabétique",
+    "enonce": "Un enfant de 6 ans, diabétique, présente des difficultés à avaler les comprimés. Le médecin souhaite lui prescrire un traitement par voie orale sous une forme liquide multidose permettant d'adapter la dose à son poids.",
+    "questions": [
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-001-q1",
+        "type": "multiple",
+        "enonce": "Les avantages des formes liquides orales qui justifient ce choix sont :",
+        "options": [
+          "L'adaptation aux enfants",
+          "L'adaptation aux sujets ayant des troubles de la déglutition",
+          "La facilité d'ajustement des doses en multidose",
+          "Une action plus lente des PA",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Les formes liquides orales sont adaptées aux enfants et aux troubles de la déglutition, et la forme multidose facilite l'ajustement des doses ; l'action des PA est rapide.",
+        "difficulte": 1,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-001-q2",
+        "type": "multiple",
+        "enonce": "Pour cet enfant diabétique, un sirop sans sucre pourrait être formulé avec :",
+        "options": [
+          "Du sorbitol",
+          "De l'aspartam",
+          "Des épaississants pour obtenir une viscosité voisine de celle du sirop de saccharose",
+          "Du saccharose à 65 %",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Les sirops sans sucre utilisent des polyols (sorbitol…) ou des édulcorants (aspartam…) avec des épaississants ; ils sont intéressants pour les diabétiques. Le saccharose 65 % correspond au sirop de sucre.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-001-q3",
+        "type": "unique",
+        "enonce": "Pour améliorer la conservation de ce sirop, l'ajout d'alcool est :",
+        "options": [
+          "Déconseillé, car il s'agit d'un sirop pour enfant",
+          "Obligatoire",
+          "Recommandé chez l'enfant",
+          "Sans aucun intérêt pour la conservation",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "L'alcool facilite la conservation mais il est déconseillé dans le cas des sirops pour enfants ; on peut recourir à des conservateurs antimicrobiens pour certaines formules.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-001-q4",
+        "type": "multiple",
+        "enonce": "Le flacon multidose peut être accompagné de :",
+        "options": [
+          "Une cuillère",
+          "Un godet",
+          "Une seringue",
+          "Une ampoule à deux pointes",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Les conditionnements multidoses sont associés à des dispositifs de mesure : cuillère, seringue, compte-goutte, godet. L'ampoule à deux pointes est un conditionnement unidose.",
+        "difficulte": 1,
+        "tags": [],
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-002",
+    "titre": "Cas pratique : préparation d'un sirop de sucre à l'officine",
+    "enonce": "Un pharmacien doit préparer un sirop de sucre qui servira de base à un sirop médicamenteux. Il dispose de 500 g d'eau distillée et hésite entre la dissolution à froid et la dissolution à chaud au bain-marie en vase ouvert.",
+    "questions": [
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-002-q1",
+        "type": "unique",
+        "enonce": "S'il choisit la dissolution à froid, la masse de sucre à utiliser est :",
+        "options": [
+          "900 g",
+          "825 g",
+          "500 g",
+          "225 g",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "À froid : 180 g de sucre pour 100 g de solvant, soit 5 × 180 = 900 g pour 500 g d'eau.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-002-q2",
+        "type": "unique",
+        "enonce": "S'il choisit la dissolution à chaud en vase ouvert, la masse de sucre à utiliser est :",
+        "options": [
+          "900 g",
+          "825 g",
+          "650 g",
+          "1 000 g",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "À chaud en vase ouvert : 165 g de sucre pour 100 g de solvant, soit 5 × 165 = 825 g.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-002-q3",
+        "type": "multiple",
+        "enonce": "Concernant le choix du procédé :",
+        "options": [
+          "La dissolution à froid est préférable car elle évite l'altération du sucre par la chaleur",
+          "La dissolution à froid est très lente",
+          "La dissolution à chaud donne un sirop légèrement coloré en jaune",
+          "La dissolution à chaud est lente et difficile",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "À froid : préférable mais très lente. À chaud : facile et rapide, mais sirop légèrement jaune.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-002-q4",
+        "type": "multiple",
+        "enonce": "Après la préparation, il mesure une densité trop faible. Il doit :",
+        "options": [
+          "Considérer qu'il existe un risque de prolifération de microorganismes",
+          "Chauffer jusqu'à ébullition",
+          "Revérifier la densité à la fin de l'opération",
+          "Ajouter de l'eau",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Un sirop trop dilué expose à une prolifération de microorganismes : on chauffe jusqu'à ébullition puis on revérifie la densité. L'ajout d'eau corrige un sirop trop cuit.",
+        "difficulte": 3,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-002-q5",
+        "type": "unique",
+        "enonce": "La densité visée pour le sirop mesurée à 20 °C est de :",
+        "options": [
+          "1,32",
+          "1,26",
+          "1,65",
+          "1,80",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Le sirop doit avoir une densité de 1,32 à 20 °C ou 1,26 à 105 °C.",
+        "difficulte": 1,
+        "tags": [],
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-003",
+    "titre": "Cas pratique : contrôle et conservation d'un lot de sirop",
+    "enonce": "Au contrôle d'un lot de sirop de sucre conditionné en flacons multidoses avec godet doseur, on observe la présence de cristaux de saccharose au fond de certains flacons.",
+    "questions": [
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-003-q1",
+        "type": "unique",
+        "enonce": "La présence de cristaux de saccharose traduit un sirop :",
+        "options": [
+          "Trop concentré (trop cuit)",
+          "Trop dilué",
+          "Contaminé",
+          "Insuffisamment filtré",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Si le sirop est trop concentré (trop cuit), le saccharose se cristallise ; on corrige par ajout d'eau.",
+        "difficulte": 1,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-003-q2",
+        "type": "multiple",
+        "enonce": "Les contrôles applicables à ce sirop comprennent :",
+        "options": [
+          "L'examen polarimétrique d'une dilution au 1/10e",
+          "La détermination de la densité au densimètre",
+          "Le dosage du saccharose",
+          "L'uniformité de masse de la dose délivrée par le récipient multidose",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "explication": "Tous ces contrôles figurent dans le cours ; l'uniformité de masse de la dose délivrée concerne les récipients multidoses avec dispositif doseur.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/cas-003-q3",
+        "type": "multiple",
+        "enonce": "Pour la conservation de ce sirop :",
+        "options": [
+          "Flacons bien bouchés",
+          "Stockage dans un endroit frais",
+          "Attention à la date de péremption après ouverture",
+          "Stockage dans un endroit chaud pour éviter la cristallisation",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Les sirops sont conservés en flacons bien bouchés dans des endroits frais, avec attention à la date de péremption après ouverture.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      }
+    ]
+  }
+]

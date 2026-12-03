@@ -1,0 +1,117 @@
+[
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/tableau-001",
+    "titre": "Méthodes de détermination des concentrations",
+    "colonnes": [
+      "Méthode",
+      "Étalon",
+      "Principe / formule",
+      "Exigences",
+      "Intérêt"
+    ],
+    "lignes": [
+      [
+        "Étalonnage externe",
+        "Solution de référence de concentration connue, analysée séparément",
+        "Deux chromatogrammes successifs ; Céch = Créf × Aéch / Aréf",
+        "Excellente reproductibilité des volumes injectés ; invariance des conditions",
+        "Précision améliorée par courbe d'étalonnage"
+      ],
+      [
+        "Étalonnage interne",
+        "Substance non présente dans l'échantillon, ajoutée à concentration connue",
+        "Céch = K × CE × Aéch / AE ; K = Kéch / KE",
+        "Recherche et bon choix de l'étalon interne",
+        "Méthode générale, meilleure précision ; erreurs d'injection minimisées"
+      ],
+      [
+        "Normalisation interne",
+        "Un des composés du mélange",
+        "Proportion de tous les constituants",
+        "Tous les solutés élués et détectés, pics bien séparés",
+        "Composition complète du mélange"
+      ],
+      [
+        "Ajouts dosés",
+        "La substance à doser elle-même, en quantités croissantes connues",
+        "Accroissement de l'aire du seul pic à analyser",
+        "Étalon pur en quantité suffisante ; grande reproductibilité d'injection",
+        "Dosage des traces"
+      ]
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/tableau-002",
+    "titre": "Analyse qualitative et analyse quantitative",
+    "colonnes": [
+      "",
+      "Analyse qualitative",
+      "Analyse quantitative"
+    ],
+    "lignes": [
+      [
+        "Paramètre exploité",
+        "Grandeurs de rétention (temps, volume, distance)",
+        "Aire du pic (ou hauteur si pic étroit)"
+      ],
+      [
+        "Objectif",
+        "Identifier ; présence ou absence d'une substance",
+        "Déterminer la quantité ou la concentration"
+      ],
+      [
+        "Relation",
+        "—",
+        "m = K × A"
+      ]
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/carte-001",
+    "type": "carte",
+    "titre": "Applications de la chromatographie",
+    "racine": {
+      "label": "Applications de la chromatographie",
+      "enfants": [
+        {
+          "label": "Qualitative",
+          "enfants": [
+            {
+              "label": "Grandeurs de rétention",
+              "enfants": []
+            },
+            {
+              "label": "Identification, présence/absence",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Quantitative : m = K × A",
+          "enfants": [
+            {
+              "label": "Mesure de l'aire : triangulation, intégrateurs, logiciels",
+              "enfants": []
+            },
+            {
+              "label": "Étalonnage externe",
+              "enfants": []
+            },
+            {
+              "label": "Étalonnage interne",
+              "enfants": []
+            },
+            {
+              "label": "Normalisation interne",
+              "enfants": []
+            },
+            {
+              "label": "Ajouts dosés (traces)",
+              "enfants": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

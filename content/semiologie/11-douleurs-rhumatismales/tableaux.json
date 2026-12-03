@@ -1,0 +1,216 @@
+[
+  {
+    "id": "semiologie/11-douleurs-rhumatismales/tableau-001",
+    "titre": "Douleur mécanique et douleur inflammatoire",
+    "colonnes": [
+      "Caractère",
+      "Douleur mécanique",
+      "Douleur inflammatoire"
+    ],
+    "lignes": [
+      [
+        "Effet de l'activité",
+        "Aggravée",
+        "Améliorée"
+      ],
+      [
+        "Effet du repos",
+        "Calmée",
+        "Douleur au repos"
+      ],
+      [
+        "Moment prédominant",
+        "Fin de journée",
+        "Matin"
+      ],
+      [
+        "La nuit",
+        "Pas de recrudescence nocturne",
+        "Accentuation nocturne"
+      ],
+      [
+        "Dérouillage matinal",
+        "Absent",
+        "Prolongé, plus de 30 minutes"
+      ],
+      [
+        "Exemples",
+        "Arthrose, tendinopathie chronique, fracture, entorse",
+        "Arthrite"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/11-douleurs-rhumatismales/tableau-002",
+    "titre": "Arthrite et arthrose",
+    "colonnes": [
+      "Élément",
+      "Arthrite",
+      "Arthrose"
+    ],
+    "lignes": [
+      [
+        "Mécanisme",
+        "Inflammation de la membrane synoviale (synovite)",
+        "Atteinte dégénérative du cartilage (apoptose chondrocytaire)"
+      ],
+      [
+        "Os",
+        "Destruction de l'os sous-chondral, ostéolyse, érosions",
+        "Ostéocondensation sous-chondrale, ostéophytes"
+      ],
+      [
+        "Douleur",
+        "Inflammatoire",
+        "Mécanique"
+      ],
+      [
+        "Rougeur locale",
+        "Présente",
+        "Absente"
+      ],
+      [
+        "Gonflement",
+        "Présent",
+        "Présent (avec sensation de chaleur locale)"
+      ],
+      [
+        "Signes généraux",
+        "Présents",
+        "Absents"
+      ],
+      [
+        "Déformation",
+        "Présente",
+        "Tardive"
+      ],
+      [
+        "Syndrome inflammatoire biologique",
+        "Présent",
+        "Absent"
+      ],
+      [
+        "Liquide articulaire",
+        "Inflammatoire",
+        "Non inflammatoire"
+      ],
+      [
+        "Prise en charge",
+        "Étiologique",
+        "Symptomatique"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/11-douleurs-rhumatismales/tableau-003",
+    "titre": "Les trois temps de l'examen articulaire",
+    "colonnes": [
+      "Temps",
+      "Ce qu'on recherche"
+    ],
+    "lignes": [
+      [
+        "Inspection (patient déshabillé)",
+        "Rougeur, œdème ou tuméfaction, déformations, attitude vicieuse réductible ou non, amyotrophie, difficulté à faire un geste ou boiterie"
+      ],
+      [
+        "Palpation",
+        "Chaleur locale (dos de la main), points douloureux en regard des repères anatomiques, gonflement (épanchement) ou synovite"
+      ],
+      [
+        "Mobilisation (avec douceur)",
+        "Angle de mobilité : active (patient), passive (examinateur), contrariée (force contraire de l'examinateur)"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/11-douleurs-rhumatismales/carte-001",
+    "type": "carte",
+    "titre": "Douleurs rhumatismales",
+    "racine": {
+      "label": "Douleurs rhumatismales",
+      "enfants": [
+        {
+          "label": "Sémiologie",
+          "enfants": [
+            {
+              "label": "Interrogatoire : où, quand, comment, < ou > 3 mois",
+              "enfants": []
+            },
+            {
+              "label": "Examen : inspection, palpation, mobilisation",
+              "enfants": []
+            },
+            {
+              "label": "Horaire : mécanique ou inflammatoire",
+              "enfants": []
+            },
+            {
+              "label": "EVA 0–10 cm, retentissement fonctionnel",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Arthrite",
+          "enfants": [
+            {
+              "label": "Synovite, érosions",
+              "enfants": []
+            },
+            {
+              "label": "Douleur inflammatoire, rougeur, signes généraux",
+              "enfants": []
+            },
+            {
+              "label": "Infection, réactionnelle, RIC, microcristallin",
+              "enfants": []
+            },
+            {
+              "label": "Prise en charge étiologique",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Arthrose",
+          "enfants": [
+            {
+              "label": "Dégénérescence du cartilage, ostéophytes",
+              "enfants": []
+            },
+            {
+              "label": "Douleur mécanique, pas de rougeur",
+              "enfants": []
+            },
+            {
+              "label": "Rachis, doigts, genoux, hanche",
+              "enfants": []
+            },
+            {
+              "label": "Prise en charge symptomatique",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Pharmacien",
+          "enfants": [
+            {
+              "label": "Éducation, orientation, observance",
+              "enfants": []
+            },
+            {
+              "label": "Hygiène de vie, activité douce",
+              "enfants": []
+            },
+            {
+              "label": "Paracétamol, codéine, AINS, corticoïdes",
+              "enfants": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

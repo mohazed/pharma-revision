@@ -1,0 +1,57 @@
+[
+  {
+    "id": "semiologie/10-diabete-sucre/calcul-001",
+    "titre": "Calcul de l'IMC du patient diabétique",
+    "enonce": "Un patient diabétique pèse {poids} kg et mesure {taille} m. Calculez son indice de masse corporelle.",
+    "variables": {
+      "poids": {
+        "min": 50,
+        "max": 140,
+        "pas": 1,
+        "unite": "kg"
+      },
+      "taille": {
+        "min": 1.5,
+        "max": 1.95,
+        "pas": 0.01,
+        "unite": "m"
+      }
+    },
+    "formule": "poids / (taille * taille)",
+    "unite": "kg/m²",
+    "decimales": 1,
+    "etapes": [
+      "Taille² = taille × taille",
+      "IMC = Poids (kg) ÷ Taille² (m²)",
+      "Interpréter : surpoids si IMC entre 25 et 29 kg/m² ; obésité si IMC ≥ 30 kg/m²"
+    ],
+    "rappel": "IMC = Poids (kg) / Taille² (m²) ; surpoids 25–29 kg/m², obésité ≥ 30 kg/m²."
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/calcul-002",
+    "titre": "Recherche d'une hypotension orthostatique",
+    "enonce": "La pression artérielle systolique d'un diabétique est de {couche} mmHg couché et de {debout} mmHg debout. Calculez la chute de PAS (en mmHg).",
+    "variables": {
+      "couche": {
+        "min": 120,
+        "max": 170,
+        "pas": 2,
+        "unite": "mmHg"
+      },
+      "debout": {
+        "min": 90,
+        "max": 118,
+        "pas": 2,
+        "unite": "mmHg"
+      }
+    },
+    "formule": "couche - debout",
+    "unite": "mmHg",
+    "decimales": 0,
+    "etapes": [
+      "Chute de PAS = PAS couché − PAS debout",
+      "Hypotension orthostatique si chute de PAS ≥ 20 mmHg (ou de PAD ≥ 10 mmHg)"
+    ],
+    "rappel": "Tension mesurée couché puis debout ; hypotension orthostatique = chute PAS ≥ 20 ou PAD ≥ 10 mmHg."
+  }
+]

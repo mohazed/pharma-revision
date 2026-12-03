@@ -1,0 +1,214 @@
+[
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/tab-001",
+    "titre": "Types de synergie",
+    "colonnes": [
+      "Type",
+      "Mécanisme",
+      "Relation des effets",
+      "Exemple du cours"
+    ],
+    "lignes": [
+      [
+        "Additive parfaite",
+        "Même récepteur",
+        "Effet (A+B) = A + B",
+        "Salbutamol + Terbutaline (β2 bronchiques)"
+      ],
+      [
+        "Additive partielle",
+        "Même récepteur",
+        "Effet (A+B) < A + B",
+        "Diazépam + Phénobarbital (crises convulsives sévères)"
+      ],
+      [
+        "Renforçatrice (potentialisation)",
+        "Même sens, mécanismes différents",
+        "Effet (A+B) > A + B",
+        "Salbutamol / Théophylline (crise d'asthme)"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/tab-002",
+    "titre": "Mécanismes de l'antagonisme",
+    "colonnes": [
+      "Type",
+      "Site",
+      "Affinité (PD2)",
+      "Effet maximal",
+      "Surmontable ?",
+      "Exemple"
+    ],
+    "lignes": [
+      [
+        "Compétitif réversible",
+        "Même site du récepteur",
+        "Diminuée (PD2AB < PD2A)",
+        "Inchangé (activité intrinsèque maintenue)",
+        "Oui",
+        "Dobutamine / Acébutolol ; ACh / atropine"
+      ],
+      [
+        "Compétitif irréversible",
+        "Même récepteur, liaison irréversible",
+        "Diminuée",
+        "Diminué (récepteurs plus rares)",
+        "Non",
+        "Phénoxybenzamine (récepteurs α)"
+      ],
+      [
+        "Non compétitif",
+        "2 sites différents du récepteur",
+        "Non modifiée (PD2A = PD2AB)",
+        "Diminué (activité intrinsèque diminuée)",
+        "Non",
+        "ACh + anesthésiques locaux"
+      ],
+      [
+        "Fonctionnel (physiologique)",
+        "2 récepteurs différents",
+        "—",
+        "Effets biologiques opposés",
+        "—",
+        "Insuline / glucagon ; SN sympathique / parasympathique"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/tab-003",
+    "titre": "Paramètres pharmacodynamiques et formules",
+    "colonnes": [
+      "Paramètre",
+      "Formule",
+      "Interprétation"
+    ],
+    "lignes": [
+      [
+        "Activité intrinsèque α",
+        "α = EM / Emax",
+        "1 : agoniste parfait ; 0 < α < 1 : partiel ; 0 : antagoniste"
+      ],
+      [
+        "Affinité PD2",
+        "PD2 = −Log [DE50]",
+        "PD2 élevé = agoniste plus puissant"
+      ],
+      [
+        "Déplacement x",
+        "x = [A'] / [A]",
+        "Décalage des DE50 en présence d'antagoniste"
+      ],
+      [
+        "PA2",
+        "PA2 = −Log [BA] = PAx + log (x − 1)",
+        "PA2 le plus élevé = antagoniste le plus puissant"
+      ],
+      [
+        "PAx",
+        "PAx = −Log [Bx]",
+        "Bx : concentration provoquant un déplacement x de la DE50"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/carte-001",
+    "type": "carte",
+    "titre": "Interactions pharmacodynamiques",
+    "racine": {
+      "label": "Interactions pharmacodynamiques",
+      "enfants": [
+        {
+          "label": "Synergie",
+          "enfants": [
+            {
+              "label": "Additive (même R)",
+              "enfants": [
+                {
+                  "label": "Parfaite : salbutamol + terbutaline",
+                  "enfants": []
+                },
+                {
+                  "label": "Partielle : diazépam + phénobarbital",
+                  "enfants": []
+                }
+              ]
+            },
+            {
+              "label": "Renforçatrice : salbutamol / théophylline",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Antagonisme",
+          "enfants": [
+            {
+              "label": "Nature",
+              "enfants": [
+                {
+                  "label": "Partiel : L-dopa + métoclopramide",
+                  "enfants": []
+                },
+                {
+                  "label": "Total : naloxone",
+                  "enfants": []
+                }
+              ]
+            },
+            {
+              "label": "Mécanisme",
+              "enfants": [
+                {
+                  "label": "Compétitif réversible : dobutamine / acébutolol",
+                  "enfants": []
+                },
+                {
+                  "label": "Compétitif irréversible : phénoxybenzamine",
+                  "enfants": []
+                },
+                {
+                  "label": "Non compétitif : ACh + anesthésiques locaux",
+                  "enfants": []
+                },
+                {
+                  "label": "Fonctionnel : insuline / glucagon",
+                  "enfants": []
+                }
+              ]
+            },
+            {
+              "label": "PA2 = −Log [BA]",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Alimentation / alcool",
+          "enfants": [
+            {
+              "label": "Vitamine K + anticoagulants oraux : thromboses",
+              "enfants": []
+            },
+            {
+              "label": "Tyramine + IMAO : HTA fulminante",
+              "enfants": []
+            },
+            {
+              "label": "Alcool : vigilance",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Gestion et prévention",
+          "enfants": []
+        },
+        {
+          "label": "Organe isolé",
+          "enfants": []
+        }
+      ]
+    }
+  }
+]

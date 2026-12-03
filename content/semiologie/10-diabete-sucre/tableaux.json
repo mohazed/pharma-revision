@@ -1,0 +1,313 @@
+[
+  {
+    "id": "semiologie/10-diabete-sucre/tableau-001",
+    "titre": "Critères diagnostiques du diabète (ADA 2026)",
+    "colonnes": [
+      "Critère",
+      "Seuil",
+      "Conditions"
+    ],
+    "lignes": [
+      [
+        "Glycémie à jeun",
+        "≥ 1,26 g/L (≥ 7,0 mmol/L)",
+        "Jeûne calorique strict d'au moins 8 h"
+      ],
+      [
+        "HbA1c",
+        "≥ 6,5 % (≥ 48 mmol/mol)",
+        "Méthode certifiée NGSP, standardisée DCCT"
+      ],
+      [
+        "Glycémie à 2 h (HGPO 75 g)",
+        "≥ 2,00 g/L (≥ 11,1 mmol/L)",
+        "75 g de glucose anhydre (protocole OMS)"
+      ],
+      [
+        "Glycémie aléatoire",
+        "≥ 2,00 g/L (≥ 11,1 mmol/L)",
+        "À tout moment, si symptômes ou crise hyperglycémique"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/tableau-002",
+    "titre": "Seuils du prédiabète et du diabète gestationnel",
+    "colonnes": [
+      "Situation",
+      "Paramètre",
+      "Seuil"
+    ],
+    "lignes": [
+      [
+        "Hyperglycémie modérée à jeun",
+        "GAJ",
+        "1,00 – 1,25 g/L"
+      ],
+      [
+        "Intolérance au glucose",
+        "HGPO 2 h",
+        "1,40 – 1,99 g/L"
+      ],
+      [
+        "Prédiabète",
+        "HbA1c",
+        "5,7 % – 6,4 %"
+      ],
+      [
+        "Diabète gestationnel",
+        "HGPO T0",
+        "≥ 0,92 g/L (5,1 mmol/L)"
+      ],
+      [
+        "Diabète gestationnel",
+        "HGPO T60",
+        "≥ 1,80 g/L (10,0 mmol/L)"
+      ],
+      [
+        "Diabète gestationnel",
+        "HGPO T120",
+        "≥ 1,53 g/L (8,5 mmol/L)"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/tableau-003",
+    "titre": "Diabète de type 1 vs diabète de type 2",
+    "colonnes": [
+      "Critère",
+      "DT1",
+      "DT2"
+    ],
+    "lignes": [
+      [
+        "Mécanisme",
+        "Insulinopénie absolue (destruction auto-immune des cellules β)",
+        "Insulinorésistance + anomalie progressive de l'insulinosécrétion"
+      ],
+      [
+        "Terrain",
+        "Sujet jeune ; HLA ; auto-immunité +++",
+        "Adulte > 40 ans (possible chez l'enfant) ; pas d'auto-immunité"
+      ],
+      [
+        "Poids",
+        "Maigre ou normal",
+        "Surpoids ou obésité (80 %)"
+      ],
+      [
+        "Début",
+        "Brutal, symptomatique",
+        "Insidieux, progressif, souvent asymptomatique"
+      ],
+      [
+        "Acétonurie",
+        "Fréquente (+++) au diagnostic",
+        "Exceptionnelle"
+      ],
+      [
+        "Antécédents familiaux",
+        "Modérés (+/−)",
+        "Très fréquents (+++)"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/tableau-004",
+    "titre": "CAD vs SHH (consensus 2024)",
+    "colonnes": [
+      "Paramètre",
+      "CAD",
+      "SHH"
+    ],
+    "lignes": [
+      [
+        "Terrain, installation",
+        "DT1 (ou DT2 sous stress/iSGLT2) ; rapide (< 24 h)",
+        "DT2 âgé ; insidieuse (jours à semaines)"
+      ],
+      [
+        "Clinique",
+        "Kussmaul, haleine acétonique, nausées/douleurs abdominales",
+        "Déshydratation majeure, coma calme"
+      ],
+      [
+        "Glycémie",
+        "≥ 2,0 g/L (ou diabète connu)",
+        "≥ 6,0 g/L (33,3 mmol/L)"
+      ],
+      [
+        "Corps cétoniques",
+        "β-OHB ≥ 3,0 mmol/L (cétonurie ≥ 2+)",
+        "β-OHB < 3,0 mmol/L"
+      ],
+      [
+        "pH, HCO3⁻",
+        "pH < 7,30 et/ou HCO3⁻ < 18 mmol/L",
+        "pH ≥ 7,30 et HCO3⁻ ≥ 15 mmol/L"
+      ],
+      [
+        "Osmolalité efficace",
+        "Variable (< 300 mOsm/kg)",
+        "> 300 mOsm/kg (totale > 320)"
+      ],
+      [
+        "Mortalité",
+        "< 1 % à 5 %",
+        "5–20 %"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/tableau-005",
+    "titre": "Examen physique du diabétique",
+    "colonnes": [
+      "Zone",
+      "Geste",
+      "Anomalie recherchée"
+    ],
+    "lignes": [
+      [
+        "Tension artérielle",
+        "2 bras, couché puis debout",
+        "HTA ≥ 140/90 ; hypotension orthostatique"
+      ],
+      [
+        "Vasculaire",
+        "Pouls + IPS",
+        "IPS < 0,90 (AOMI) ou > 1,40 (médiacalcose)"
+      ],
+      [
+        "Neurologique",
+        "Monofilament 10 g, diapason 128 Hz, ROT",
+        "Perte de sensibilité, aréflexie achilléenne bilatérale"
+      ],
+      [
+        "Pieds nus",
+        "Inspection des 2 pieds",
+        "Déformations, hyperkératose, fissures, plaies"
+      ],
+      [
+        "Peau",
+        "Inspection cutanéo-muqueuse",
+        "Acanthosis nigricans, dermopathie, mycoses, furoncles"
+      ],
+      [
+        "Œil",
+        "Fond d'œil après dilatation",
+        "Microanévrismes, hémorragies, exsudats, néovaisseaux"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/carte",
+    "type": "carte",
+    "titre": "Le diabète sucré",
+    "racine": {
+      "label": "Diabète sucré",
+      "enfants": [
+        {
+          "label": "Diagnostic",
+          "enfants": [
+            {
+              "label": "GAJ ≥ 1,26 g/L",
+              "enfants": []
+            },
+            {
+              "label": "HbA1c ≥ 6,5 %",
+              "enfants": []
+            },
+            {
+              "label": "HGPO 2 h ≥ 2,00 g/L",
+              "enfants": []
+            },
+            {
+              "label": "2 tests hors urgence",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Classification",
+          "enfants": [
+            {
+              "label": "DT1 / DT2",
+              "enfants": []
+            },
+            {
+              "label": "Gestationnel",
+              "enfants": []
+            },
+            {
+              "label": "LADA / MODY",
+              "enfants": []
+            },
+            {
+              "label": "Secondaires",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Complications aiguës",
+          "enfants": [
+            {
+              "label": "Hypoglycémie",
+              "enfants": []
+            },
+            {
+              "label": "CAD",
+              "enfants": []
+            },
+            {
+              "label": "SHH",
+              "enfants": []
+            },
+            {
+              "label": "MALA",
+              "enfants": []
+            },
+            {
+              "label": "ACIDITES",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Complications chroniques",
+          "enfants": [
+            {
+              "label": "Micro : œil, rein, nerf",
+              "enfants": []
+            },
+            {
+              "label": "Macro : cœur, cerveau, AOMI",
+              "enfants": []
+            },
+            {
+              "label": "Pied diabétique",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Pharmacien",
+          "enfants": [
+            {
+              "label": "Repérage 3P",
+              "enfants": []
+            },
+            {
+              "label": "Médicaments diabétogènes",
+              "enfants": []
+            },
+            {
+              "label": "SADMANS",
+              "enfants": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

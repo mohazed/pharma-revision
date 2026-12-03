@@ -1,0 +1,83 @@
+{
+  "id": "pharmacie-galenique/14-suspensions/fiche",
+  "titre": "Les suspensions pharmaceutiques",
+  "sections": [
+    {
+      "titre": "Définition",
+      "points": [
+        "Dispersion de **particules solides finement divisées** (phase **dispersée**) dans un **liquide** où elles sont **insolubles** (phase **dispersante**).",
+        "Suspension **structurée** : sans agitation ; suspensions **floculées** (prête à l'emploi ou extemporanée) : dépôt, **nécessitent une agitation**."
+      ]
+    },
+    {
+      "titre": "Avantages",
+      "points": [
+        "Voies **orale, parentérale, SC** ; formulation des **PA insolubles**, certains **vaccins** +++.",
+        "Contournement des problèmes de **déglutition** ; **masquage du goût**.",
+        "**Formes retards (SC)** ; **stabilité chimique** améliorée grâce aux préparations **extemporanées** ; **meilleure biodisponibilité** relativement aux formes orales solides."
+      ]
+    },
+    {
+      "titre": "Instabilités",
+      "points": [
+        "**Croissance de cristaux** (suspensions cristallines) : due à une **très légère solubilité** → gros cristaux, changement des propriétés physiques et thérapeutiques, **polymorphisme**.",
+        "**Flottation** : **mauvais mouillage** (nul ou imparfait), ex. PA hydrophobe dans l'eau → **mouillant** (surfactifs, polymères hydrophiles) : ↓ tension superficielle, ↓ angle θ. Quantité selon la **surface spécifique** ; excès → **effet moussant**, goût.",
+        "**Sédimentation** : phénomène naturel (différence de densité + gravité). Le sédiment **ne doit pas prendre en masse** ; homogénéité après **simple agitation**."
+      ]
+    },
+    {
+      "titre": "Vitesse de sédimentation (loi de Stokes)",
+      "points": [
+        "Paramètres : **R** (rayon), **D1 − D2** (différence de densité), **η** (viscosité de la phase dispersante), **g**.",
+        "Grosses particules → sédimentation **plus rapide**. Orales : **1 à 75 µm (100 µm)** ; parentérales : **3 à 50 µm**. Granulométrie **étroite**.",
+        "Différence de densité **la plus faible possible** : CaCO3 **léger** (< 0,7 g/mL, précipitation, antiacides) vs **lourd** ([0,7 – 1,3] g/mL, broyage, gélules 1,25 g, Calcidose).",
+        "↑ densité : **glycérine, sirop de sucre, PEG** ; ↓ densité : **éthanol** (limité).",
+        "Viscosité **↑** → sédimentation **freinée** (agents de viscosité à concentrations ajustées)."
+      ]
+    },
+    {
+      "titre": "Structure du sédiment",
+      "points": [
+        "Charges : ionisation de surface, adsorption d'un **tensioactif ionique** ou d'un **électrolyte**, forces de **friction**.",
+        "**Double couche** = couche de **Stern** + couche **diffuse**.",
+        "Répulsion électrique vs attraction de **Van der Waals** → nature du sédiment.",
+        "**Floculé** : répulsion faible, sédimentation rapide, surnageant **clair**, sédiment **volumineux, poreux, redispersable**.",
+        "**Défloculé** : répulsion prédominante, sédimentation lente, surnageant **opalescent**, sédiment **compact** → **caking** (prise en gâteau)."
+      ]
+    },
+    {
+      "titre": "Formulation",
+      "points": [
+        "Objectifs : mise en suspension aisée, homogénéité, fluidité pour prélever une dose, taille adaptée à la voie.",
+        "**Floculation (coagulation)** : agent floculant (électrolytes, tensioactifs, polymères…) à concentration **optimale** → sédiment **lacunaire**, redispersible.",
+        "**Méthode de Martin** : **électrolyte de charge opposée**, quantité optimale ; mesure de **F = Hu/H0** et du **potentiel zêta** (plan de cisaillement de la double couche). |ζ| élevé → défloculé ; **ζ = 0 → floculé optimal** ; excès → inversion de charge, caking.",
+        "**Tensioactifs** ioniques : ↓ ζ ; non ioniques : **encombrement stérique**. **Polymères hydrophiles** : ponts d'ancrage, encombrement stérique, ↑ viscosité. **Liquides** : particules hydrophiles en milieu hydrophobe, **pont liquide**.",
+        "**Augmentation de la viscosité** (particules **15 à 50 µm**) : idéal = viscosité **élevée au repos**, plus faible à l'utilisation. **Rhéofluidifiants** : CMC sodique, MC, gomme xanthane ; **thixotropes** : bentonite, Veegum®."
+      ]
+    },
+    {
+      "titre": "Préparation et contrôles",
+      "points": [
+        "**Chimique** : précipitation (modification du pH). **Physique** : dispersion ou **microbroyage** (à sec ou en milieu liquide). Air déconseillé → **désaération**.",
+        "Contrôles : matières premières (identification, pureté, dosage), macroscopique, granulométrie, viscosité (capillaire pour newtoniens, mobile tournant), pH, stabilité physique, potentiel zêta (**zêtamètre**), dosage du PA.",
+        "Stabilité physique : sédimentation **spontanée** (Hu/H0 dans le temps), **forcée** (centrifugation, étude comparative), redispersibilité et structure du sédiment."
+      ]
+    }
+  ],
+  "aRetenir": [
+    "Trois instabilités : croissance de cristaux, flottation, sédimentation.",
+    "Loi de Stokes : ↓ taille, ↓ différence de densité, ↑ viscosité de la phase dispersante pour freiner la sédimentation.",
+    "Orales 1 à 75 µm (100 µm) ; parentérales 3 à 50 µm ; formulation par viscosité pour 15 à 50 µm.",
+    "Floculé = clair, rapide, volumineux, redispersable ; défloculé = opalescent, lent, compact, caking.",
+    "Méthode de Martin : électrolyte de charge opposée, F = Hu/H0, ζ = 0 → état floculé optimal."
+  ],
+  "pieges": [
+    "Le sédiment floculé sédimente **plus vite** mais se redisperse facilement ; le défloculé sédimente **lentement** mais forme un gâteau (caking).",
+    "Surnageant **clair** = floculé ; **opalescent** = défloculé.",
+    "Les suspensions **parentérales** ont des particules **plus petites** (3 à 50 µm) que les orales (1 à 75 µm).",
+    "CaCO3 **léger** = précipitation ; **lourd** = broyage.",
+    "L'**éthanol** diminue la densité ; glycérine, sirop de sucre et PEG l'augmentent.",
+    "Bentonite et Veegum® = **thixotropes** ; CMC sodique, MC, gomme xanthane = **rhéofluidifiants**.",
+    "Excès d'électrolyte dans la méthode de Martin : inversion de charge et **retour du caking**."
+  ]
+}

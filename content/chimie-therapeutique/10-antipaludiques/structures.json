@@ -1,0 +1,128 @@
+[
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/structure-001",
+    "nom": "Chloroquine",
+    "smiles": "CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
+    "classe": "4-aminoquinoléine",
+    "question": "Identifiez cette molécule :",
+    "options": [
+      "Chloroquine",
+      "Primaquine",
+      "Amodiaquine",
+      "Méfloquine",
+      "Proguanil"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "4-[(4'-diéthylamino-1'-méthyl)butylamino]-7-chloroquinoléine : chloroquine (chlore en 7, chaîne diéthylaminée en 4)."
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/structure-002",
+    "nom": "Amodiaquine",
+    "smiles": "CCN(CC)Cc1cc(Nc2ccnc3cc(Cl)ccc23)ccc1O",
+    "classe": "4-aminoquinoléine",
+    "question": "À quelle classe appartient cette molécule ?",
+    "options": [
+      "4-aminoquinoléines",
+      "8-aminoquinoléines",
+      "Arylamino-alcools",
+      "Dérivés biguanidiques",
+      "Hydroxynaphtoquinones"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "L'amodiaquine (7-chloroquinoléine substituée en 4 par une amine) fait partie des 4-aminoquinoléines avec la chloroquine et la pipéraquine."
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/structure-003",
+    "nom": "Primaquine",
+    "smiles": "COc1cc(NC(C)CCCN)c2ncccc2c1",
+    "classe": "8-aminoquinoléine",
+    "question": "Identifiez cette molécule :",
+    "options": [
+      "Primaquine",
+      "Chloroquine",
+      "Méfloquine",
+      "Cycloguanil",
+      "Amodiaquine"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "8-{4'-amino-1'-méthyl(butylamino)}-6-méthoxyquinoléine : primaquine (méthoxy en 6, chaîne à amine primaire en 8)."
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/structure-004",
+    "nom": "Méfloquine",
+    "smiles": "OC(C1CCCCN1)c1cc(C(F)(F)F)nc2c(C(F)(F)F)cccc12",
+    "classe": "Arylamino-alcool (4-quinoléinylméthanol)",
+    "question": "À quelle classe appartient cette molécule ?",
+    "options": [
+      "Arylamino-alcools",
+      "4-aminoquinoléines",
+      "8-aminoquinoléines",
+      "Lactones sesquiterpéniques",
+      "Dérivés biguanidiques"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "[2,8-bis(trifluorométhyl)quinoléin-4-yl]pipéridin-2-ylméthanol : méfloquine, arylamino-alcool inspiré de la quinine."
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/structure-005",
+    "nom": "Proguanil",
+    "smiles": "CC(C)NC(=N)NC(=N)Nc1ccc(Cl)cc1",
+    "classe": "Dérivé biguanidique",
+    "question": "Identifiez cette molécule :",
+    "options": [
+      "Proguanil",
+      "Cycloguanil",
+      "Atovaquone",
+      "Chloroquine",
+      "Primaquine"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "N-(4-chlorophényl)-N'-(1-méthyléthyl)biguanide : proguanil, prodrogue du cycloguanil."
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/structure-006",
+    "nom": "Cycloguanil",
+    "smiles": "CC1(C)N=C(N)N=C(N)N1c1ccc(Cl)cc1",
+    "classe": "Métabolite actif du proguanil (diaminotriazine)",
+    "question": "Quelle enzyme cette molécule inhibe-t-elle ?",
+    "options": [
+      "La dihydrofolate réductase (DHFR)",
+      "L'ATPase-Ca2+",
+      "Le complexe cytochrome bc1",
+      "La pompe H+/K+ ATPase",
+      "Aucune enzyme"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cycloguanil, dérivé diaminotriazinique issu du proguanil, est un antifolinique inhibiteur de la DHFR."
+  },
+  {
+    "id": "chimie-therapeutique/10-antipaludiques/structure-007",
+    "nom": "Atovaquone",
+    "smiles": "O=C1C(C2CCC(c3ccc(Cl)cc3)CC2)=C(O)C(=O)c2ccccc21",
+    "classe": "Hydroxynaphtoquinone",
+    "question": "Quel est le site d'action de cette molécule ?",
+    "options": [
+      "Le complexe cytochrome bc1 mitochondrial (complexe III)",
+      "La dihydrofolate réductase",
+      "La vacuole digestive (hème)",
+      "L'ATPase-Ca2+",
+      "Les ribosomes"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Atovaquone (hydroxynaphtoquinone) : site d'action probable, le complexe bc1 mitochondrial (complexe III)."
+  }
+]

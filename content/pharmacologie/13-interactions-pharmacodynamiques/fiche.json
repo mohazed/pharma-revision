@@ -1,0 +1,79 @@
+{
+  "id": "pharmacologie/13-interactions-pharmacodynamiques/fiche-001",
+  "titre": "Interactions médicamenteuses en phase pharmacodynamique — fiche de synthèse",
+  "sections": [
+    {
+      "titre": "Introduction et définition",
+      "points": [
+        "Les interactions pharmacodynamiques **résultent du mécanisme d'action**, sont **communes à toute une classe pharmacologique**, **souvent prévisibles** et bien étudiées dans les essais cliniques.",
+        "**Définition** : modification de la **pharmacodynamie** d'un médicament lors de la prise concomitante d'un ou plusieurs autres médicaments, **sans modification des concentrations plasmatiques**.",
+        "**Classification** : synergie (additive parfaite/partielle, renforçatrice) et antagonisme (compétitif, non compétitif, fonctionnel)."
+      ]
+    },
+    {
+      "titre": "Rappels : activité intrinsèque et affinité",
+      "points": [
+        "Agoniste : se fixe sur un récepteur et entraîne sa **stimulation**.",
+        "**Activité intrinsèque (efficacité)** α = EM / Emax : α = 1 agoniste **parfait** ; 0 < α < 1 agoniste **partiel** ; α = 0 **antagoniste**.",
+        "**Affinité** : aptitude à se fixer sur le récepteur, estimée par la **DE50**, caractérise la **puissance** : PD2 = −Log [DE50] ; plus le PD2 est grand (CE50 petite), plus le médicament est puissant.",
+        "Application : efficacité A = C = D >> B ; puissance B > A > C > D (puissance ≠ efficacité)."
+      ]
+    },
+    {
+      "titre": "Synergie",
+      "points": [
+        "Augmentation des effets en **rapidité, intensité ou durée**.",
+        "**Additive** (même récepteur) : **parfaite** effet (A+B) = A + B (salbutamol + terbutaline, β2 bronchiques) ; **partielle** effet (A+B) < A + B (diazépam + phénobarbital).",
+        "**Renforçatrice = potentialisation** : effet (A+B) > A + B, même sens, **mécanismes différents** (salbutamol agoniste β2 / théophylline inhibiteur de la phosphodiestérase → ↑ AMPc → bronchodilatation potentialisée)."
+      ]
+    },
+    {
+      "titre": "Antagonisme : nature",
+      "points": [
+        "Activité de A **diminuée** (antagonisme **partiel**) ou **annulée** (antagonisme **total**) par B.",
+        "Partiel : L-dopa + **métoclopramide** (antagoniste dopaminergique) → risque d'aggravation de la maladie de Parkinson.",
+        "Total : effet global nul, utilisé en **toxicologie** (antidote) : **naloxone** en cas de surdosage aux opioïdes."
+      ]
+    },
+    {
+      "titre": "Antagonisme : mécanisme",
+      "points": [
+        "**Compétitif réversible** (même site) : affinité ↓ (PD2AB < PD2A), Emax inchangé, courbes de même forme décalées (x = [A'] / [A]), **surmontable**. Ex. : dobutamine / acébutolol (β1) ; ACh / atropine (muscariniques).",
+        "**Compétitif irréversible** : liaison irréversible, récepteurs plus rares, effet ↓, **insurmontable**. Ex. : **phénoxybenzamine** (récepteurs α).",
+        "**Non compétitif** (sites différents) : affinité **non modifiée** (PD2A = PD2AB), Emax ↓ (activité intrinsèque diminuée), non surmontable. Ex. : ACh + **anesthésiques locaux**.",
+        "**Fonctionnel (physiologique)** : récepteurs différents, même fonction en sens inverse. Ex. : insuline / glucagon ; SN sympathique / parasympathique.",
+        "**PA2** = −Log [BA] (BA : déplacement de 2 de la DE50) ; PAx = −Log [Bx] ; PA2 = PAx + log (x − 1). PA2 le plus élevé = antagoniste le plus **puissant**."
+      ]
+    },
+    {
+      "titre": "Alimentation, alcool, gestion",
+      "points": [
+        "**Vitamine K** + anticoagulants oraux : risque accru de **thromboses** ; **tyramine** + **IMAO** : **HTA fulminante**.",
+        "**Alcool** : à éviter avec les médicaments qui réduisent la vigilance (somnolence, réflexes ↓, prudence en conduite).",
+        "Outils : Vidal expert, Thériaque, Prescrire, Stockley's, Thesaurus, Drugs.com.",
+        "Gestion : éviter/remplacer, espacer, surveiller (**kaliémie** : captopril + spironolactone ; **glycémie** : β-bloquant + hypoglycémiant), ajuster la posologie (demi-vie), changer de voie, surveiller régulièrement.",
+        "Prévention : connaître les médicaments, se méfier des **marges thérapeutiques étroites**, **monothérapie** si possible, vérifier que la spécialité n'est pas déjà une association."
+      ]
+    },
+    {
+      "titre": "Expérimentation sur organe isolé",
+      "points": [
+        "Intérêt : étudier une substance sur un système déterminé, éviter les réactions complexes de l'organisme, **quantifier** la réponse.",
+        "Organes : jéjunum de **lapin**, iléon de **cobaye**, utérus de ratte **gravide**, fundus d'estomac de **rat**, oreillette de **cobaye**.",
+        "Protocole : repos **30 min** → fixation (tige + stylet enregistreur) → substance dans le bain, contact **90 s** → arrêt du kymographe, **2 lavages** → repos **1 à 2 min**."
+      ]
+    }
+  ],
+  "aRetenir": [
+    "Interaction pharmacodynamique = concentrations plasmatiques **inchangées**.",
+    "Additive = même récepteur ; renforçatrice = mécanismes différents, effet > somme.",
+    "Compétitif réversible : affinité ↓, Emax conservé, surmontable. Non compétitif : affinité conservée, Emax ↓, non surmontable.",
+    "Antagoniste le plus puissant = PA2 le plus élevé ; agoniste le plus puissant = PD2 le plus élevé (DE50 la plus faible)."
+  ],
+  "pieges": [
+    "Salbutamol + terbutaline = synergie **additive** ; salbutamol + théophylline = synergie **renforçatrice**.",
+    "Vitamine K + anticoagulants oraux : risque de **thromboses** (pas d'hémorragie).",
+    "Non compétitif = 2 **sites** différents du même récepteur ; fonctionnel = 2 **récepteurs** différents.",
+    "Iléon de **cobaye** mais jéjunum de **lapin** ; repos de 30 min au début, 1 à 2 min entre deux essais."
+  ]
+}

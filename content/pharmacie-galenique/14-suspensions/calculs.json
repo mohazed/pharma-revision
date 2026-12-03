@@ -1,0 +1,30 @@
+[
+  {
+    "id": "pharmacie-galenique/14-suspensions/calcul-001",
+    "titre": "Taux de floculation F",
+    "enonce": "Dans une éprouvette, une suspension a une hauteur initiale H0 = {h0} mL. Après sédimentation, la hauteur du sédiment est Hu = {hu} mL. Calculez le taux de floculation F.",
+    "variables": {
+      "h0": {
+        "min": 80,
+        "max": 100,
+        "pas": 5,
+        "unite": "mL"
+      },
+      "hu": {
+        "min": 10,
+        "max": 75,
+        "pas": 5,
+        "unite": "mL"
+      }
+    },
+    "formule": "hu / h0",
+    "unite": "",
+    "decimales": 2,
+    "etapes": [
+      "F = Hu / H0",
+      "F = {hu} / {h0}",
+      "F = {resultat}"
+    ],
+    "rappel": "Méthode de Martin : le taux de floculation s'exprime par F = Hu/H0."
+  }
+]

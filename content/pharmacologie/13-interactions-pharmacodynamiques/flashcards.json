@@ -1,0 +1,363 @@
+[
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-001",
+    "recto": "Caractéristiques des interactions pharmacodynamiques (introduction)",
+    "verso": "Résultent du mécanisme d'action ; communes à toutes les molécules d'une même classe pharmacologique ; souvent prévisibles ; bien étudiées dans les essais cliniques.",
+    "tags": [
+      "introduction"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-002",
+    "recto": "Définition d'une interaction pharmacodynamique",
+    "verso": "Modification de la pharmacodynamie d'un médicament lors de la prise concomitante d'un ou plusieurs autres médicaments, sans modification des concentrations plasmatiques des médicaments en cause.",
+    "tags": [
+      "définition"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-003",
+    "recto": "Classification des interactions pharmacodynamiques",
+    "verso": "1. Synergie : additive (parfaite, partielle) ou renforçatrice. 2. Antagonisme : compétitif, non compétitif, fonctionnel.",
+    "tags": [
+      "classification"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-004",
+    "recto": "Définition de la synergie",
+    "verso": "Augmentation des effets en rapidité, en intensité ou en durée par l'administration simultanée d'un médicament B.",
+    "tags": [
+      "synergie"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-005",
+    "recto": "Agoniste",
+    "verso": "Substance qui, en se fixant sur un récepteur, entraîne sa stimulation.",
+    "tags": [
+      "rappel"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-006",
+    "recto": "Deux paramètres essentiels de la liaison molécule-récepteur",
+    "verso": "L'activité intrinsèque (efficacité, α) et l'affinité.",
+    "tags": [
+      "rappel"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-007",
+    "recto": "Formule de l'activité intrinsèque α",
+    "verso": "α = EM / Emax (Emax = effet dont l'intensité ne peut être dépassée).",
+    "tags": [
+      "activité intrinsèque"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-008",
+    "recto": "α = 1 / 0 < α < 1 / α = 0",
+    "verso": "Agoniste parfait / agoniste partiel / antagoniste.",
+    "tags": [
+      "activité intrinsèque"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-009",
+    "recto": "Efficacité d'un agoniste partiel",
+    "verso": "Activité intrinsèque < 1 : son efficacité est inférieure à celle d'un agoniste entier.",
+    "tags": [
+      "agoniste partiel"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-010",
+    "recto": "Définition de l'affinité",
+    "verso": "Aptitude du médicament ou de l'agoniste à se fixer sur son récepteur ; estimée par la DE50, elle caractérise la puissance.",
+    "tags": [
+      "affinité"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-011",
+    "recto": "Formule du PD2",
+    "verso": "Affinité = PD2 = −Log [DE50]. Plus le PD2 est important, plus le médicament est puissant.",
+    "tags": [
+      "PD2"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-012",
+    "recto": "CE50 et puissance",
+    "verso": "Plus la CE50 est petite, plus la puissance est grande.",
+    "tags": [
+      "puissance"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-013",
+    "recto": "Application (courbes A, B, C, D) : conclusion",
+    "verso": "Efficacité : A = C = D >> B ; puissance : B > A > C > D.",
+    "tags": [
+      "application"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-014",
+    "recto": "Synergie additive",
+    "verso": "Action sur le même récepteur. Parfaite : effet (A+B) = effet A + effet B. Partielle : effet (A+B) < effet A + effet B.",
+    "tags": [
+      "synergie additive"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-015",
+    "recto": "Exemple de synergie additive parfaite",
+    "verso": "Salbutamol + Terbutaline : bronchodilatation par stimulation des récepteurs bêta 2 adrénergiques des bronches.",
+    "tags": [
+      "synergie additive"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-016",
+    "recto": "Exemple de synergie additive partielle",
+    "verso": "Diazépam + Phénobarbital dans certains cas de crises convulsives sévères ou d'épilepsie réfractaire.",
+    "tags": [
+      "synergie additive"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-017",
+    "recto": "Synergie renforçatrice (potentialisation)",
+    "verso": "Effet (A+B) > effet A + effet B ; les deux médicaments agissent dans le même sens mais par des mécanismes différents.",
+    "tags": [
+      "synergie renforçatrice"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-018",
+    "recto": "Exemple de potentialisation",
+    "verso": "Salbutamol (agoniste β2) / Théophylline (inhibition de la phosphodiestérase → accumulation d'AMPc → relâchement bronchique) : potentialisation de la bronchodilatation pendant une crise d'asthme.",
+    "tags": [
+      "synergie renforçatrice"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-019",
+    "recto": "Définition de l'antagonisme",
+    "verso": "L'activité d'un médicament A est diminuée (antagonisme partiel) ou annulée (antagonisme total) par l'administration simultanée d'un médicament B.",
+    "tags": [
+      "antagonisme"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-020",
+    "recto": "Antagonisme partiel",
+    "verso": "Un médicament bloque partiellement l'effet d'un autre : il réduit l'intensité de son effet sans l'annuler totalement.",
+    "tags": [
+      "antagonisme partiel"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-021",
+    "recto": "Exemple d'antagonisme partiel",
+    "verso": "L-dopa + Métoclopramide (antiémétique antagoniste dopaminergique) : réduction de l'activité de la L-dopa, risque d'aggravation de la maladie de Parkinson.",
+    "tags": [
+      "antagonisme partiel"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-022",
+    "recto": "Antagonisme total",
+    "verso": "Les effets des 2 médicaments se compensent totalement : effet global nul. Utilisé surtout en toxicologie (antidote).",
+    "tags": [
+      "antagonisme total"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-023",
+    "recto": "Exemple d'antagonisme total",
+    "verso": "Naloxone, antidote en cas de surdosage aux opioïdes (héroïne, morphine).",
+    "tags": [
+      "antagonisme total"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-024",
+    "recto": "Mécanismes de l'antagonisme et sites",
+    "verso": "Compétitif : même site du récepteur (réversible ou irréversible). Non compétitif : 2 sites différents du récepteur. Fonctionnel : 2 récepteurs différents.",
+    "tags": [
+      "mécanisme"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-025",
+    "recto": "Agoniste vs antagoniste",
+    "verso": "Agoniste : affinité + activité intrinsèque. Antagoniste : affinité, activité intrinsèque nulle (affinité sans efficacité = antagoniste compétitif).",
+    "tags": [
+      "agoniste",
+      "antagoniste"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-026",
+    "recto": "Antagonisme compétitif réversible : caractéristiques",
+    "verso": "Mêmes sites ; affinité de l'agoniste diminuée (PD2AB < PD2A) ; Emax inchangé (activité intrinsèque maintenue) ; courbes de forme identique ; surmontable par ↑ de la concentration d'agoniste.",
+    "tags": [
+      "antagonisme compétitif réversible"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-027",
+    "recto": "Exemples d'antagonisme compétitif réversible",
+    "verso": "Dobutamine / Acébutolol (agoniste β1 / antagoniste β1) ; acétylcholine / atropine sur les récepteurs muscariniques.",
+    "tags": [
+      "antagonisme compétitif réversible"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-028",
+    "recto": "Rapport de déplacement x",
+    "verso": "x = [A'] / [A] : rapport des DE50 de l'agoniste en présence (A') et en absence (A) de l'antagoniste.",
+    "tags": [
+      "déplacement"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-029",
+    "recto": "Antagonisme compétitif irréversible : caractéristiques",
+    "verso": "A et B occupent le même récepteur ; liaison irréversible ; affinité diminuée ; récepteurs plus rares, effet diminué ; insurmontable.",
+    "tags": [
+      "antagonisme compétitif irréversible"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-030",
+    "recto": "Exemple d'antagonisme compétitif irréversible",
+    "verso": "Phénoxybenzamine, qui bloque les récepteurs α adrénergiques.",
+    "tags": [
+      "antagonisme compétitif irréversible"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-031",
+    "recto": "Antagonisme non compétitif : caractéristiques",
+    "verso": "Sites de fixation différents ; affinité non modifiée (PD2A = PD2AB) ; Effet AB max < Effet A max (activité intrinsèque diminuée) ; non surmontable.",
+    "tags": [
+      "antagonisme non compétitif"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-032",
+    "recto": "Exemple d'antagonisme non compétitif",
+    "verso": "Acétylcholine + anesthésiques locaux (insensibilisation des récepteurs).",
+    "tags": [
+      "antagonisme non compétitif"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-033",
+    "recto": "Antagonisme fonctionnel (physiologique)",
+    "verso": "A et B agissent sur la même fonction physiologique en sens inverse, via des récepteurs différents : effets biologiques opposés. Ex. : insuline / glucagon ; SN sympathique et parasympathique.",
+    "tags": [
+      "antagonisme fonctionnel"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-034",
+    "recto": "BA et Bx",
+    "verso": "BA : concentration d'antagoniste provoquant un déplacement égal à 2 de la DE50. Bx : concentration provoquant un déplacement x de la DE50.",
+    "tags": [
+      "PA2"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-035",
+    "recto": "Formules PA2 et PAx",
+    "verso": "PA2 = −Log [BA] ; PAx = −Log [Bx] ; PA2 = PAx + log (x − 1).",
+    "tags": [
+      "PA2"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-036",
+    "recto": "Antagoniste le plus puissant",
+    "verso": "Celui qui a le PA2 le plus élevé.",
+    "tags": [
+      "PA2"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-037",
+    "recto": "Interactions pharmacodynamiques avec l'alimentation",
+    "verso": "Vitamine K + anticoagulants oraux : risque accru de thromboses. Tyramine + IMAO : risque d'HTA fulminante.",
+    "tags": [
+      "alimentation"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-038",
+    "recto": "Interactions pharmacodynamiques avec l'alcool",
+    "verso": "À éviter avec tous les médicaments qui réduisent la vigilance : somnolence, réduction des réflexes ; prudence en conduite automobile ou utilisation de machines.",
+    "tags": [
+      "alcool"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-039",
+    "recto": "Outils de détection des interactions",
+    "verso": "Vidal expert, Thériaque, Prescrire, Stockley's drug interactions, Thesaurus, Drugs.com.",
+    "tags": [
+      "outils de détection"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-040",
+    "recto": "Surveillance biologique : captopril + spironolactone ; β-bloquant + hypoglycémiant",
+    "verso": "Kaliémie (deux médicaments hyperkaliémiants) ; glycémie.",
+    "tags": [
+      "gestion"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-041",
+    "recto": "Mesures de gestion d'une interaction",
+    "verso": "Éviter la combinaison/remplacer ; espacement ; surveillance (dosage, test biologique, clinique) ; ajustement posologique (demi-vie) ; changer de voie d'administration ; surveillance régulière ; connaître le mécanisme.",
+    "tags": [
+      "gestion"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-042",
+    "recto": "Comment limiter la survenue des interactions ?",
+    "verso": "Connaître les propriétés des médicaments ; se méfier des marges thérapeutiques étroites ; monothérapie si possible ; vérifier que la spécialité n'est pas déjà une association.",
+    "tags": [
+      "conclusion"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-043",
+    "recto": "Intérêt de l'expérimentation sur organe isolé",
+    "verso": "Étudier les effets d'une substance sur un système déterminé ; éviter les réactions complexes d'un organisme ; quantifier la réponse pharmacologique.",
+    "tags": [
+      "organe isolé"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-044",
+    "recto": "Organes utilisés sur organe isolé",
+    "verso": "Jéjunum de lapin, iléon de cobaye, utérus de ratte gravide, fundus isolé de l'estomac de rat, oreillette isolée de cobaye.",
+    "tags": [
+      "organe isolé"
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/flash-045",
+    "recto": "Durées du protocole sur organe isolé",
+    "verso": "Repos initial 30 min ; contact avec la substance 90 s ; 2 lavages ; repos de 1 à 2 min avant de recommencer.",
+    "tags": [
+      "organe isolé"
+    ]
+  }
+]

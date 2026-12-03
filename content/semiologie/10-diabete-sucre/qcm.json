@@ -1,0 +1,3421 @@
+[
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-001",
+    "type": "multiple",
+    "enonce": "Selon les objectifs pédagogiques du cours, les 4 complications aiguës du diabète à savoir identifier sont :",
+    "options": [
+      "L'hypoglycémie",
+      "L'acidocétose diabétique (CAD)",
+      "Le syndrome hyperosmolaire (SHH)",
+      "L'acidose lactique",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Les objectifs citent les 4 complications aiguës : hypoglycémie, CAD, SHH et acidose lactique. Toutes les propositions sont donc correctes.",
+    "source": {
+      "page": 2,
+      "extrait": "identifier les 4 complications aiguës (hypoglycémie, CAD, SHH, acidose lactique)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "objectifs",
+      "complications aiguës"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-002",
+    "type": "multiple",
+    "enonce": "Selon les objectifs du cours, les formes atypiques de diabète à savoir distinguer sont :",
+    "options": [
+      "Le diabète LADA",
+      "Le diabète MODY",
+      "Le diabète gestationnel",
+      "Le diabète de type 2",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Les formes atypiques citées sont le LADA et le MODY. Le diabète gestationnel et le DT2 sont cités à part, ce ne sont pas des formes atypiques.",
+    "source": {
+      "page": 2,
+      "extrait": "distinguer DT1, DT2, diabète gestationnel, formes atypiques (LADA, MODY) et diabètes secondaires"
+    },
+    "difficulte": 2,
+    "tags": [
+      "objectifs",
+      "classification"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-003",
+    "type": "multiple",
+    "enonce": "Concernant la définition du diabète sucré, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "C'est un trouble métabolique chronique",
+      "Il est caractérisé par une hyperglycémie persistante",
+      "L'hyperglycémie résulte d'un défaut de sécrétion d'insuline, d'une résistance à son action, ou des deux",
+      "Il est caractérisé par une hyperglycémie transitoire",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le diabète est un trouble métabolique chronique avec hyperglycémie persistante (et non transitoire), due à un défaut de sécrétion d'insuline, à une insulinorésistance ou à l'association des deux.",
+    "source": {
+      "page": 3,
+      "extrait": "Trouble métabolique chronique caractérisé par une hyperglycémie persistante résultant d'un défaut de sécrétion d'insuline"
+    },
+    "difficulte": 1,
+    "tags": [
+      "définition"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-004",
+    "type": "unique",
+    "enonce": "La prévalence mondiale du diabète est d'environ :",
+    "options": [
+      "2,5 % de la population",
+      "5 % de la population",
+      "8,5 % de la population",
+      "15 % de la population",
+      "25 % de la population"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Le cours donne une prévalence mondiale d'environ 8,5 % de la population.",
+    "source": {
+      "page": 3,
+      "extrait": "Prévalence mondiale : ~8,5 % de la population."
+    },
+    "difficulte": 1,
+    "tags": [
+      "épidémiologie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-005",
+    "type": "multiple",
+    "enonce": "Concernant l'épidémiologie du diabète, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Le diabète de type 2 représente 90 à 95 % des cas",
+      "Le DT1 et le DT2 regroupent environ 95 % de tous les diabètes",
+      "Le diabète de type 1 représente 90 à 95 % des cas",
+      "Le diabète est la 10e cause de mortalité dans le monde (OMS)",
+      "Le diabète est la 1re cause de mortalité dans le monde"
+    ],
+    "correctes": [
+      0,
+      1,
+      3
+    ],
+    "explication": "Le DT2 représente 90 à 95 % des cas (pas le DT1) ; DT1 + DT2 = environ 95 % des diabètes ; c'est la 10e cause de mortalité dans le monde selon l'OMS, pas la 1re.",
+    "source": {
+      "page": 3,
+      "extrait": "Le diabète de type 2 représente 90 à 95 % des cas."
+    },
+    "difficulte": 2,
+    "tags": [
+      "épidémiologie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-006",
+    "type": "multiple",
+    "enonce": "Le diabète est la 1re cause mondiale de :",
+    "options": [
+      "Cécité chez les sujets de moins de 60 ans",
+      "Insuffisance rénale terminale (IRT)",
+      "Amputation non traumatique des membres inférieurs",
+      "Cécité chez les sujets de plus de 80 ans",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le diabète est la 1re cause mondiale de cécité avant 60 ans (et non après 80 ans), d'insuffisance rénale terminale et d'amputation non traumatique des membres inférieurs.",
+    "source": {
+      "page": 3,
+      "extrait": "Cécité chez les sujets de moins de 60 ans."
+    },
+    "difficulte": 1,
+    "tags": [
+      "épidémiologie",
+      "complications"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-007",
+    "type": "unique",
+    "enonce": "Selon la diapositive « Définition et importance en santé publique », le diabète multiplie le risque cardiovasculaire global par :",
+    "options": [
+      "1,5",
+      "2 à 3",
+      "5 à 6",
+      "10",
+      "20"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La diapositive de santé publique indique que le diabète multiplie par 2 à 3 le risque cardiovasculaire global.",
+    "source": {
+      "page": 3,
+      "extrait": "Multiplie par 2 à 3 le risque cardiovasculaire global."
+    },
+    "difficulte": 2,
+    "tags": [
+      "épidémiologie",
+      "risque cardiovasculaire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-008",
+    "type": "multiple",
+    "enonce": "Selon les critères ADA 2026, le diagnostic de diabète repose sur les seuils suivants :",
+    "options": [
+      "Glycémie à jeun ≥ 1,26 g/L",
+      "HbA1c ≥ 6,5 %",
+      "Glycémie à 2 h de l'HGPO 75 g ≥ 2,00 g/L",
+      "Glycémie à jeun ≥ 1,10 g/L",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Seuils ADA 2026 : GAJ ≥ 1,26 g/L, HbA1c ≥ 6,5 %, glycémie à 2 h de l'HGPO ≥ 2,00 g/L, glycémie aléatoire ≥ 2,00 g/L. 1,10 g/L n'est pas un seuil du cours.",
+    "source": {
+      "page": 4,
+      "extrait": "Glycémie à jeun (GAJ) ≥ 1,26 g/L (≥ 7,0 mmol/L)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "diagnostic",
+      "critères ADA"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-009",
+    "type": "unique",
+    "enonce": "Le seuil diagnostique de la glycémie à jeun (1,26 g/L) correspond en mmol/L à :",
+    "options": [
+      "≥ 5,6 mmol/L",
+      "≥ 6,1 mmol/L",
+      "≥ 7,0 mmol/L",
+      "≥ 11,1 mmol/L",
+      "≥ 8,5 mmol/L"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "GAJ ≥ 1,26 g/L, soit ≥ 7,0 mmol/L. 11,1 mmol/L correspond au seuil de 2,00 g/L.",
+    "source": {
+      "page": 4,
+      "extrait": "Glycémie à jeun (GAJ) ≥ 1,26 g/L (≥ 7,0 mmol/L)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "diagnostic",
+      "critères ADA"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-010",
+    "type": "unique",
+    "enonce": "Le seuil diagnostique de l'HbA1c (6,5 %) correspond à :",
+    "options": [
+      "≥ 39 mmol/mol",
+      "≥ 42 mmol/mol",
+      "≥ 48 mmol/mol",
+      "≥ 53 mmol/mol",
+      "≥ 65 mmol/mol"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "HbA1c ≥ 6,5 %, soit ≥ 48 mmol/mol.",
+    "source": {
+      "page": 4,
+      "extrait": "Hémoglobine glyquée (HbA1c) ≥ 6,5 % (≥ 48 mmol/mol)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "diagnostic",
+      "HbA1c"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-011",
+    "type": "multiple",
+    "enonce": "Concernant les conditions de réalisation des tests diagnostiques, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "La glycémie à jeun nécessite un jeûne calorique strict d'au moins 8 heures",
+      "L'HbA1c doit être dosée par une méthode certifiée NGSP et standardisée DCCT",
+      "L'HGPO utilise une charge orale de 75 g de glucose anhydre",
+      "La glycémie à jeun nécessite un jeûne d'au moins 4 heures",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "GAJ : jeûne calorique strict d'au moins 8 heures (et non 4). HbA1c : méthode certifiée NGSP et standardisée DCCT. HGPO : 75 g de glucose anhydre (protocole OMS).",
+    "source": {
+      "page": 4,
+      "extrait": "Jeûne calorique strict d'au moins 8 heures."
+    },
+    "difficulte": 2,
+    "tags": [
+      "diagnostic",
+      "conditions"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-012",
+    "type": "multiple",
+    "enonce": "Concernant la glycémie aléatoire dans le diagnostic du diabète :",
+    "options": [
+      "Son seuil est ≥ 2,00 g/L",
+      "Son seuil correspond à ≥ 11,1 mmol/L",
+      "Elle s'interprète à tout moment, si symptômes classiques d'hyperglycémie ou crise hyperglycémique",
+      "Son seuil est ≥ 1,26 g/L",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Glycémie aléatoire ≥ 2,00 g/L (≥ 11,1 mmol/L), à tout moment, en présence de symptômes classiques d'hyperglycémie ou de crise hyperglycémique. 1,26 g/L est le seuil de la GAJ.",
+    "source": {
+      "page": 4,
+      "extrait": "À tout moment, si symptômes classiques d'hyperglycémie ou crise hyperglycémique."
+    },
+    "difficulte": 2,
+    "tags": [
+      "diagnostic",
+      "glycémie aléatoire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-013",
+    "type": "multiple",
+    "enonce": "Concernant la règle de confirmation du diagnostic de diabète (ADA 2026) :",
+    "options": [
+      "Elle s'applique en l'absence d'hyperglycémie manifeste symptomatique",
+      "Elle exige 2 résultats anormaux",
+      "Les 2 résultats peuvent provenir de deux tests différents (ex. GAJ + HbA1c)",
+      "Le même test ne peut jamais être répété pour confirmer",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "En l'absence d'hyperglycémie manifeste symptomatique, il faut 2 résultats anormaux, soit de deux tests différents, soit du même test répété à deux moments différents.",
+    "source": {
+      "page": 4,
+      "extrait": "le diagnostic nécessite 2 résultats anormaux provenant de deux tests différents (ex. GAJ + HbA1c)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "diagnostic",
+      "confirmation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-014",
+    "type": "unique",
+    "enonce": "La charge orale de glucose de l'HGPO diagnostique (protocole OMS) est de :",
+    "options": [
+      "50 g",
+      "75 g",
+      "100 g",
+      "1 g/kg",
+      "25 g"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "L'HGPO utilise une charge orale de 75 g de glucose anhydre (protocole OMS).",
+    "source": {
+      "page": 4,
+      "extrait": "Charge orale de 75 g de glucose anhydre (protocole OMS)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "diagnostic",
+      "HGPO"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-015",
+    "type": "multiple",
+    "enonce": "Concernant les seuils du prédiabète, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Hyperglycémie modérée à jeun : GAJ entre 1,00 et 1,25 g/L",
+      "Intolérance au glucose : glycémie à 2 h de l'HGPO entre 1,40 et 1,99 g/L",
+      "HbA1c entre 5,7 % et 6,4 %",
+      "HbA1c entre 6,5 % et 7 %",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Prédiabète : HGJ (GAJ 1,00–1,25 g/L), ITG (HGPO 2 h 1,40–1,99 g/L), HbA1c 5,7–6,4 %. Une HbA1c ≥ 6,5 % correspond au seuil du diabète.",
+    "source": {
+      "page": 5,
+      "extrait": "Hémoglobine glyquée (HbA1c) 5,7 % – 6,4 %"
+    },
+    "difficulte": 1,
+    "tags": [
+      "prédiabète"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-016",
+    "type": "unique",
+    "enonce": "Un patient a une glycémie à jeun de 1,15 g/L. Selon le cours, il s'agit de :",
+    "options": [
+      "Une glycémie normale",
+      "Une hyperglycémie modérée à jeun",
+      "Une intolérance au glucose",
+      "Un diabète",
+      "Un diabète gestationnel"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Une GAJ entre 1,00 et 1,25 g/L définit l'hyperglycémie modérée à jeun (HGJ), forme de prédiabète. L'ITG se définit sur l'HGPO.",
+    "source": {
+      "page": 5,
+      "extrait": "GAJ : 1,00 – 1,25 g/L"
+    },
+    "difficulte": 2,
+    "tags": [
+      "prédiabète",
+      "HGJ"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-017",
+    "type": "unique",
+    "enonce": "Une glycémie de 1,70 g/L à 2 h d'une HGPO 75 g correspond à :",
+    "options": [
+      "Une glycémie normale",
+      "Une hyperglycémie modérée à jeun",
+      "Une intolérance au glucose",
+      "Un diabète",
+      "Une hypoglycémie"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "HGPO 2 h entre 1,40 et 1,99 g/L = intolérance au glucose (ITG). Le diabète est retenu à partir de 2,00 g/L.",
+    "source": {
+      "page": 5,
+      "extrait": "Intolérance au glucose (ITG) HGPO 2 h : 1,40 – 1,99 g/L"
+    },
+    "difficulte": 2,
+    "tags": [
+      "prédiabète",
+      "ITG"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-018",
+    "type": "unique",
+    "enonce": "Une HbA1c à 6,0 % (méthode certifiée, sans situation faussant le dosage) correspond à :",
+    "options": [
+      "Une valeur normale",
+      "Un prédiabète",
+      "Un diabète",
+      "Un diabète gestationnel",
+      "Une hypoglycémie"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Une HbA1c entre 5,7 % et 6,4 % correspond au prédiabète ; le seuil du diabète est 6,5 %.",
+    "source": {
+      "page": 5,
+      "extrait": "Hémoglobine glyquée (HbA1c) 5,7 % – 6,4 %"
+    },
+    "difficulte": 2,
+    "tags": [
+      "prédiabète",
+      "HbA1c"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-019",
+    "type": "multiple",
+    "enonce": "Parmi les situations suivantes, lesquelles faussent l'HbA1c selon le cours ?",
+    "options": [
+      "La drépanocytose",
+      "Les thalassémies",
+      "L'insuffisance rénale chronique",
+      "La grossesse",
+      "L'hypertension artérielle"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Faussent l'HbA1c : hémoglobinopathies (drépanocytose, thalassémies), anémies, IRC, grossesse, néoplasies et hépatites chroniques. L'HTA n'est pas citée.",
+    "source": {
+      "page": 5,
+      "extrait": "Hémoglobinopathies : drépanocytose, thalassémies."
+    },
+    "difficulte": 2,
+    "tags": [
+      "HbA1c",
+      "limites"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-020",
+    "type": "multiple",
+    "enonce": "Faussent également l'HbA1c :",
+    "options": [
+      "Les anémies ferriprives",
+      "Les anémies mégaloblastiques (carence B12/folates)",
+      "Les néoplasies et hépatites chroniques",
+      "L'obésité",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les anémies (ferriprives, mégaloblastiques) et les néoplasies/hépatites chroniques faussent l'HbA1c. L'obésité ne figure pas dans la liste.",
+    "source": {
+      "page": 5,
+      "extrait": "Anémies : ferriprives, mégaloblastiques (carence B12/folates)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "HbA1c",
+      "limites"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-021",
+    "type": "multiple",
+    "enonce": "Lorsqu'une situation fausse l'HbA1c :",
+    "options": [
+      "Le diagnostic repose exclusivement sur les critères glycémiques",
+      "Le suivi repose exclusivement sur les critères glycémiques",
+      "On se fie uniquement à l'HbA1c",
+      "Pour la grossesse, c'est le renouvellement érythrocytaire modifié qui est en cause",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      3
+    ],
+    "explication": "Dans ces situations, on utilise la glycémie : diagnostic et suivi reposent exclusivement sur les critères glycémiques. La grossesse fausse l'HbA1c par renouvellement érythrocytaire modifié.",
+    "source": {
+      "page": 5,
+      "extrait": "le diagnostic et le suivi reposent exclusivement sur les critères glycémiques."
+    },
+    "difficulte": 2,
+    "tags": [
+      "HbA1c",
+      "limites"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-022",
+    "type": "multiple",
+    "enonce": "Concernant le diabète de type 1 (DT1) :",
+    "options": [
+      "Son mécanisme principal est une insulinopénie absolue",
+      "Il est dû à une destruction auto-immune des cellules β",
+      "Il a une liaison HLA",
+      "Son mécanisme principal est l'insulinorésistance",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "DT1 : insulinopénie absolue par destruction auto-immune des cellules β, sujet jeune, liaison HLA, auto-immunité +++. L'insulinorésistance caractérise le DT2.",
+    "source": {
+      "page": 6,
+      "extrait": "Insulinopénie absolue (destruction auto-immune des cellules β)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "classification",
+      "DT1"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-023",
+    "type": "multiple",
+    "enonce": "Concernant le diabète de type 2 (DT2) :",
+    "options": [
+      "Il associe insulinorésistance et anomalie progressive de l'insulinosécrétion",
+      "Il touche souvent l'adulte de plus de 40 ans",
+      "80 % des patients sont en surpoids ou obèses",
+      "L'auto-immunité y est marquée (+++)",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "DT2 : insulinorésistance + anomalie progressive de l'insulinosécrétion, adulte > 40 ans (souvent), surpoids ou obésité dans 80 % des cas, pas d'auto-immunité.",
+    "source": {
+      "page": 6,
+      "extrait": "Insulinorésistance + anomalie progressive de l'insulinosécrétion"
+    },
+    "difficulte": 1,
+    "tags": [
+      "classification",
+      "DT2"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-024",
+    "type": "multiple",
+    "enonce": "Concernant le mode de début des diabètes de type 1 et 2 :",
+    "options": [
+      "Le DT1 a un début brutal et symptomatique",
+      "Le DT2 a un début insidieux et progressif",
+      "Le DT2 est souvent asymptomatique au début",
+      "Le DT1 a un début insidieux et asymptomatique",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "DT1 : début brutal, symptomatique. DT2 : insidieux et progressif, souvent asymptomatique.",
+    "source": {
+      "page": 6,
+      "extrait": "Mode de début Brutal, symptomatique Insidieux et progressif (souvent asymptomatique)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "classification"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-025",
+    "type": "multiple",
+    "enonce": "Concernant l'acétonurie au diagnostic :",
+    "options": [
+      "Elle est fréquente (+++) au diagnostic du DT1",
+      "Elle est exceptionnelle dans le DT2, hors stress aigu ou forme cétosique",
+      "Elle est fréquente au diagnostic du DT2",
+      "Elle est toujours absente dans le DT1",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "L'acétonurie est fréquente (+++) au diagnostic du DT1 et exceptionnelle dans le DT2 (hors stress aigu ou forme cétosique).",
+    "source": {
+      "page": 6,
+      "extrait": "Acétonurie Fréquente (+++) au diagnostic"
+    },
+    "difficulte": 2,
+    "tags": [
+      "classification",
+      "acétonurie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-026",
+    "type": "unique",
+    "enonce": "Des antécédents familiaux très fréquents (+ + +) caractérisent, dans le tableau comparatif :",
+    "options": [
+      "Le DT1",
+      "Le DT2",
+      "Le diabète gestationnel",
+      "Le diabète cortico-induit",
+      "Le syndrome hyperosmolaire"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Antécédents familiaux : modérés (+/−) dans le DT1, très fréquents (+ + +) dans le DT2.",
+    "source": {
+      "page": 6,
+      "extrait": "Antécédents familiaux Modérés (+ / -) Très fréquents (+ + +)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "classification",
+      "DT2"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-027",
+    "type": "unique",
+    "enonce": "Dans le DT2, la proportion de patients en surpoids ou obèses est de :",
+    "options": [
+      "20 %",
+      "50 %",
+      "80 %",
+      "95 %",
+      "10 %"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Le DT2 survient chez un sujet en surpoids ou obèse dans 80 % des cas.",
+    "source": {
+      "page": 6,
+      "extrait": "En surpoids ou obèse (80 % des cas)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "classification",
+      "DT2"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-028",
+    "type": "multiple",
+    "enonce": "Concernant le terrain du diabète de type 2 :",
+    "options": [
+      "Il peut survenir chez l'enfant",
+      "Il n'y a pas d'auto-immunité",
+      "Le patient est typiquement maigre ou de poids normal",
+      "Il a une liaison HLA",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le DT2 touche souvent l'adulte > 40 ans mais est possible chez l'enfant, sans auto-immunité. Le poids maigre ou normal et la liaison HLA caractérisent le DT1.",
+    "source": {
+      "page": 6,
+      "extrait": "Adulte > 40 ans (souvent, mais possible chez l'enfant) ; pas d'auto-immunité"
+    },
+    "difficulte": 2,
+    "tags": [
+      "classification",
+      "DT2"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-029",
+    "type": "multiple",
+    "enonce": "Concernant le diabète gestationnel (DG) :",
+    "options": [
+      "C'est un trouble de tolérance glucidique diagnostiqué pendant la grossesse",
+      "Le dépistage est universel entre 24 et 28 SA",
+      "Le dépistage se fait par HGPO 75 g",
+      "Le dépistage est réservé au 1er trimestre",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le DG est un trouble de tolérance glucidique diagnostiqué pendant la grossesse ; dépistage universel entre 24 et 28 SA par HGPO 75 g.",
+    "source": {
+      "page": 7,
+      "extrait": "Dépistage universel entre 24 et 28 SA par HGPO 75 g."
+    },
+    "difficulte": 1,
+    "tags": [
+      "diabète gestationnel"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-030",
+    "type": "multiple",
+    "enonce": "Les seuils de l'HGPO 75 g pour le diagnostic du diabète gestationnel sont :",
+    "options": [
+      "À jeun (T0) ≥ 0,92 g/L",
+      "À 1 heure (T60) ≥ 1,80 g/L",
+      "À 2 heures (T120) ≥ 1,53 g/L",
+      "À jeun (T0) ≥ 1,26 g/L",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "DG (IADPSG/OMS) : T0 ≥ 0,92 g/L (5,1 mmol/L), T60 ≥ 1,80 g/L (10,0 mmol/L), T120 ≥ 1,53 g/L (8,5 mmol/L). 1,26 g/L est le seuil de GAJ du diabète.",
+    "source": {
+      "page": 7,
+      "extrait": "À jeun (T0) ≥ 0,92 g/L ≥ 5,1 mmol/L"
+    },
+    "difficulte": 2,
+    "tags": [
+      "diabète gestationnel",
+      "seuils"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-031",
+    "type": "unique",
+    "enonce": "Pour poser le diagnostic de diabète gestationnel (IADPSG/OMS), il faut :",
+    "options": [
+      "1 seule valeur ≥ seuil",
+      "2 valeurs ≥ seuil",
+      "3 valeurs ≥ seuil",
+      "2 HGPO anormales à deux moments différents",
+      "Une HbA1c ≥ 6,5 %"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Une seule valeur supérieure ou égale au seuil suffit pour poser le diagnostic de DG.",
+    "source": {
+      "page": 7,
+      "extrait": "1 seule valeur ≥ seuil suffit pour poser le diagnostic"
+    },
+    "difficulte": 2,
+    "tags": [
+      "diabète gestationnel"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-032",
+    "type": "unique",
+    "enonce": "Une femme enceinte de 26 SA fait une HGPO 75 g : T0 = 0,85 g/L ; T60 = 1,85 g/L ; T120 = 1,40 g/L. Selon le cours :",
+    "options": [
+      "L'HGPO est normale",
+      "Il s'agit d'un diabète gestationnel, car la valeur à T60 dépasse le seuil",
+      "Le diagnostic n'est pas posé, car il faut 2 valeurs anormales",
+      "Il s'agit d'un diabète de type 1",
+      "Il s'agit d'une intolérance au glucose"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "T60 = 1,85 g/L ≥ 1,80 g/L. Une seule valeur ≥ seuil suffit : le diabète gestationnel est diagnostiqué.",
+    "source": {
+      "page": 7,
+      "extrait": "1 heure (T60) ≥ 1,80 g/L ≥ 10,0 mmol/L"
+    },
+    "difficulte": 3,
+    "tags": [
+      "diabète gestationnel",
+      "interprétation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-033",
+    "type": "multiple",
+    "enonce": "Concernant le diabète LADA :",
+    "options": [
+      "C'est un DT1 à évolution lente chez l'adulte de plus de 30 ans",
+      "Il est souvent confondu avec un DT2 au début",
+      "Les anticorps anti-GAD / anti-IA2 sont positifs",
+      "Le peptide C est élevé",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "LADA : DT1 à évolution lente chez l'adulte (> 30 ans), souvent confondu avec un DT2 au début, anticorps anti-GAD/anti-IA2 positifs, peptide C bas (et non élevé).",
+    "source": {
+      "page": 7,
+      "extrait": "Anticorps anti-GAD / anti-IA2 positifs ; peptide C bas."
+    },
+    "difficulte": 2,
+    "tags": [
+      "LADA"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-034",
+    "type": "multiple",
+    "enonce": "Concernant l'évolution du diabète LADA :",
+    "options": [
+      "Il débute sans cétose initiale",
+      "Il évolue vers l'insulinodépendance (≥ 6 mois à 2–10 ans)",
+      "Les anticorps sont négatifs",
+      "C'est une forme monogénique",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le LADA débute sans cétose initiale et évolue vers l'insulinodépendance en ≥ 6 mois à 2–10 ans. Anticorps négatifs et forme monogénique caractérisent le MODY.",
+    "source": {
+      "page": 7,
+      "extrait": "Évolution vers l'insulinodépendance (≥ 6 mois à 2–10 ans)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "LADA"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-035",
+    "type": "multiple",
+    "enonce": "Concernant le diabète MODY :",
+    "options": [
+      "C'est une forme génétique rare, monogénique",
+      "Il débute avant 25 ans",
+      "Il touche des sujets non obèses",
+      "L'histoire familiale est très marquée (+++)",
+      "Les anticorps anti-GAD sont positifs"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "MODY : forme génétique rare, monogénique autosomique dominante, début avant 25 ans, sujets non obèses, histoire familiale +++, anticorps négatifs.",
+    "source": {
+      "page": 7,
+      "extrait": "Début avant 25 ans, sujets non obèses, histoire familiale +++."
+    },
+    "difficulte": 2,
+    "tags": [
+      "MODY"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-036",
+    "type": "multiple",
+    "enonce": "Concernant les sous-types de MODY :",
+    "options": [
+      "Le MODY 2 est lié à la glucokinase",
+      "Le MODY 3 est lié à HNF1A",
+      "MODY 2 et MODY 3 représentent environ 80 % des cas",
+      "Le MODY 2 est lié à HNF1A",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "MODY 2 = glucokinase ; MODY 3 = HNF1A ; ensemble ≈ 80 % des cas.",
+    "source": {
+      "page": 7,
+      "extrait": "MODY 2 (Glucokinase) et MODY 3 (HNF1A) ≈ 80 % des cas."
+    },
+    "difficulte": 2,
+    "tags": [
+      "MODY"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-037",
+    "type": "unique",
+    "enonce": "Le mode de transmission du diabète MODY est :",
+    "options": [
+      "Autosomique récessif",
+      "Autosomique dominant",
+      "Lié à l'X",
+      "Mitochondrial",
+      "Polygénique"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le MODY est une forme génétique rare, monogénique autosomique dominante.",
+    "source": {
+      "page": 7,
+      "extrait": "Forme génétique rare (monogénique autosomique dominante)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "MODY"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-038",
+    "type": "multiple",
+    "enonce": "Concernant les diabètes secondaires :",
+    "options": [
+      "Le DT2 est un diagnostic d'élimination",
+      "Il faut toujours rechercher une cause médicamenteuse",
+      "Il faut toujours rechercher une cause pancréatique",
+      "Le DT2 se pose d'emblée, sans recherche étiologique",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le DT2 est un diagnostic d'élimination : il faut toujours rechercher une cause médicamenteuse, pancréatique ou endocrinienne.",
+    "source": {
+      "page": 8,
+      "extrait": "Le DT2 est un diagnostic d'élimination — toujours rechercher une cause médicamenteuse, pancréatique ou"
+    },
+    "difficulte": 1,
+    "tags": [
+      "diabètes secondaires"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-039",
+    "type": "multiple",
+    "enonce": "Parmi les médicaments suivants, lesquels sont cités comme diabétogènes ?",
+    "options": [
+      "Les corticoïdes",
+      "Les antipsychotiques / neuroleptiques",
+      "Les immunosuppresseurs (greffés)",
+      "Certains diurétiques et bêtabloquants",
+      "La metformine"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Médicaments diabétogènes : corticoïdes, antipsychotiques/neuroleptiques, immunosuppresseurs, certains diurétiques et bêtabloquants, antiprotéases VIH, thérapies ciblées. La metformine n'y figure pas.",
+    "source": {
+      "page": 8,
+      "extrait": "Antipsychotiques / neuroleptiques."
+    },
+    "difficulte": 1,
+    "tags": [
+      "diabètes secondaires",
+      "médicaments diabétogènes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-040",
+    "type": "unique",
+    "enonce": "Parmi les médicaments diabétogènes, la cause majeure est représentée par :",
+    "options": [
+      "Les corticoïdes",
+      "Les bêtabloquants",
+      "Les antiprotéases VIH",
+      "Les immunosuppresseurs",
+      "Les diurétiques"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours qualifie les corticoïdes de cause majeure de diabète médicamenteux.",
+    "source": {
+      "page": 8,
+      "extrait": "Corticoïdes (cause majeure)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "médicaments diabétogènes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-041",
+    "type": "multiple",
+    "enonce": "Parmi les atteintes pancréatiques responsables de diabète secondaire, on cite :",
+    "options": [
+      "Les pancréatites chroniques (alcooliques ou non)",
+      "La pancréatectomie chirurgicale",
+      "La mucoviscidose",
+      "L'hémochromatose",
+      "Le syndrome de Cushing"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Atteintes pancréatiques : pancréatites chroniques, pancréatectomie, mucoviscidose, cancer du pancréas, hémochromatose. Le syndrome de Cushing est une endocrinopathie.",
+    "source": {
+      "page": 8,
+      "extrait": "Mucoviscidose (fibrose pancréatique)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "diabètes secondaires",
+      "pancréas"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-042",
+    "type": "multiple",
+    "enonce": "Parmi les endocrinopathies responsables de diabète secondaire, on cite :",
+    "options": [
+      "Le syndrome de Cushing",
+      "L'acromégalie",
+      "Le phéochromocytome",
+      "L'hyperthyroïdie",
+      "La mucoviscidose"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Endocrinopathies : Cushing, acromégalie, phéochromocytome, hyperthyroïdie, glucagonome et somatostatinome (rares). La mucoviscidose est une atteinte pancréatique.",
+    "source": {
+      "page": 8,
+      "extrait": "Acromégalie (excès de GH / IGF-1)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "diabètes secondaires",
+      "endocrinopathies"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-043",
+    "type": "unique",
+    "enonce": "Un cancer du pancréas révélé par un diabète est évoqué devant l'association :",
+    "options": [
+      "Amaigrissement + douleur épigastrique",
+      "Prise de poids + vergetures",
+      "Fièvre + ictère",
+      "Polyurie isolée",
+      "Macrosomie fœtale"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours associe au cancer du pancréas un amaigrissement et une douleur épigastrique.",
+    "source": {
+      "page": 8,
+      "extrait": "Cancer du pancréas (amaigrissement + douleur épigastrique)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "diabètes secondaires",
+      "pancréas"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-044",
+    "type": "multiple",
+    "enonce": "Concernant les endocrinopathies diabétogènes, quelles associations sont exactes ?",
+    "options": [
+      "Acromégalie – excès de GH / IGF-1",
+      "Phéochromocytome – triade de Ménard",
+      "Syndrome de Cushing – hypercorticisme",
+      "Hyperthyroïdie – hypoglycémie",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Acromégalie = excès de GH/IGF-1 ; phéochromocytome = triade de Ménard ; Cushing = hypercorticisme. L'hyperthyroïdie entraîne un déséquilibre glycémique, pas une hypoglycémie.",
+    "source": {
+      "page": 8,
+      "extrait": "Phéochromocytome (triade de Ménard)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "endocrinopathies"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-045",
+    "type": "multiple",
+    "enonce": "Parmi les médicaments diabétogènes cités, qui appellent une vigilance particulière du pharmacien, on trouve :",
+    "options": [
+      "Les antiprotéases VIH",
+      "Les thérapies ciblées",
+      "Les immunosuppresseurs des greffés",
+      "L'insuline",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les antiprotéases VIH, les thérapies ciblées et les immunosuppresseurs sont diabétogènes. L'insuline est un traitement du diabète, non un médicament diabétogène.",
+    "source": {
+      "page": 8,
+      "extrait": "Antiprotéases VIH, thérapies ciblées."
+    },
+    "difficulte": 2,
+    "tags": [
+      "médicaments diabétogènes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-046",
+    "type": "multiple",
+    "enonce": "Le syndrome cardinal du diabète comprend :",
+    "options": [
+      "Polyurie",
+      "Polydipsie",
+      "Polyphagie",
+      "Asthénie et amaigrissement chiffré",
+      "Prise de poids"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Syndrome cardinal : polyurie, polydipsie, polyphagie, asthénie et amaigrissement chiffré (et non prise de poids).",
+    "source": {
+      "page": 9,
+      "extrait": "Asthénie et amaigrissement chiffré."
+    },
+    "difficulte": 1,
+    "tags": [
+      "circonstances de découverte",
+      "syndrome cardinal"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-047",
+    "type": "multiple",
+    "enonce": "Concernant la découverte du diabète par dépistage fortuit :",
+    "options": [
+      "Elle survient lors d'un bilan systématique ou d'embauche",
+      "Elle concerne les sujets ≥ 35–45 ans",
+      "Elle concerne les sujets avec facteurs de risque ou score FINDRISC élevé",
+      "Elle concerne surtout les sujets de moins de 20 ans",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Dépistage fortuit : bilan systématique ou d'embauche, sujets ≥ 35–45 ans, facteurs de risque ou FINDRISC élevé.",
+    "source": {
+      "page": 9,
+      "extrait": "Facteurs de risque ou score FINDRISC élevé."
+    },
+    "difficulte": 1,
+    "tags": [
+      "circonstances de découverte",
+      "dépistage"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-048",
+    "type": "multiple",
+    "enonce": "Les infections récidivantes révélatrices du diabète sont :",
+    "options": [
+      "Cutanées : furoncles, plaies traînantes",
+      "Muqueuses : mycoses (vulvo-vaginite, intertrigo)",
+      "Urinaires ou dentaires",
+      "Méningées",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Infections récidivantes : cutanées (furoncles, plaies traînantes), muqueuses (mycoses), urinaires ou dentaires. Les méningites ne sont pas citées.",
+    "source": {
+      "page": 9,
+      "extrait": "Muqueuses : mycoses (vulvo-vaginite, intertrigo)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "circonstances de découverte",
+      "infections"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-049",
+    "type": "multiple",
+    "enonce": "Le diabète peut être découvert à l'occasion d'une complication inaugurale :",
+    "options": [
+      "Une acidocétose inaugurale dans le DT1",
+      "Une complication chronique (rétinopathie, neuropathie, MCV)",
+      "Un antécédent obstétrical (macrosomie)",
+      "Un syndrome hyperosmolaire inaugural typique du DT1",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Complication inaugurale : urgence métabolique (CAD inaugurale dans le DT1), complication chronique, antécédent obstétrical (macrosomie). Le SHH concerne le DT2 du sujet âgé.",
+    "source": {
+      "page": 9,
+      "extrait": "Urgence métabolique (CAD inaugurale dans le DT1)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "circonstances de découverte"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-050",
+    "type": "unique",
+    "enonce": "Le score cité dans le cours pour repérer les sujets à risque lors du dépistage est :",
+    "options": [
+      "FINDRISC",
+      "Glasgow",
+      "Child-Pugh",
+      "NYHA",
+      "Apgar"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le dépistage fortuit vise les sujets avec facteurs de risque ou score FINDRISC élevé.",
+    "source": {
+      "page": 9,
+      "extrait": "Facteurs de risque ou score FINDRISC élevé."
+    },
+    "difficulte": 1,
+    "tags": [
+      "dépistage"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-051",
+    "type": "multiple",
+    "enonce": "L'interrogatoire orienté du diabétique recherche :",
+    "options": [
+      "Les antécédents familiaux de diabète et personnels (HTA, MCV, maladies auto-immunes)",
+      "Les traitements en cours, notamment les médicaments diabétogènes",
+      "Les habitudes de vie : tabagisme, alcool, sédentarité",
+      "Le contexte psychosocial (autonomie, niveau d'instruction)",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Toutes ces données font partie de l'interrogatoire orienté, avec les signes fonctionnels (3P, atteinte d'organes cibles).",
+    "source": {
+      "page": 10,
+      "extrait": "Habitudes de vie : tabagisme, alcool, sédentarité."
+    },
+    "difficulte": 1,
+    "tags": [
+      "examen clinique",
+      "interrogatoire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-052",
+    "type": "multiple",
+    "enonce": "Parmi les signes d'atteinte d'organes cibles à rechercher à l'interrogatoire, on cite :",
+    "options": [
+      "Les troubles de la vision",
+      "La douleur thoracique",
+      "La claudication",
+      "Les paresthésies",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Les signes d'atteinte d'organes cibles cités sont : vision, douleur thoracique, claudication, paresthésies.",
+    "source": {
+      "page": 10,
+      "extrait": "signes d'atteinte d'organes cibles (vision, douleur thoracique, claudication, paresthésies)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "interrogatoire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-053",
+    "type": "multiple",
+    "enonce": "Concernant l'IMC dans le cours sur le diabète :",
+    "options": [
+      "IMC = Poids (kg) / Taille² (m²)",
+      "Le surpoids correspond à un IMC entre 25 et 29 kg/m²",
+      "L'obésité correspond à un IMC ≥ 30 kg/m²",
+      "L'obésité correspond à un IMC ≥ 25 kg/m²",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "IMC = Poids/Taille² ; surpoids 25–29 kg/m² ; obésité ≥ 30 kg/m².",
+    "source": {
+      "page": 10,
+      "extrait": "Obésité : IMC ≥ 30 kg/m²."
+    },
+    "difficulte": 1,
+    "tags": [
+      "anthropométrie",
+      "IMC"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-054",
+    "type": "multiple",
+    "enonce": "Concernant le tour de taille (obésité abdominale, ATP III) :",
+    "options": [
+      "Il est mesuré au-dessus des crêtes iliaques, par l'ombilic",
+      "Le seuil chez l'homme est > 102 cm",
+      "Le seuil chez la femme est > 88 cm",
+      "Le seuil chez la femme est > 80 cm",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Tour de taille ATP III : mesuré au-dessus des crêtes iliaques par l'ombilic ; homme > 102 cm, femme > 88 cm.",
+    "source": {
+      "page": 10,
+      "extrait": "Mesuré au-dessus des crêtes iliaques par l'ombilic."
+    },
+    "difficulte": 1,
+    "tags": [
+      "anthropométrie",
+      "tour de taille"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-055",
+    "type": "unique",
+    "enonce": "Une femme diabétique a un tour de taille de 92 cm. Selon les critères ATP III du cours :",
+    "options": [
+      "Elle a une obésité abdominale (seuil > 88 cm)",
+      "Elle n'a pas d'obésité abdominale (seuil > 102 cm)",
+      "Elle n'a pas d'obésité abdominale (seuil > 94 cm)",
+      "Le tour de taille ne s'interprète pas chez la femme",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Chez la femme, le seuil ATP III est > 88 cm : 92 cm traduit une obésité abdominale. 102 cm est le seuil masculin.",
+    "source": {
+      "page": 10,
+      "extrait": "Femme : > 88 cm."
+    },
+    "difficulte": 2,
+    "tags": [
+      "tour de taille",
+      "interprétation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-056",
+    "type": "multiple",
+    "enonce": "Concernant la mesure de la tension artérielle chez le diabétique :",
+    "options": [
+      "Elle se fait aux 2 bras",
+      "Elle se fait couché puis debout",
+      "L'HTA est définie par une TA ≥ 140/90 mmHg",
+      "L'hypotension orthostatique est une chute de PAS ≥ 20 ou de PAD ≥ 10 mmHg",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "TA mesurée aux 2 bras, couché puis debout ; HTA ≥ 140/90 mmHg ; hypotension orthostatique = chute PAS ≥ 20 ou PAD ≥ 10 mmHg.",
+    "source": {
+      "page": 11,
+      "extrait": "HTA (≥ 140/90 mmHg) ; hypotension orthostatique (chute PAS ≥ 20 ou PAD ≥ 10 mmHg)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "examen physique",
+      "tension artérielle"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-057",
+    "type": "unique",
+    "enonce": "L'hypotension orthostatique est définie dans le cours par une chute :",
+    "options": [
+      "De PAS ≥ 10 ou de PAD ≥ 5 mmHg",
+      "De PAS ≥ 20 ou de PAD ≥ 10 mmHg",
+      "De PAS ≥ 30 ou de PAD ≥ 20 mmHg",
+      "De PAS ≥ 40 mmHg uniquement",
+      "De PAD ≥ 20 mmHg uniquement"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Hypotension orthostatique : chute de PAS ≥ 20 mmHg ou de PAD ≥ 10 mmHg.",
+    "source": {
+      "page": 11,
+      "extrait": "hypotension orthostatique (chute PAS ≥ 20 ou PAD ≥ 10 mmHg)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "tension artérielle"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-058",
+    "type": "multiple",
+    "enonce": "Concernant l'examen vasculaire (AOMI) du diabétique :",
+    "options": [
+      "Il comporte la palpation des pouls",
+      "Il comporte la mesure de l'IPS",
+      "Un IPS < 0,90 traduit une AOMI",
+      "Un IPS > 1,40 traduit une médiacalcose",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Examen vasculaire : palpation des pouls + IPS ; IPS < 0,90 = AOMI ; IPS > 1,40 = médiacalcose.",
+    "source": {
+      "page": 11,
+      "extrait": "Abolition des pouls ; IPS < 0,90 (AOMI) ou > 1,40 (médiacalcose)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "examen physique",
+      "AOMI",
+      "IPS"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-059",
+    "type": "unique",
+    "enonce": "Chez un diabétique, un IPS mesuré à 1,55 évoque :",
+    "options": [
+      "Une AOMI",
+      "Une médiacalcose",
+      "Un examen normal",
+      "Une hypotension orthostatique",
+      "Une neuropathie autonome"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Un IPS > 1,40 évoque une médiacalcose ; un IPS < 0,90 évoque une AOMI.",
+    "source": {
+      "page": 11,
+      "extrait": "IPS < 0,90 (AOMI) ou > 1,40 (médiacalcose)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "IPS",
+      "interprétation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-060",
+    "type": "multiple",
+    "enonce": "L'examen neurologique du diabétique comporte :",
+    "options": [
+      "Le monofilament 10 g",
+      "Le diapason 128 Hz",
+      "Les réflexes ostéotendineux (ROT)",
+      "La recherche d'une aréflexie achilléenne bilatérale",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Examen neurologique : monofilament 10 g, diapason 128 Hz, ROT ; on recherche une perte de sensibilité tactile/vibratoire et une aréflexie achilléenne bilatérale.",
+    "source": {
+      "page": 11,
+      "extrait": "Neurologique Monofilament 10 g, diapason 128 Hz, ROT"
+    },
+    "difficulte": 1,
+    "tags": [
+      "examen physique",
+      "neuropathie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-061",
+    "type": "unique",
+    "enonce": "Le monofilament utilisé pour l'examen neurologique du pied diabétique pèse :",
+    "options": [
+      "1 g",
+      "5 g",
+      "10 g",
+      "20 g",
+      "128 g"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Le cours cite le monofilament 10 g.",
+    "source": {
+      "page": 11,
+      "extrait": "Monofilament 10 g, diapason 128 Hz, ROT"
+    },
+    "difficulte": 1,
+    "tags": [
+      "neuropathie",
+      "monofilament"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-062",
+    "type": "unique",
+    "enonce": "La fréquence du diapason utilisé pour tester la sensibilité vibratoire est :",
+    "options": [
+      "64 Hz",
+      "128 Hz",
+      "256 Hz",
+      "512 Hz",
+      "1 024 Hz"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours cite le diapason 128 Hz.",
+    "source": {
+      "page": 11,
+      "extrait": "Monofilament 10 g, diapason 128 Hz, ROT"
+    },
+    "difficulte": 1,
+    "tags": [
+      "neuropathie",
+      "diapason"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-063",
+    "type": "multiple",
+    "enonce": "L'inspection systématique des 2 pieds nus recherche :",
+    "options": [
+      "Des déformations",
+      "Une hyperkératose",
+      "Des fissures",
+      "Des plaies latentes",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Pieds nus : déformations, hyperkératose, fissures, plaies latentes (risque podologique).",
+    "source": {
+      "page": 11,
+      "extrait": "Déformations, hyperkératose, fissures, plaies latentes (risque podologique)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "examen physique",
+      "pied"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-064",
+    "type": "multiple",
+    "enonce": "L'inspection cutanéo-muqueuse du diabétique recherche :",
+    "options": [
+      "Un acanthosis nigricans",
+      "Une dermopathie",
+      "Des mycoses et furoncles",
+      "Un purpura vasculaire",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Peau et muqueuses : acanthosis nigricans (insulinorésistance), dermopathie, mycoses, furoncles. Le purpura n'est pas cité.",
+    "source": {
+      "page": 11,
+      "extrait": "Acanthosis nigricans (insulinorésistance), dermopathie, mycoses, furoncles."
+    },
+    "difficulte": 1,
+    "tags": [
+      "examen physique",
+      "peau"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-065",
+    "type": "multiple",
+    "enonce": "Concernant le fond d'œil du diabétique :",
+    "options": [
+      "Il se fait après dilatation",
+      "Il recherche des microanévrismes",
+      "Il recherche des hémorragies",
+      "Il recherche des exsudats et des néovaisseaux",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Fond d'œil après dilatation : rétinopathie diabétique (microanévrismes, hémorragies, exsudats, néovaisseaux).",
+    "source": {
+      "page": 11,
+      "extrait": "Rétinopathie diabétique (microanévrismes, hémorragies, exsudats, néovaisseaux)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "examen physique",
+      "rétinopathie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-066",
+    "type": "unique",
+    "enonce": "L'acanthosis nigricans est, selon le cours, un signe :",
+    "options": [
+      "D'insulinorésistance",
+      "D'insulinopénie absolue",
+      "D'AOMI",
+      "De rétinopathie",
+      "D'hypoglycémie"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "L'acanthosis nigricans est cité comme signe d'insulinorésistance.",
+    "source": {
+      "page": 11,
+      "extrait": "Acanthosis nigricans (insulinorésistance), dermopathie, mycoses, furoncles."
+    },
+    "difficulte": 1,
+    "tags": [
+      "peau"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-067",
+    "type": "multiple",
+    "enonce": "Les 4 urgences métaboliques absolues du diabète sont :",
+    "options": [
+      "L'hypoglycémie iatrogène",
+      "L'acidocétose diabétique",
+      "Le syndrome hyperosmolaire",
+      "L'acidose lactique associée à la metformine",
+      "La rétinopathie proliférante"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Les 4 urgences : hypoglycémie iatrogène, CAD, SHH, acidose lactique associée à la metformine (MALA). La rétinopathie est une complication chronique.",
+    "source": {
+      "page": 12,
+      "extrait": "Les 4 urgences métaboliques absolues"
+    },
+    "difficulte": 1,
+    "tags": [
+      "complications aiguës"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-068",
+    "type": "unique",
+    "enonce": "La complication aiguë la plus fréquente du diabète est :",
+    "options": [
+      "L'hypoglycémie iatrogène",
+      "L'acidocétose diabétique",
+      "Le syndrome hyperosmolaire",
+      "L'acidose lactique sous metformine",
+      "L'état mixte CAD-SHH"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "L'hypoglycémie iatrogène est la complication la plus fréquente (insuline, sulfamides, glinides).",
+    "source": {
+      "page": 12,
+      "extrait": "Complication la plus fréquente (insuline, sulfamides, glinides)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "complications aiguës",
+      "hypoglycémie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-069",
+    "type": "multiple",
+    "enonce": "Les médicaments cités comme responsables d'hypoglycémie iatrogène (diapositive des 4 urgences) sont :",
+    "options": [
+      "L'insuline",
+      "Les sulfamides",
+      "Les glinides",
+      "La metformine",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'hypoglycémie iatrogène est due à l'insuline, aux sulfamides et aux glinides ; la metformine n'est pas citée.",
+    "source": {
+      "page": 12,
+      "extrait": "Complication la plus fréquente (insuline, sulfamides, glinides)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "hypoglycémie",
+      "iatrogénie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-070",
+    "type": "unique",
+    "enonce": "La complication aiguë ayant la mortalité la plus élevée est :",
+    "options": [
+      "L'hypoglycémie iatrogène",
+      "L'acidocétose diabétique",
+      "Le syndrome hyperosmolaire",
+      "L'acidose lactique associée à la metformine",
+      "Toutes ont la même mortalité"
+    ],
+    "correctes": [
+      3
+    ],
+    "explication": "Mortalités : CAD < 1 % à 5 % ; SHH 5–20 % ; MALA 30–50 %, rare mais gravissime.",
+    "source": {
+      "page": 12,
+      "extrait": "Rare mais gravissime (mortalité 30–50 %)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "complications aiguës",
+      "mortalité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-071",
+    "type": "multiple",
+    "enonce": "Concernant la mortalité des complications aiguës :",
+    "options": [
+      "CAD : < 1 % à 5 %",
+      "SHH : 5–20 %",
+      "MALA : 30–50 %",
+      "CAD : 30–50 %",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "CAD < 1 % à 5 % ; SHH 5–20 % ; MALA 30–50 %.",
+    "source": {
+      "page": 12,
+      "extrait": "Déficit absolu en insuline (mortalité < 1 % à 5 %)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "complications aiguës",
+      "mortalité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-072",
+    "type": "multiple",
+    "enonce": "Concernant le mécanisme des complications hyperglycémiques aiguës :",
+    "options": [
+      "La CAD relève d'un déficit absolu en insuline",
+      "Le SHH associe un déficit relatif en insuline et une déshydratation majeure",
+      "La CAD relève d'un déficit relatif en insuline",
+      "Le SHH relève d'un déficit absolu en insuline",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "CAD : déficit absolu en insuline. SHH : déficit relatif + déshydratation majeure.",
+    "source": {
+      "page": 12,
+      "extrait": "Déficit relatif + déshydratation majeure (mortalité 5–20"
+    },
+    "difficulte": 2,
+    "tags": [
+      "CAD",
+      "SHH"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-073",
+    "type": "multiple",
+    "enonce": "Dans le mnémotechnique « ACIDITES » des facteurs déclenchants :",
+    "options": [
+      "A = Alimentation inadaptée (apport glucosé excessif)",
+      "C = Corticoïdes et médicaments",
+      "I = Infections aiguës",
+      "D = Dose d'insuline inadaptée ou arrêt",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "ACIDITES : Alimentation inadaptée, Corticoïdes et médicaments, Infections aiguës, Dose d'insuline inadaptée ou arrêt, IDM/AVC, Thyréotoxicose, Enceinte, Stress.",
+    "source": {
+      "page": 12,
+      "extrait": "D — Dose d'insuline inadaptée ou arrêt (pompe, inobservance)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "ACIDITES",
+      "facteurs déclenchants"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-074",
+    "type": "multiple",
+    "enonce": "Toujours dans « ACIDITES », cochez la ou les correspondance(s) exacte(s) :",
+    "options": [
+      "I = IDM (souvent silencieux) et AVC",
+      "T = Tabagisme",
+      "E = Enceinte (grossesse)",
+      "S = Sédentarité",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      2
+    ],
+    "explication": "Le second I = IDM (souvent silencieux) et AVC ; T = Thyréotoxicose ; E = Enceinte ; S = Stress chirurgical ou médical aigu.",
+    "source": {
+      "page": 12,
+      "extrait": "I — IDM (souvent silencieux) et AVC"
+    },
+    "difficulte": 2,
+    "tags": [
+      "ACIDITES"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-075",
+    "type": "multiple",
+    "enonce": "Les médicaments regroupés sous la lettre C d'« ACIDITES » sont :",
+    "options": [
+      "Les corticoïdes",
+      "Les diurétiques",
+      "Les antipsychotiques",
+      "Les iSGLT2",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "C = Corticoïdes et médicaments (diurétiques, antipsychotiques, iSGLT2).",
+    "source": {
+      "page": 12,
+      "extrait": "C — Corticoïdes et médicaments (diurétiques, antipsychotiques, iSGLT2)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "ACIDITES",
+      "iatrogénie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-076",
+    "type": "unique",
+    "enonce": "Dans « ACIDITES », la lettre T correspond à :",
+    "options": [
+      "Thyréotoxicose (hyperthyroïdie)",
+      "Traumatisme",
+      "Tabac",
+      "Thiazidiques",
+      "Thrombose"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "T = Thyréotoxicose (hyperthyroïdie).",
+    "source": {
+      "page": 12,
+      "extrait": "T — Thyréotoxicose (hyperthyroïdie)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "ACIDITES"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-077",
+    "type": "multiple",
+    "enonce": "Les infections aiguës citées dans la lettre I d'« ACIDITES » sont :",
+    "options": [
+      "La pneumopathie",
+      "L'infection urinaire",
+      "Le sepsis",
+      "La grippe saisonnière exclusivement",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "I = Infections aiguës (pneumopathie, infection urinaire, sepsis).",
+    "source": {
+      "page": 12,
+      "extrait": "I — Infections aiguës (pneumopathie, infection urinaire, sepsis)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "ACIDITES",
+      "infections"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-078",
+    "type": "multiple",
+    "enonce": "Les signes adrénergiques de l'hypoglycémie sont :",
+    "options": [
+      "Palpitations, tachycardie",
+      "Tremblements, agitation",
+      "Sueurs profuses, pâleur",
+      "Faim douloureuse",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Signes adrénergiques : palpitations, tachycardie, tremblements, agitation, sueurs profuses, pâleur, faim douloureuse.",
+    "source": {
+      "page": 13,
+      "extrait": "Faim douloureuse"
+    },
+    "difficulte": 1,
+    "tags": [
+      "hypoglycémie",
+      "signes adrénergiques"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-079",
+    "type": "multiple",
+    "enonce": "Les signes de neuroglycopénie sont :",
+    "options": [
+      "Asthénie, confusion",
+      "Propos incohérents",
+      "Troubles du comportement",
+      "Diplopie, déficit focal transitoire",
+      "Faim douloureuse"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Neuroglycopénie : asthénie, confusion, propos incohérents, troubles du comportement, diplopie, déficit focal transitoire. La faim douloureuse est un signe adrénergique.",
+    "source": {
+      "page": 13,
+      "extrait": "Diplopie, déficit focal transitoire"
+    },
+    "difficulte": 2,
+    "tags": [
+      "hypoglycémie",
+      "neuroglycopénie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-080",
+    "type": "multiple",
+    "enonce": "Le coma hypoglycémique se caractérise par :",
+    "options": [
+      "Un coma agité avec sueurs profuses",
+      "Un coma calme",
+      "Un trismus ou des convulsions",
+      "Un signe de Babinski unilatéral",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      2
+    ],
+    "explication": "Coma hypoglycémique : coma agité + sueurs profuses, trismus/convulsions, syndrome pyramidal bilatéral (Babinski bilatéral). Le coma calme est décrit dans le SHH.",
+    "source": {
+      "page": 13,
+      "extrait": "Coma agité + sueurs profuses"
+    },
+    "difficulte": 2,
+    "tags": [
+      "hypoglycémie",
+      "coma"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-081",
+    "type": "multiple",
+    "enonce": "Concernant les seuils internationaux d'hypoglycémie :",
+    "options": [
+      "Niveau 1 : < 0,70 g/L (3,9 mmol/L)",
+      "Niveau 2 : < 0,54 g/L (3,0 mmol/L)",
+      "Niveau 3 : sévère, assistance d'un tiers nécessaire quel que soit le chiffre",
+      "Niveau 1 : < 0,54 g/L",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Niveau 1 < 0,70 g/L (alerte adrénergique) ; niveau 2 < 0,54 g/L (neuroglycopénie) ; niveau 3 = sévère, défini par la nécessité d'un tiers quel que soit le chiffre.",
+    "source": {
+      "page": 13,
+      "extrait": "Niveau 3 = sévère (assistance d'un tiers nécessaire quel que soit le chiffre)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "hypoglycémie",
+      "seuils"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-082",
+    "type": "unique",
+    "enonce": "L'hypoglycémie de niveau 2 (< 0,54 g/L) correspond, selon le cours, à :",
+    "options": [
+      "L'alerte adrénergique",
+      "La neuroglycopénie",
+      "L'hypoglycémie sévère nécessitant un tiers",
+      "Une glycémie normale",
+      "Le prédiabète"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Niveau 1 = alerte adrénergique ; niveau 2 = neuroglycopénie ; niveau 3 = sévère.",
+    "source": {
+      "page": 13,
+      "extrait": "Niveau 2 < 0,54 g/L (3,0 mmol/L) = neuroglycopénie"
+    },
+    "difficulte": 2,
+    "tags": [
+      "hypoglycémie",
+      "seuils"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-083",
+    "type": "unique",
+    "enonce": "Un patient autonome, sans aide extérieure, a une glycémie capillaire de 0,62 g/L. Il s'agit d'une hypoglycémie de :",
+    "options": [
+      "Niveau 1",
+      "Niveau 2",
+      "Niveau 3",
+      "Ce n'est pas une hypoglycémie",
+      "Prédiabète"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "0,62 g/L est < 0,70 g/L mais ≥ 0,54 g/L, sans besoin d'un tiers : niveau 1 (alerte adrénergique).",
+    "source": {
+      "page": 13,
+      "extrait": "Niveau 1 < 0,70 g/L (3,9 mmol/L) = alerte adrénergique"
+    },
+    "difficulte": 2,
+    "tags": [
+      "hypoglycémie",
+      "interprétation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-084",
+    "type": "multiple",
+    "enonce": "Parmi les molécules suivantes, lesquelles sont des sulfamides hypoglycémiants cités dans le cours ?",
+    "options": [
+      "Glibenclamide",
+      "Glimépiride",
+      "Gliclazide",
+      "Dapagliflozine",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Sulfamides cités : glibenclamide, glimépiride, gliclazide. La dapagliflozine est un iSGLT2.",
+    "source": {
+      "page": 13,
+      "extrait": "PIÈGE DES SULFAMIDES HYPOGLYCÉMIANTS (glibenclamide, glimépiride, gliclazide)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "sulfamides",
+      "hypoglycémie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-085",
+    "type": "multiple",
+    "enonce": "Concernant le piège des sulfamides hypoglycémiants :",
+    "options": [
+      "Il existe un risque de récidive prolongée pendant 24 à 72 heures",
+      "Ce risque concerne surtout le sujet âgé ou l'IRC",
+      "Un retour à domicile est possible après un simple resucrage oral",
+      "Une perfusion continue de G10 % est nécessaire",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      3
+    ],
+    "explication": "Sous sulfamide, risque de récidive pendant 24 à 72 h (surtout sujet âgé ou IRC) : hospitalisation obligatoire 24–72 h sous perfusion continue de G10 %. Le retour à domicile après resucrage est donc faux.",
+    "source": {
+      "page": 13,
+      "extrait": "Hospitalisation obligatoire 24–72 h sous perfusion continue de G10 %."
+    },
+    "difficulte": 2,
+    "tags": [
+      "sulfamides",
+      "hypoglycémie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-086",
+    "type": "unique",
+    "enonce": "Le soluté de perfusion continue recommandé en cas d'hypoglycémie sous sulfamide est :",
+    "options": [
+      "Le G5 %",
+      "Le G10 %",
+      "Le G30 %",
+      "Le NaCl 0,9 %",
+      "Le bicarbonate de sodium"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Hospitalisation obligatoire 24–72 h sous perfusion continue de G10 %.",
+    "source": {
+      "page": 13,
+      "extrait": "Hospitalisation obligatoire 24–72 h sous perfusion continue de G10 %."
+    },
+    "difficulte": 1,
+    "tags": [
+      "sulfamides",
+      "prise en charge"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-087",
+    "type": "multiple",
+    "enonce": "Concernant l'acidocétose diabétique (CAD), consensus 2024 :",
+    "options": [
+      "Elle survient sur un DT1 (ou un DT2 sous stress / iSGLT2)",
+      "Son installation est insidieuse (jours à semaines)",
+      "Elle comporte une dyspnée de Kussmaul",
+      "Elle comporte une haleine acétonique",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      2,
+      3
+    ],
+    "explication": "CAD : DT1 (ou DT2 sous stress/iSGLT2), installation rapide (< 24 h), dyspnée de Kussmaul, haleine acétonique, nausées/douleurs abdominales. L'installation insidieuse caractérise le SHH.",
+    "source": {
+      "page": 14,
+      "extrait": "DT1 (ou DT2 sous stress / iSGLT2) ; rapide (< 24 h)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "CAD"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-088",
+    "type": "multiple",
+    "enonce": "Les critères biologiques de la CAD sont :",
+    "options": [
+      "Glycémie ≥ 2,0 g/L (ou diabète connu quelle que soit la glycémie)",
+      "β-OHB ≥ 3,0 mmol/L (ou cétonurie ≥ 2+)",
+      "pH < 7,30 et/ou HCO3⁻ < 18 mmol/L",
+      "Osmolalité efficace obligatoirement > 300 mOsm/kg",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "CAD : glycémie ≥ 2,0 g/L (ou diabète connu), β-OHB ≥ 3,0 mmol/L, pH < 7,30 et/ou HCO3⁻ < 18 mmol/L ; osmolalité variable (< 300 hors forme mixte).",
+    "source": {
+      "page": 14,
+      "extrait": "β-OHB ≥ 3,0 mmol/L (ou cétonurie ≥ 2+)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "CAD",
+      "biologie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-089",
+    "type": "multiple",
+    "enonce": "Concernant le syndrome hyperosmolaire (SHH) :",
+    "options": [
+      "Il survient chez le DT2 âgé",
+      "Son installation est insidieuse (jours à semaines)",
+      "Il comporte une déshydratation majeure",
+      "Il comporte des troubles neurologiques (coma calme)",
+      "Il comporte une dyspnée de Kussmaul"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "SHH : DT2 âgé, installation insidieuse, déshydratation majeure, troubles neurologiques (coma calme). La dyspnée de Kussmaul caractérise la CAD.",
+    "source": {
+      "page": 14,
+      "extrait": "DT2 sujet âgé ; insidieuse (jours à semaines)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "SHH"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-090",
+    "type": "multiple",
+    "enonce": "Les critères biologiques du SHH sont :",
+    "options": [
+      "Glycémie ≥ 6,0 g/L (33,3 mmol/L)",
+      "β-OHB < 3,0 mmol/L (cétonurie négative ou traces)",
+      "pH ≥ 7,30 et HCO3⁻ ≥ 15 mmol/L",
+      "Osmolalité efficace < 300 mOsm/kg",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "SHH : glycémie ≥ 6,0 g/L, β-OHB < 3,0 mmol/L, pH ≥ 7,30 et HCO3⁻ ≥ 15 mmol/L, osmolalité efficace > 300 mOsm/kg (totale > 320).",
+    "source": {
+      "page": 14,
+      "extrait": "pH ≥ 7,30 et HCO3⁻ ≥ 15 mmol/L"
+    },
+    "difficulte": 3,
+    "tags": [
+      "SHH",
+      "biologie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-091",
+    "type": "unique",
+    "enonce": "Le seuil glycémique du syndrome hyperosmolaire est :",
+    "options": [
+      "≥ 2,0 g/L",
+      "≥ 3,0 g/L",
+      "≥ 6,0 g/L",
+      "≥ 11,1 g/L",
+      "≥ 1,26 g/L"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "SHH : glycémie ≥ 6,0 g/L (33,3 mmol/L) ; CAD : ≥ 2,0 g/L.",
+    "source": {
+      "page": 14,
+      "extrait": "≥ 6,0 g/L (33,3 mmol/L)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "SHH"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-092",
+    "type": "unique",
+    "enonce": "Un état mixte CAD-SHH est observé chez :",
+    "options": [
+      "5 à 10 % des patients",
+      "27 à 33 % des patients",
+      "50 % des patients",
+      "Moins de 1 % des patients",
+      "80 % des patients"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Chevauchement fréquent : état mixte CAD-SHH chez 27 à 33 % des patients.",
+    "source": {
+      "page": 14,
+      "extrait": "un état mixte CAD-SHH est observé chez 27 à 33 % des patients."
+    },
+    "difficulte": 2,
+    "tags": [
+      "CAD",
+      "SHH"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-093",
+    "type": "unique",
+    "enonce": "Dans le SHH, l'osmolalité totale est :",
+    "options": [
+      "> 280 mOsm/kg",
+      "> 300 mOsm/kg",
+      "> 320 mOsm/kg",
+      "> 350 mOsm/kg",
+      "< 300 mOsm/kg"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "SHH : osmolalité efficace > 300 mOsm/kg, osmolalité totale > 320 mOsm/kg.",
+    "source": {
+      "page": 14,
+      "extrait": "> 300 mOsm/kg (totale > 320 mOsm/kg)"
+    },
+    "difficulte": 3,
+    "tags": [
+      "SHH",
+      "osmolalité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-094",
+    "type": "multiple",
+    "enonce": "Les signes cliniques clés de la CAD comprennent :",
+    "options": [
+      "Dyspnée de Kussmaul",
+      "Haleine acétonique",
+      "Nausées / douleurs abdominales",
+      "Coma calme avec déshydratation majeure comme signe principal",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "CAD : Kussmaul, haleine acétonique, nausées/douleurs abdominales. La déshydratation majeure avec coma calme caractérise le SHH.",
+    "source": {
+      "page": 14,
+      "extrait": "Dyspnée de Kussmaul, haleine acétonique, nausées/douleurs abdominales"
+    },
+    "difficulte": 1,
+    "tags": [
+      "CAD",
+      "clinique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-095",
+    "type": "multiple",
+    "enonce": "Les iSGLT2 cités dans le cours sont :",
+    "options": [
+      "Dapagliflozine",
+      "Empagliflozine",
+      "Canagliflozine",
+      "Gliclazide",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "iSGLT2 : dapagliflozine, empagliflozine, canagliflozine. Le gliclazide est un sulfamide.",
+    "source": {
+      "page": 15,
+      "extrait": "Molécules : dapagliflozine, empagliflozine, canagliflozine."
+    },
+    "difficulte": 1,
+    "tags": [
+      "iSGLT2"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-096",
+    "type": "multiple",
+    "enonce": "Concernant l'acidocétose euglycémique sous iSGLT2 :",
+    "options": [
+      "La glycosurie obligatoire maintient la glycémie basse (< 2,0 g/L)",
+      "La cétoacidose peut être sévère malgré cette glycémie",
+      "Il ne faut pas exclure une CAD devant une glycémie normale",
+      "Une glycémie normale exclut une CAD",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Sous iSGLT2, la glycosurie obligatoire maintient la glycémie < 2,0 g/L malgré une cétoacidose sévère : une glycémie normale n'exclut pas une CAD.",
+    "source": {
+      "page": 15,
+      "extrait": "Piège : ne pas exclure une CAD devant une glycémie normale !"
+    },
+    "difficulte": 2,
+    "tags": [
+      "iSGLT2",
+      "CAD euglycémique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-097",
+    "type": "multiple",
+    "enonce": "Les facteurs favorisant l'acidocétose euglycémique sous iSGLT2 sont :",
+    "options": [
+      "Le jeûne prolongé",
+      "La chirurgie",
+      "L'infection",
+      "Un repas riche en glucides",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Facteurs favorisants : jeûne prolongé, chirurgie, infection, déshydratation. Un repas riche en glucides n'est pas cité.",
+    "source": {
+      "page": 15,
+      "extrait": "Facteurs favorisants : jeûne prolongé, chirurgie, infection, déshydratation."
+    },
+    "difficulte": 2,
+    "tags": [
+      "iSGLT2",
+      "facteurs favorisants"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-098",
+    "type": "multiple",
+    "enonce": "Devant des nausées, vomissements ou une dyspnée chez un patient sous iSGLT2, le réflexe est de :",
+    "options": [
+      "Doser le β-OHB",
+      "Mesurer le pH veineux",
+      "Retenir une CAD si β-OHB ≥ 3 mmol/L",
+      "Exclure une CAD si la glycémie est normale",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Réflexe : doser β-OHB (≥ 3 mmol/L) et pH veineux devant nausées, vomissements ou dyspnée. Une glycémie normale n'exclut pas une CAD.",
+    "source": {
+      "page": 15,
+      "extrait": "Réflexe : doser β-OHB (≥ 3 mmol/L) et pH veineux devant nausées, vomissements ou dyspnée"
+    },
+    "difficulte": 2,
+    "tags": [
+      "iSGLT2",
+      "conduite"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-099",
+    "type": "unique",
+    "enonce": "Avant une chirurgie programmée, un iSGLT2 doit être arrêté :",
+    "options": [
+      "12 heures avant",
+      "24 heures avant",
+      "3 à 4 jours avant",
+      "2 semaines avant",
+      "Il ne doit pas être arrêté"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Le cours recommande d'arrêter l'iSGLT2 3 à 4 jours avant une chirurgie.",
+    "source": {
+      "page": 15,
+      "extrait": "arrêter 3–4 j avant chirurgie."
+    },
+    "difficulte": 2,
+    "tags": [
+      "iSGLT2",
+      "chirurgie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-100",
+    "type": "multiple",
+    "enonce": "Les facteurs déclenchants de l'acidose lactique sous metformine (MALA) sont :",
+    "options": [
+      "L'insuffisance rénale aiguë",
+      "Le sepsis",
+      "L'hypoxie",
+      "Le produit de contraste iodé (PCI)",
+      "L'hyperhydratation"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "MALA : insuffisance rénale aiguë, déshydratation (et non hyperhydratation), sepsis, hypoxie, produit de contraste iodé.",
+    "source": {
+      "page": 15,
+      "extrait": "Facteurs déclenchants : insuffisance rénale aiguë, déshydratation, sepsis, hypoxie, produit de contraste iodé (PCI)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "MALA",
+      "metformine"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-101",
+    "type": "multiple",
+    "enonce": "La biologie de l'acidose lactique sous metformine (MALA) comprend :",
+    "options": [
+      "Lactates > 5,0 mmol/L",
+      "pH < 7,35",
+      "HCO3⁻ < 18 mmol/L",
+      "Une cétose importante",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "MALA : lactates > 5,0 mmol/L, pH < 7,35, HCO3⁻ < 18 mmol/L, trou anionique élevé sans cétose significative.",
+    "source": {
+      "page": 15,
+      "extrait": "lactates > 5,0 mmol/L, pH < 7,35, HCO3⁻ < 18 mmol/L"
+    },
+    "difficulte": 2,
+    "tags": [
+      "MALA",
+      "biologie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-102",
+    "type": "multiple",
+    "enonce": "Concernant la règle rénale de la metformine (DFGe CKD-EPI) :",
+    "options": [
+      "DFGe 30–44 mL/min : réduire la dose (max 1 000 mg/j)",
+      "DFGe < 30 mL/min : contre-indication absolue",
+      "Le DFGe est estimé par CKD-EPI",
+      "DFGe 30–44 mL/min : contre-indication absolue",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "DFGe 30–44 mL/min : dose réduite (max 1 000 mg/j) ; DFGe < 30 mL/min : contre-indication absolue.",
+    "source": {
+      "page": 15,
+      "extrait": "DFGe < 30 mL/min : CONTRE-INDICATION ABSOLUE."
+    },
+    "difficulte": 2,
+    "tags": [
+      "metformine",
+      "rein"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-103",
+    "type": "unique",
+    "enonce": "Un patient sous metformine a un DFGe (CKD-EPI) de 25 mL/min. Selon le cours :",
+    "options": [
+      "Poursuivre la metformine sans changement",
+      "Réduire la dose à 1 000 mg/j au maximum",
+      "Réduire la dose à 2 000 mg/j au maximum",
+      "La metformine est contre-indiquée de façon absolue",
+      "Doubler la dose"
+    ],
+    "correctes": [
+      3
+    ],
+    "explication": "DFGe < 30 mL/min : contre-indication absolue de la metformine.",
+    "source": {
+      "page": 15,
+      "extrait": "DFGe < 30 mL/min : CONTRE-INDICATION ABSOLUE."
+    },
+    "difficulte": 2,
+    "tags": [
+      "metformine",
+      "rein",
+      "interprétation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-104",
+    "type": "unique",
+    "enonce": "Un patient sous metformine a un DFGe (CKD-EPI) de 38 mL/min. Selon le cours :",
+    "options": [
+      "Poursuivre la metformine sans changement",
+      "Réduire la dose à 1 000 mg/j au maximum",
+      "Réduire la dose à 2 000 mg/j au maximum",
+      "La metformine est contre-indiquée de façon absolue",
+      "Doubler la dose"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "DFGe entre 30 et 44 mL/min : réduire la dose (maximum 1 000 mg/j).",
+    "source": {
+      "page": 15,
+      "extrait": "DFGe 30–44 mL/min : réduire la dose (max 1 000 mg/j)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "metformine",
+      "rein",
+      "interprétation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-105",
+    "type": "multiple",
+    "enonce": "La microangiopathie diabétique comprend :",
+    "options": [
+      "La rétinopathie diabétique",
+      "La néphropathie diabétique",
+      "Les neuropathies",
+      "L'AOMI",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Microangiopathie : œil (rétinopathie), rein (néphropathie), nerf (neuropathies). L'AOMI fait partie de la macroangiopathie.",
+    "source": {
+      "page": 16,
+      "extrait": "Microangiopathie (atteinte des petits vaisseaux)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "complications chroniques",
+      "microangiopathie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-106",
+    "type": "multiple",
+    "enonce": "Concernant la rétinopathie diabétique :",
+    "options": [
+      "Elle est longtemps silencieuse",
+      "Son dépistage repose sur un fond d'œil annuel",
+      "Elle est la 1re cause de cécité avant 60 ans",
+      "Son dépistage se fait tous les 5 ans",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Rétinopathie : longtemps silencieuse ; dépistage par fond d'œil annuel ; 1re cause de cécité < 60 ans.",
+    "source": {
+      "page": 16,
+      "extrait": "Longtemps silencieuse ; dépistage par fond d'œil annuel (1re"
+    },
+    "difficulte": 1,
+    "tags": [
+      "rétinopathie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-107",
+    "type": "multiple",
+    "enonce": "Concernant le dépistage de la néphropathie diabétique :",
+    "options": [
+      "Il est annuel et obligatoire",
+      "Il repose sur le DFG (CKD-EPI)",
+      "Il repose sur le rapport albuminurie/créatininurie (RAC)",
+      "Il se fait tous les 3 ans",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Néphropathie : dépistage annuel obligatoire par DFG (CKD-EPI) + RAC.",
+    "source": {
+      "page": 16,
+      "extrait": "Dépistage annuel obligatoire par DFG (CKD-EPI) + rapport albuminurie/créatininurie (RAC)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "néphropathie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-108",
+    "type": "multiple",
+    "enonce": "Les manifestations de la neuropathie autonome diabétique sont :",
+    "options": [
+      "L'hypotension orthostatique",
+      "La tachycardie de repos",
+      "La gastroparésie",
+      "L'ischémie silencieuse",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Neuropathie autonome : hypotension orthostatique, tachycardie de repos, gastroparésie, ischémie silencieuse. La polynévrite distale est la forme périphérique.",
+    "source": {
+      "page": 16,
+      "extrait": "Autonome : hypotension orthostatique, tachycardie de repos, gastroparésie, ischémie silencieuse."
+    },
+    "difficulte": 2,
+    "tags": [
+      "neuropathie autonome"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-109",
+    "type": "multiple",
+    "enonce": "La macroangiopathie diabétique comprend :",
+    "options": [
+      "La coronaropathie et l'insuffisance cardiaque",
+      "L'AVC ischémique et l'AIT",
+      "L'AOMI",
+      "La néphropathie",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Macroangiopathie : cœur, cerveau (AVC, AIT), membres inférieurs (AOMI). La néphropathie est une microangiopathie.",
+    "source": {
+      "page": 16,
+      "extrait": "Cerveau : risque accru d'AVC ischémique et d'AIT."
+    },
+    "difficulte": 1,
+    "tags": [
+      "macroangiopathie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-110",
+    "type": "multiple",
+    "enonce": "Concernant l'atteinte cardiaque du diabétique (diapositive des complications chroniques) :",
+    "options": [
+      "L'ischémie myocardique est souvent silencieuse",
+      "Elle est masquée par la neuropathie autonome",
+      "Le risque CV est multiplié par 2 à 4",
+      "L'ischémie est toujours typiquement douloureuse",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Ischémie myocardique souvent silencieuse (masquée par la neuropathie autonome) ; risque CV × 2 à 4.",
+    "source": {
+      "page": 16,
+      "extrait": "Ischémie myocardique souvent silencieuse (masquée par la neuropathie autonome) ; risque CV × 2 à 4."
+    },
+    "difficulte": 2,
+    "tags": [
+      "macroangiopathie",
+      "cœur"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-111",
+    "type": "multiple",
+    "enonce": "Concernant le pied diabétique :",
+    "options": [
+      "Il associe neuropathie, AOMI et infection",
+      "20 à 25 % des diabétiques auront une plaie",
+      "C'est la 1re cause d'amputation non traumatique",
+      "Seuls 5 % des diabétiques auront une plaie",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Pied diabétique : neuropathie + AOMI + infection ; 20–25 % des diabétiques auront une plaie ; 1re cause d'amputation non traumatique.",
+    "source": {
+      "page": 16,
+      "extrait": "20–25 % des diabétiques auront une plaie ; 1re cause"
+    },
+    "difficulte": 1,
+    "tags": [
+      "pied diabétique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-112",
+    "type": "unique",
+    "enonce": "L'AOMI du diabétique est décrite comme :",
+    "options": [
+      "Proximale et douloureuse",
+      "Souvent distale et silencieuse",
+      "Proximale et silencieuse",
+      "Distale et toujours symptomatique",
+      "Exceptionnelle"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "AOMI : souvent distale et silencieuse ; dépistage par pouls + IPS (< 0,90).",
+    "source": {
+      "page": 16,
+      "extrait": "Membres inférieurs (AOMI) : souvent distale et silencieuse ;"
+    },
+    "difficulte": 2,
+    "tags": [
+      "AOMI"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-113",
+    "type": "unique",
+    "enonce": "La polynévrite distale est une forme de neuropathie :",
+    "options": [
+      "Périphérique",
+      "Autonome",
+      "Centrale",
+      "Optique",
+      "Crânienne"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Neuropathie périphérique : polynévrite distale (monofilament, diapason).",
+    "source": {
+      "page": 16,
+      "extrait": "Périphérique : polynévrite distale (monofilament, diapason)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "neuropathie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-114",
+    "type": "multiple",
+    "enonce": "L'exploration du métabolisme glucidique comprend :",
+    "options": [
+      "La GAJ",
+      "L'HbA1c",
+      "L'HGPO 75 g",
+      "La glycosurie",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Métabolisme glucidique : GAJ, HbA1c, HGPO 75 g, glycosurie (seuil ~1,60–1,80 g/L).",
+    "source": {
+      "page": 17,
+      "extrait": "GAJ, HbA1c, HGPO 75 g, glycosurie (seuil ~1,60–"
+    },
+    "difficulte": 1,
+    "tags": [
+      "biologie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-115",
+    "type": "unique",
+    "enonce": "Le seuil rénal de la glycosurie est d'environ :",
+    "options": [
+      "1,00–1,10 g/L",
+      "1,26 g/L",
+      "1,60–1,80 g/L",
+      "2,50–3,00 g/L",
+      "0,70 g/L"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "La glycosurie apparaît au-delà d'un seuil d'environ 1,60–1,80 g/L.",
+    "source": {
+      "page": 17,
+      "extrait": "glycosurie (seuil ~1,60– 1,80 g/L)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "biologie",
+      "glycosurie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-116",
+    "type": "multiple",
+    "enonce": "Les paramètres biologiques des urgences métaboliques sont :",
+    "options": [
+      "β-OHB / cétonurie",
+      "pH, HCO3⁻, trou anionique",
+      "Na⁺ corrigé, K⁺, lactates",
+      "Le RAC urinaire",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Urgences métaboliques : β-OHB/cétonurie, pH, HCO3⁻, trou anionique, Na⁺ corrigé, K⁺, lactates ; ils distinguent CAD, SHH et MALA. Le RAC relève du bilan rénal.",
+    "source": {
+      "page": 17,
+      "extrait": "β-OHB / cétonurie, pH, HCO3⁻, trou anionique,"
+    },
+    "difficulte": 2,
+    "tags": [
+      "biologie",
+      "urgences"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-117",
+    "type": "multiple",
+    "enonce": "La classification étiologique du diabète s'appuie sur :",
+    "options": [
+      "Les anticorps anti-GAD",
+      "Les anticorps anti-ZnT8",
+      "Le peptide C",
+      "L'HbA1c",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Classification étiologique : auto-anticorps (anti-GAD, IA2, IAA, ZnT8) et peptide C, pour confirmer une auto-immunité ou évaluer la réserve β-cellulaire.",
+    "source": {
+      "page": 17,
+      "extrait": "Auto-anticorps (anti-GAD, IA2, IAA, ZnT8),"
+    },
+    "difficulte": 2,
+    "tags": [
+      "biologie",
+      "classification"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-118",
+    "type": "unique",
+    "enonce": "Le dosage du peptide C permet :",
+    "options": [
+      "D'évaluer la réserve β-cellulaire",
+      "De mesurer le contrôle glycémique sur 3 mois",
+      "De dépister la néphropathie",
+      "D'évaluer le risque cardiovasculaire",
+      "De diagnostiquer la MALA"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Auto-anticorps et peptide C servent à confirmer une auto-immunité (DT1, LADA) ou à évaluer la réserve β-cellulaire.",
+    "source": {
+      "page": 17,
+      "extrait": "Confirmer une auto-immunité (DT1, LADA) ou évaluer la réserve β-cellulaire."
+    },
+    "difficulte": 2,
+    "tags": [
+      "biologie",
+      "peptide C"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-119",
+    "type": "multiple",
+    "enonce": "Le bilan rénal du diabétique comprend :",
+    "options": [
+      "La créatininémie",
+      "Le DFGe (CKD-EPI)",
+      "Le RAC urinaire",
+      "Les lactates",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Bilan rénal : créatininémie, DFGe (CKD-EPI), RAC urinaire (< 30 / 30–300 / > 300 mg/g) ; il sert au dépistage de la néphropathie et à l'adaptation posologique (metformine).",
+    "source": {
+      "page": 17,
+      "extrait": "Créatininémie, DFGe (CKD-EPI), RAC urinaire (<"
+    },
+    "difficulte": 1,
+    "tags": [
+      "biologie",
+      "rein"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-120",
+    "type": "multiple",
+    "enonce": "Concernant le bilan lipidique du diabétique :",
+    "options": [
+      "Il comprend CT, LDL-C, HDL-C, non-HDL-C et triglycérides",
+      "Il évalue le risque cardiovasculaire global",
+      "Il recherche une dyslipidémie athérogène",
+      "Il comprend le dosage du peptide C",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Bilan lipidique : CT, LDL-C, HDL-C, non-HDL-C, TG, pour évaluer le risque CV global (dyslipidémie athérogène).",
+    "source": {
+      "page": 17,
+      "extrait": "CT, LDL-C, HDL-C, non-HDL-C, Triglycérides"
+    },
+    "difficulte": 1,
+    "tags": [
+      "biologie",
+      "lipides"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-121",
+    "type": "multiple",
+    "enonce": "Le rôle sémiologique du pharmacien dans le diabète comprend :",
+    "options": [
+      "Le repérage précoce du syndrome cardinal (3P)",
+      "La prévention iatrogène (médicaments diabétogènes)",
+      "La sécurité en situation aiguë (règle « SADMANS »)",
+      "Poser seul le diagnostic et initier l'insuline",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Rôle du pharmacien : repérage précoce, prévention iatrogène, sécurité en situation aiguë (SADMANS), vigilance aux signes d'alerte. Il oriente vers le dépistage.",
+    "source": {
+      "page": 18,
+      "extrait": "Repérage précoce : reconnaître le syndrome cardinal (3P) et orienter les sujets à risque vers le dépistage."
+    },
+    "difficulte": 1,
+    "tags": [
+      "pharmacien"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-122",
+    "type": "multiple",
+    "enonce": "Selon la règle « SADMANS », il faut suspendre en cas de déshydratation :",
+    "options": [
+      "Les iSGLT2",
+      "La metformine",
+      "Les sulfamides",
+      "Les IEC/ARA2",
+      "Les corticoïdes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "SADMANS : suspendre iSGLT2, metformine, sulfamides, IEC/ARA2, diurétiques, AINS si déshydratation. Les corticoïdes ne font pas partie de la liste.",
+    "source": {
+      "page": 18,
+      "extrait": "suspendre iSGLT2, metformine, sulfamides, IEC/ARA2, diurétiques, AINS si déshydratation"
+    },
+    "difficulte": 2,
+    "tags": [
+      "SADMANS",
+      "pharmacien"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-123",
+    "type": "multiple",
+    "enonce": "Font également partie de la règle « SADMANS » :",
+    "options": [
+      "Les diurétiques",
+      "Les AINS",
+      "Les IEC/ARA2",
+      "L'insuline basale",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "SADMANS comprend aussi diurétiques, AINS, IEC/ARA2. L'insuline n'y figure pas.",
+    "source": {
+      "page": 18,
+      "extrait": "IEC/ARA2, diurétiques, AINS si déshydratation)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "SADMANS"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-124",
+    "type": "multiple",
+    "enonce": "Les signes d'alerte justifiant la vigilance du pharmacien sont :",
+    "options": [
+      "Nausées sous iSGLT2",
+      "Hypoglycémie sous sulfamide",
+      "Plaie du pied",
+      "Toux sous metformine",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Signes d'alerte : nausées sous iSGLT2, hypoglycémie sous sulfamide, plaie du pied.",
+    "source": {
+      "page": 18,
+      "extrait": "Vigilance aux signes d'alerte : nausées sous iSGLT2, hypoglycémie sous sulfamide, plaie du pied."
+    },
+    "difficulte": 1,
+    "tags": [
+      "pharmacien",
+      "signes d'alerte"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-125",
+    "type": "multiple",
+    "enonce": "Selon les messages clés, l'examen clinique du diabétique ne doit jamais oublier :",
+    "options": [
+      "Les pieds nus",
+      "Le monofilament",
+      "Les pouls / IPS",
+      "L'hypotension orthostatique",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Message clé 3 : ne jamais oublier les pieds nus, le monofilament, les pouls/IPS et l'hypotension orthostatique.",
+    "source": {
+      "page": 18,
+      "extrait": "ne jamais oublier les pieds nus, le monofilament, les pouls/IPS et l'hypotension orthostatique."
+    },
+    "difficulte": 1,
+    "tags": [
+      "messages clés",
+      "examen clinique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-126",
+    "type": "unique",
+    "enonce": "Selon les messages clés, il faut toujours éliminer un diabète secondaire avant de conclure à :",
+    "options": [
+      "Un DT1",
+      "Un DT2",
+      "Un LADA",
+      "Un MODY",
+      "Un diabète gestationnel"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Message clé 2 : toujours éliminer un diabète secondaire (médicamenteux, pancréatique, endocrinien) avant de conclure à un DT2.",
+    "source": {
+      "page": 18,
+      "extrait": "toujours éliminer un diabète secondaire (médicamenteux, pancréatique, endocrinien) avant de conclure à un DT2."
+    },
+    "difficulte": 1,
+    "tags": [
+      "messages clés",
+      "classification"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/10-diabete-sucre/qcm-127",
+    "type": "multiple",
+    "enonce": "Selon les messages clés sur les urgences :",
+    "options": [
+      "Il faut rechercher les facteurs ACIDITES",
+      "Il faut penser à la CAD euglycémique sous iSGLT2",
+      "La metformine est contre-indiquée si DFG < 30",
+      "Une hypoglycémie sous sulfamide peut être traitée en ambulatoire",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Messages 4 et 5 : rechercher ACIDITES, penser à la CAD euglycémique sous iSGLT2 et à la CI de la metformine si DFG < 30 ; hypoglycémie sous sulfamide = récidive 24–72 h → hospitalisation obligatoire.",
+    "source": {
+      "page": 18,
+      "extrait": "penser à la CAD euglycémique sous iSGLT2 et à la CI de la metformine si DFG < 30."
+    },
+    "difficulte": 2,
+    "tags": [
+      "messages clés",
+      "urgences"
+    ],
+    "origine": "genere"
+  }
+]

@@ -1,0 +1,2355 @@
+[
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-001",
+    "type": "multiple",
+    "enonce": "Concernant les objectifs du cours sur les suspensions pharmaceutiques :",
+    "options": [
+      "Découvrir l'intérêt de la forme galénique suspension",
+      "Connaître les méthodes de formulation et de préparation",
+      "Discerner les contrôles indispensables pour l'évaluation de la stabilité des suspensions",
+      "Connaître les méthodes de stérilisation des suspensions",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les trois objectifs du cours sont : découvrir l'intérêt de la forme suspension, connaître les méthodes de formulation et de préparation, et discerner les contrôles indispensables pour évaluer leur stabilité. La stérilisation n'en fait pas partie.",
+    "source": {
+      "page": 2,
+      "extrait": "Discerner les contrôles indispensables pour l'évaluation de la stabilité des suspensions"
+    },
+    "difficulte": 1,
+    "tags": [
+      "objectifs"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-002",
+    "type": "multiple",
+    "enonce": "Selon la définition du cours, les suspensions sont :",
+    "options": [
+      "Des dispersions de particules solides finement divisées dans un liquide",
+      "Des dispersions dans lesquelles la phase dispersée est le liquide",
+      "Des dispersions dans lesquelles les particules sont insolubles dans le liquide",
+      "Des dispersions de particules solides solubles dans la phase dispersante",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      2
+    ],
+    "explication": "Les suspensions sont des dispersions de particules solides finement divisées (phase dispersée) dans un liquide dans lequel elles sont insolubles (phase dispersante). La phase dispersée est donc le solide et les particules sont insolubles, non solubles.",
+    "source": {
+      "page": 4,
+      "extrait": "dispersions de particules solides finement divisées (phase dispersée) dans un liquide dans lequel elles sont insolubles"
+    },
+    "difficulte": 1,
+    "tags": [
+      "définition"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-003",
+    "type": "unique",
+    "enonce": "Dans une suspension, la phase dispersante correspond :",
+    "options": [
+      "Au liquide dans lequel les particules sont insolubles",
+      "Aux particules solides finement divisées",
+      "Au principe actif dissous",
+      "À l'agent floculant",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La phase dispersante est le liquide dans lequel les particules solides (phase dispersée) sont insolubles.",
+    "source": {
+      "page": 4,
+      "extrait": "dans un liquide dans lequel elles sont insolubles (phase dispersante)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "définition"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-004",
+    "type": "unique",
+    "enonce": "Dans une suspension, la phase dispersée correspond :",
+    "options": [
+      "Au liquide",
+      "Aux particules solides finement divisées",
+      "Au mouillant",
+      "À l'agent de viscosité",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La phase dispersée est constituée des particules solides finement divisées ; le liquide constitue la phase dispersante.",
+    "source": {
+      "page": 4,
+      "extrait": "particules solides finement divisées (phase dispersée)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "définition"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-005",
+    "type": "multiple",
+    "enonce": "Concernant les différents types de suspensions présentés dans le cours :",
+    "options": [
+      "La suspension structurée ne nécessite pas d'agitation",
+      "La suspension floculée prête à l'emploi nécessite une agitation",
+      "La suspension floculée extemporanée nécessite une agitation",
+      "La suspension structurée nécessite une agitation",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le cours distingue la suspension structurée (sans agitation), la suspension floculée prête à l'emploi et la suspension floculée extemporanée, ces deux dernières nécessitant une agitation car elles forment un dépôt (sédiment).",
+    "source": {
+      "page": 5,
+      "extrait": "Suspension structurée Sans agitation"
+    },
+    "difficulte": 2,
+    "tags": [
+      "types de suspensions"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-006",
+    "type": "unique",
+    "enonce": "Parmi les suspensions suivantes, laquelle ne nécessite pas d'agitation selon le cours ?",
+    "options": [
+      "La suspension floculée prête à l'emploi",
+      "La suspension floculée extemporanée",
+      "La suspension structurée",
+      "La suspension défloculée",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Seule la suspension structurée est présentée « sans agitation » ; les suspensions floculées (prête à l'emploi et extemporanée) nécessitent une agitation.",
+    "source": {
+      "page": 5,
+      "extrait": "Suspension structurée Sans agitation"
+    },
+    "difficulte": 1,
+    "tags": [
+      "types de suspensions"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-007",
+    "type": "multiple",
+    "enonce": "La forme suspension permet une administration par voie :",
+    "options": [
+      "Orale",
+      "Parentérale",
+      "Sous-cutanée",
+      "Exclusivement orale",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Parmi les avantages des suspensions figure l'administration possible par différentes voies : orale, parentérale et sous-cutanée (SC). Elle n'est donc pas exclusivement orale.",
+    "source": {
+      "page": 6,
+      "extrait": "Administration possible par différentes voies : orale, parentérale, sous cutanée (SC)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "avantages"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-008",
+    "type": "multiple",
+    "enonce": "Parmi les avantages de la forme suspension, on cite :",
+    "options": [
+      "La formulation des PA insolubles",
+      "La formulation de certains vaccins",
+      "Le contournement des problèmes de déglutition",
+      "Le masquage du goût désagréable de certains PA",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Le cours cite comme avantages : la formulation des PA insolubles et de certains vaccins (+++), le contournement des problèmes de déglutition et le masquage du goût désagréable de certains PA.",
+    "source": {
+      "page": 6,
+      "extrait": "Formulation des PA insolubles, certains vaccins +++"
+    },
+    "difficulte": 1,
+    "tags": [
+      "avantages"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-009",
+    "type": "multiple",
+    "enonce": "Concernant les avantages des suspensions :",
+    "options": [
+      "Elles permettent le développement de formes retards par voie SC",
+      "Elles peuvent améliorer la stabilité chimique de certains PA grâce à des préparations extemporanées",
+      "Elles offrent une meilleure biodisponibilité relativement aux formes orales solides",
+      "Elles offrent une moins bonne biodisponibilité relativement aux formes orales solides",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le cours cite la possibilité de formes retards (SC), l'amélioration de la stabilité chimique de certains PA grâce aux préparations extemporanées et une meilleure biodisponibilité relativement aux formes orales solides.",
+    "source": {
+      "page": 6,
+      "extrait": "Meilleure biodisponibilité (relativement / formes orales solides)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "avantages"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-010",
+    "type": "unique",
+    "enonce": "Les formes retards réalisables grâce aux suspensions sont citées dans le cours pour la voie :",
+    "options": [
+      "Orale",
+      "Sous-cutanée",
+      "Rectale",
+      "Oculaire",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours mentionne la « possibilité de développement de formes retards (SC) », c'est-à-dire par voie sous-cutanée.",
+    "source": {
+      "page": 6,
+      "extrait": "Possibilité de développement de formes retards (SC)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "avantages"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-011",
+    "type": "unique",
+    "enonce": "L'amélioration de la stabilité chimique de certains PA formulés en suspension est obtenue grâce à :",
+    "options": [
+      "Des préparations extemporanées",
+      "Des préparations stérilisées",
+      "L'addition d'un mouillant",
+      "L'addition d'un floculant",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours cite l'amélioration de la stabilité chimique de certains PA grâce à des préparations extemporanées.",
+    "source": {
+      "page": 6,
+      "extrait": "Amélioration de la stabilité chimique de certains PA grâce à des préparations extemporanées."
+    },
+    "difficulte": 2,
+    "tags": [
+      "avantages"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-012",
+    "type": "multiple",
+    "enonce": "Les instabilités des suspensions présentées dans le cours sont :",
+    "options": [
+      "La croissance de cristaux",
+      "La flottation des particules à la surface du liquide",
+      "La sédimentation",
+      "Le crémage",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le cours décrit trois instabilités des suspensions : la croissance de cristaux, la flottation des particules à la surface du liquide et la sédimentation. Le crémage n'est pas cité dans ce cours.",
+    "source": {
+      "page": 7,
+      "extrait": "3.1. Croissance de cristaux 3.2. Flottation des particules à la surface du liquide 3.3. Sédimentation"
+    },
+    "difficulte": 1,
+    "tags": [
+      "instabilités"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-013",
+    "type": "multiple",
+    "enonce": "Concernant la croissance de cristaux dans les suspensions :",
+    "options": [
+      "C'est un cas particulier des suspensions cristallines",
+      "Elle est due principalement à une très légère solubilité des particules dans le liquide dispersant",
+      "Elle conduit à la formation de gros cristaux",
+      "Elle est due principalement à une insolubilité totale des particules",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La croissance de cristaux est un cas particulier des suspensions cristallines, due principalement à une très légère solubilité des particules dans le liquide dispersant, et conduit à la formation de gros cristaux.",
+    "source": {
+      "page": 8,
+      "extrait": "Due principalement à une très légère solubilité des particules dans le liquide dispersant."
+    },
+    "difficulte": 2,
+    "tags": [
+      "croissance de cristaux"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-014",
+    "type": "multiple",
+    "enonce": "Les conséquences de la croissance de cristaux dans une suspension sont :",
+    "options": [
+      "La formation de gros cristaux",
+      "Un changement des propriétés physiques",
+      "Un changement des propriétés thérapeutiques",
+      "Des phénomènes de polymorphisme",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "La croissance de cristaux entraîne la formation de gros cristaux, un changement des propriétés physiques et thérapeutiques et des phénomènes de polymorphisme.",
+    "source": {
+      "page": 8,
+      "extrait": "=>Changement des propriétés physiques et thérapeutiques. =>Phénomènes de polymorphisme."
+    },
+    "difficulte": 2,
+    "tags": [
+      "croissance de cristaux"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-015",
+    "type": "unique",
+    "enonce": "La croissance de cristaux dans une suspension cristalline est due principalement à :",
+    "options": [
+      "Un mauvais mouillage des particules",
+      "La différence de densité entre les deux phases",
+      "Une très légère solubilité des particules dans le liquide dispersant",
+      "Une viscosité trop élevée de la phase dispersante",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Le cours attribue la croissance de cristaux principalement à une très légère solubilité des particules dans le liquide dispersant. Le mauvais mouillage cause la flottation ; la différence de densité, la sédimentation.",
+    "source": {
+      "page": 8,
+      "extrait": "Due principalement à une très légère solubilité des particules dans le liquide dispersant."
+    },
+    "difficulte": 1,
+    "tags": [
+      "croissance de cristaux"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-016",
+    "type": "multiple",
+    "enonce": "Concernant la flottation des particules dans une suspension :",
+    "options": [
+      "Elle est la conséquence d'un mauvais mouillage des particules solides par le liquide",
+      "Le mouillage en cause peut être nul ou imparfait",
+      "Elle peut s'observer lors de la dispersion d'un PA hydrophobe dans l'eau",
+      "Elle est la conséquence d'un mouillage parfait des particules",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La flottation est la conséquence d'un mauvais mouillage (nul ou imparfait) des particules solides par le liquide, par exemple lors de la dispersion d'un PA hydrophobe dans l'eau.",
+    "source": {
+      "page": 9,
+      "extrait": "Conséquence d'un mauvais mouillage (nul ou imparfait) des particules solides par le liquide."
+    },
+    "difficulte": 1,
+    "tags": [
+      "flottation",
+      "mouillage"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-017",
+    "type": "unique",
+    "enonce": "L'exemple de flottation donné dans le cours est :",
+    "options": [
+      "La dispersion d'un PA hydrophile dans l'eau",
+      "La dispersion d'un PA hydrophobe dans l'eau",
+      "La dispersion d'un PA hydrophile dans une huile",
+      "La dispersion de carbonate de calcium léger dans l'eau",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours donne comme exemple de flottation la dispersion d'un PA hydrophobe dans l'eau, mal mouillé par le liquide.",
+    "source": {
+      "page": 9,
+      "extrait": "Exemple: dispersion PA hydrophobe dans l'eau."
+    },
+    "difficulte": 1,
+    "tags": [
+      "flottation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-018",
+    "type": "multiple",
+    "enonce": "Pour corriger la flottation des particules, l'addition d'un mouillant permet :",
+    "options": [
+      "Une réduction de la tension superficielle du liquide",
+      "Une diminution de l'angle de contact θ",
+      "Une augmentation de l'angle de contact θ",
+      "Une augmentation de la tension superficielle du liquide",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "La correction consiste à ajouter un mouillant (surfactifs et polymères hydrophiles), ce qui réduit la tension superficielle du liquide et diminue l'angle de contact θ.",
+    "source": {
+      "page": 10,
+      "extrait": "réduction de la tension superficielle du liquide + diminution de l'angle de contact θ"
+    },
+    "difficulte": 2,
+    "tags": [
+      "flottation",
+      "mouillant"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-019",
+    "type": "multiple",
+    "enonce": "Les mouillants utilisés pour corriger la flottation sont :",
+    "options": [
+      "Des surfactifs",
+      "Des polymères hydrophiles",
+      "Des polymères hydrophobes",
+      "Des électrolytes de charge opposée",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le cours cite comme mouillants les surfactifs et les polymères hydrophiles.",
+    "source": {
+      "page": 10,
+      "extrait": "addition d'un mouillant (surfactifs et polymères hydrophiles)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "mouillant"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-020",
+    "type": "multiple",
+    "enonce": "Concernant la quantité de mouillant ajoutée à une suspension :",
+    "options": [
+      "Elle dépend de la surface spécifique de la poudre",
+      "Un excès peut nuire à la stabilité par effet moussant",
+      "Un excès peut nuire au goût",
+      "Elle est indépendante de la surface spécifique de la poudre",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La quantité de mouillant dépend de la surface spécifique de la poudre ; un excès nuit à la stabilité (effet moussant) et au goût.",
+    "source": {
+      "page": 10,
+      "extrait": "La quantité de mouillant dépend de la surface spécifique de la poudre."
+    },
+    "difficulte": 2,
+    "tags": [
+      "mouillant"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-021",
+    "type": "unique",
+    "enonce": "Un excès de mouillant dans une suspension nuit à la stabilité par :",
+    "options": [
+      "Un effet moussant",
+      "Une croissance de cristaux",
+      "Une augmentation de la densité",
+      "Une floculation excessive",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours précise qu'un excès de mouillant nuit à la stabilité (effet moussant) et au goût.",
+    "source": {
+      "page": 10,
+      "extrait": "Excès => nuire à la stabilité (effet moussant) et au goût."
+    },
+    "difficulte": 1,
+    "tags": [
+      "mouillant"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-022",
+    "type": "multiple",
+    "enonce": "Concernant la sédimentation des particules dans une suspension :",
+    "options": [
+      "C'est un phénomène naturel",
+      "Elle est due à la différence de densité entre les deux phases",
+      "Elle résulte de l'influence de la gravité",
+      "C'est un phénomène lié uniquement à un mauvais mouillage",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La sédimentation est un phénomène naturel dû à la différence de densité entre les deux phases, qui résulte de l'influence de la gravité. Le mauvais mouillage est à l'origine de la flottation.",
+    "source": {
+      "page": 11,
+      "extrait": "Phénomène naturel dû à la différence de densité entre les deux phases et qui résulte de l'influence de la gravité."
+    },
+    "difficulte": 1,
+    "tags": [
+      "sédimentation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-023",
+    "type": "multiple",
+    "enonce": "Concernant les exigences relatives au sédiment d'une suspension :",
+    "options": [
+      "Le sédiment ne doit pas prendre en masse",
+      "L'homogénéité de la suspension doit être assurée après simple agitation",
+      "La sédimentation dépend de la vitesse de sédimentation",
+      "La sédimentation dépend de la structure du sédiment formé",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Le sédiment ne doit pas prendre en masse et l'homogénéité doit être assurée après simple agitation. La sédimentation dépend de la vitesse de sédimentation et de la structure du sédiment formé.",
+    "source": {
+      "page": 11,
+      "extrait": "La sédimentation dépend de la vitesse de sédimentation et de la structure du sédiment formé."
+    },
+    "difficulte": 1,
+    "tags": [
+      "sédimentation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-024",
+    "type": "unique",
+    "enonce": "La vitesse de sédimentation des particules d'une suspension est régie par la loi de :",
+    "options": [
+      "Stokes",
+      "Martin",
+      "Van der Waals",
+      "Stern",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La vitesse de sédimentation « V » est régie par la loi de Stokes (orthographiée « STOCKS » sur la diapositive). Martin désigne une méthode de floculation contrôlée.",
+    "source": {
+      "page": 12,
+      "extrait": "Elle est régie par la loi de STOCKS"
+    },
+    "difficulte": 1,
+    "tags": [
+      "vitesse de sédimentation",
+      "loi de Stokes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-025",
+    "type": "multiple",
+    "enonce": "Les paramètres intervenant dans la loi de Stokes, telle que présentée dans le cours, sont :",
+    "options": [
+      "Le rayon des particules R",
+      "La différence de densité entre les deux phases (D1 − D2)",
+      "La viscosité de la phase dispersante η",
+      "L'accélération due à la gravité g",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "La loi de Stokes fait intervenir R (rayon des particules), D1 − D2 (différence de densité entre les deux phases), η (viscosité de la phase dispersante) et g (accélération due à la gravité).",
+    "source": {
+      "page": 12,
+      "extrait": "R : rayon des particules D1-D2 : Différence de densité entre les deux phases"
+    },
+    "difficulte": 1,
+    "tags": [
+      "loi de Stokes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-026",
+    "type": "unique",
+    "enonce": "Dans la loi de Stokes, le symbole η désigne :",
+    "options": [
+      "La viscosité de la phase dispersée",
+      "La viscosité de la phase dispersante",
+      "La tension superficielle du liquide",
+      "Le potentiel zêta",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Dans la loi de Stokes, η est la viscosité de la phase dispersante (et non de la phase dispersée).",
+    "source": {
+      "page": 12,
+      "extrait": "η :Viscosité de la phase dispersante"
+    },
+    "difficulte": 2,
+    "tags": [
+      "loi de Stokes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-027",
+    "type": "multiple",
+    "enonce": "Concernant l'influence du rayon des particules sur la sédimentation :",
+    "options": [
+      "Les particules grosses sédimentent d'autant plus vite",
+      "Les particules fines sédimentent d'autant plus vite",
+      "Une répartition granulométrique étroite évite l'évolution de la taille des cristaux volumineux",
+      "Une répartition granulométrique large évite l'évolution de la taille des cristaux volumineux",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      2
+    ],
+    "explication": "Les particules grosses sédimentent d'autant plus vite ; une répartition granulométrique étroite évite l'évolution de la taille des cristaux volumineux.",
+    "source": {
+      "page": 13,
+      "extrait": "les particules grosses sédimentent d'autant plus vite"
+    },
+    "difficulte": 2,
+    "tags": [
+      "taille des particules",
+      "granulométrie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-028",
+    "type": "unique",
+    "enonce": "Selon le cours, la taille des particules des suspensions orales (buvables) est de :",
+    "options": [
+      "1 à 75 µm (100 µm)",
+      "3 à 50 µm",
+      "15 à 50 µm",
+      "0,5 à 50 µm",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Les suspensions orales (buvables) ont des particules de 1 à 75 µm (100 µm) ; les suspensions parentérales de 3 à 50 µm.",
+    "source": {
+      "page": 13,
+      "extrait": "1 à 75 µm (100 µm) suspensions orales (buvables)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "taille des particules"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-029",
+    "type": "unique",
+    "enonce": "Selon le cours, la taille des particules des suspensions parentérales est de :",
+    "options": [
+      "1 à 75 µm",
+      "3 à 50 µm",
+      "15 à 50 µm",
+      "1 à 100 µm",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Les suspensions parentérales ont des particules de 3 à 50 µm, contre 1 à 75 µm (100 µm) pour les suspensions orales.",
+    "source": {
+      "page": 13,
+      "extrait": "3 à 50 µm suspensions parentérales"
+    },
+    "difficulte": 2,
+    "tags": [
+      "taille des particules"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-030",
+    "type": "multiple",
+    "enonce": "Concernant la taille des particules des suspensions :",
+    "options": [
+      "Les suspensions orales admettent des particules de 1 à 75 µm (100 µm)",
+      "Les suspensions parentérales admettent des particules de 3 à 50 µm",
+      "Les suspensions parentérales admettent des particules plus grosses que les suspensions orales",
+      "La taille des particules doit être adaptée à la voie d'administration",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      3
+    ],
+    "explication": "Orales : 1 à 75 µm (100 µm) ; parentérales : 3 à 50 µm, donc plus petites que pour les orales. La formulation doit viser des tailles de particules adaptées à la voie d'administration.",
+    "source": {
+      "page": 13,
+      "extrait": "3 à 50 µm suspensions parentérales"
+    },
+    "difficulte": 3,
+    "tags": [
+      "taille des particules"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-031",
+    "type": "multiple",
+    "enonce": "Concernant la différence de densité entre les deux phases d'une suspension :",
+    "options": [
+      "Elle doit être la plus faible possible",
+      "Elle doit être la plus élevée possible",
+      "Une même substance peut avoir des densités apparentes différentes suivant son mode de préparation",
+      "La densité apparente d'une substance est indépendante de son mode de préparation",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      2
+    ],
+    "explication": "La différence de densité entre les deux phases doit être la plus faible possible. Une même substance peut présenter des densités apparentes différentes suivant son mode de préparation (exemple du carbonate de calcium).",
+    "source": {
+      "page": 14,
+      "extrait": "Même substance avec densités apparentes différentes suivant son mode de préparation!!!"
+    },
+    "difficulte": 2,
+    "tags": [
+      "densité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-032",
+    "type": "multiple",
+    "enonce": "Concernant le carbonate de calcium léger :",
+    "options": [
+      "Sa densité est inférieure à 0,7 g/mL",
+      "Il est obtenu par précipitation",
+      "Il est utilisé dans les suspensions et comprimés antiacides",
+      "Il est obtenu par broyage",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le sel léger de CaCO3 a une densité < 0,7 g/mL, est obtenu par précipitation et est utilisé dans les suspensions et comprimés antiacides. Le broyage donne le sel lourd.",
+    "source": {
+      "page": 14,
+      "extrait": "Densité < 0,7 g/mL [0,7 – 1,3] g/ml Mode de préparation Précipitation Broyage"
+    },
+    "difficulte": 2,
+    "tags": [
+      "densité",
+      "carbonate de calcium"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-033",
+    "type": "multiple",
+    "enonce": "Concernant le carbonate de calcium lourd :",
+    "options": [
+      "Sa densité est comprise entre 0,7 et 1,3 g/mL",
+      "Il est obtenu par broyage",
+      "Il est utilisé dans les gélules à 1,25 g (officinale)",
+      "Il est utilisé dans le comprimé Calcidose",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Le sel lourd de CaCO3 a une densité de [0,7 – 1,3] g/mL, est obtenu par broyage et sert pour les gélules 1,25 g (officinale) et le comprimé (Calcidose).",
+    "source": {
+      "page": 14,
+      "extrait": "Gélules 1,25 g (officinale) Comprimé (calcidose)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "densité",
+      "carbonate de calcium"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-034",
+    "type": "unique",
+    "enonce": "Le mode de préparation du carbonate de calcium léger est :",
+    "options": [
+      "Le broyage",
+      "La précipitation",
+      "La lyophilisation",
+      "Le microbroyage en milieu liquide",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le sel léger de carbonate de calcium est obtenu par précipitation, le sel lourd par broyage.",
+    "source": {
+      "page": 14,
+      "extrait": "Mode de préparation Précipitation Broyage"
+    },
+    "difficulte": 2,
+    "tags": [
+      "carbonate de calcium"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-035",
+    "type": "multiple",
+    "enonce": "Pour augmenter la densité de la phase dispersante d'une suspension aqueuse, on peut utiliser :",
+    "options": [
+      "La glycérine",
+      "Le sirop de sucre",
+      "Le PEG",
+      "L'éthanol",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La densité de la phase dispersante aqueuse peut être augmentée par la glycérine, le sirop de sucre ou le PEG. L'éthanol, d'utilisation limitée, la diminue.",
+    "source": {
+      "page": 15,
+      "extrait": "Glycérine, sirop de sucre, PEG. Ethanol (utilisation limitée)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "densité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-036",
+    "type": "unique",
+    "enonce": "Pour diminuer la densité de la phase dispersante d'une suspension aqueuse, le cours cite :",
+    "options": [
+      "La glycérine",
+      "Le sirop de sucre",
+      "Le PEG",
+      "L'éthanol (utilisation limitée)",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      3
+    ],
+    "explication": "L'éthanol (utilisation limitée) diminue la densité de la phase dispersante aqueuse ; la glycérine, le sirop de sucre et le PEG l'augmentent.",
+    "source": {
+      "page": 15,
+      "extrait": "Ethanol (utilisation limitée)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "densité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-037",
+    "type": "multiple",
+    "enonce": "Concernant la viscosité de la phase dispersante :",
+    "options": [
+      "Plus elle est élevée, plus la sédimentation est freinée",
+      "Plus elle est élevée, plus la sédimentation est accélérée",
+      "Elle est augmentée par addition d'agents de viscosité",
+      "Les agents de viscosité doivent être utilisés à des concentrations convenablement ajustées",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      2,
+      3
+    ],
+    "explication": "Plus la viscosité de la phase dispersante est élevée, plus la sédimentation est freinée. Elle est augmentée par addition d'agents de viscosité à des concentrations convenablement ajustées.",
+    "source": {
+      "page": 16,
+      "extrait": "Plus elle est élevée, plus la sédimentation est freinée."
+    },
+    "difficulte": 1,
+    "tags": [
+      "viscosité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-038",
+    "type": "multiple",
+    "enonce": "Pour ralentir la vitesse de sédimentation d'une suspension, on peut :",
+    "options": [
+      "Réduire la taille des particules",
+      "Diminuer la différence de densité entre les deux phases",
+      "Augmenter la viscosité de la phase dispersante",
+      "Augmenter la taille des particules",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les grosses particules sédimentent plus vite, la différence de densité doit être la plus faible possible et une viscosité élevée freine la sédimentation. Augmenter la taille accélérerait la sédimentation.",
+    "source": {
+      "page": 16,
+      "extrait": "Plus elle est élevée, plus la sédimentation est freinée."
+    },
+    "difficulte": 2,
+    "tags": [
+      "vitesse de sédimentation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-039",
+    "type": "multiple",
+    "enonce": "Les charges développées par la plupart des solides insolubles proviennent :",
+    "options": [
+      "De la particule elle-même (ionisation des groupements chimiques à la surface)",
+      "De l'adsorption d'un tensioactif ionique",
+      "De l'adsorption d'un électrolyte de la phase aqueuse",
+      "Des forces de friction entre particules et phase aqueuse",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Le cours cite quatre sources de charge : la particule elle-même (ionisation des groupements de surface), l'adsorption d'un tensioactif ionique, l'adsorption d'un électrolyte de la phase aqueuse et les forces de friction entre particules et phase aqueuse.",
+    "source": {
+      "page": 17,
+      "extrait": "De l'adsorption d'un tensioactif ionique"
+    },
+    "difficulte": 2,
+    "tags": [
+      "charges",
+      "structure du sédiment"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-040",
+    "type": "unique",
+    "enonce": "La charge provenant de la particule elle-même est due à :",
+    "options": [
+      "L'adsorption d'un tensioactif non ionique",
+      "L'ionisation des groupements chimiques à la surface",
+      "Les forces de Van der Waals",
+      "L'adsorption d'un polymère hydrophile",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La charge provenant de la particule elle-même est due à l'ionisation des groupements chimiques à sa surface.",
+    "source": {
+      "page": 17,
+      "extrait": "De la particule elle-même (ionisation des groupements chimiques à la surface)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "charges"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-041",
+    "type": "multiple",
+    "enonce": "Concernant la double couche entourant une particule chargée :",
+    "options": [
+      "La charge à la surface de la particule est neutralisée par des contre-ions",
+      "Les contre-ions s'organisent autour de la particule en double couche",
+      "La double couche est formée de la couche de Stern et de la couche diffuse",
+      "La double couche est formée de la couche de Stern et du plan de cisaillement uniquement",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La charge de surface est neutralisée par des contre-ions qui s'organisent en double couche : couche double = couche de Stern + couche diffuse.",
+    "source": {
+      "page": 18,
+      "extrait": "Couche Double = Couche de Stern + Couche Diffuse"
+    },
+    "difficulte": 2,
+    "tags": [
+      "double couche"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-042",
+    "type": "multiple",
+    "enonce": "La nature du sédiment formé dépend :",
+    "options": [
+      "Des forces interparticulaires répulsives dues aux charges électriques de surface",
+      "Des forces d'attraction de Van der Waals",
+      "Uniquement de la viscosité de la phase dispersante",
+      "Uniquement de la taille des particules",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Les forces interparticulaires répulsives dues aux charges de surface et les forces d'attraction (Van der Waals) sont à l'origine de la nature du sédiment formé (floculé ou défloculé).",
+    "source": {
+      "page": 19,
+      "extrait": "les forces d'attraction (Van der Waals) sont à l'origine de la nature du sédiment formé"
+    },
+    "difficulte": 2,
+    "tags": [
+      "structure du sédiment"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-043",
+    "type": "multiple",
+    "enonce": "Concernant le sédiment floculé :",
+    "options": [
+      "Le liquide surnageant est clair",
+      "La sédimentation est rapide",
+      "Les forces de répulsion sont faibles",
+      "Le sédiment est volumineux, poreux et facile à redisperser",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Dans le sédiment floculé (forces de répulsion faibles + floculant), la sédimentation est rapide, le surnageant est clair et le sédiment est volumineux, poreux et facile à redisperser.",
+    "source": {
+      "page": 20,
+      "extrait": "Sédiment volumineux poreux et facile à redisperser"
+    },
+    "difficulte": 2,
+    "tags": [
+      "sédiment floculé"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-044",
+    "type": "multiple",
+    "enonce": "Concernant le sédiment défloculé :",
+    "options": [
+      "Le liquide surnageant est opalescent",
+      "La sédimentation est lente",
+      "Les forces de répulsion prédominent",
+      "Le sédiment est compact et difficile à redisperser",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Dans le sédiment défloculé, les forces de répulsion prédominent : la sédimentation est lente, le surnageant reste opalescent et le sédiment est compact, difficile à redisperser (caking).",
+    "source": {
+      "page": 20,
+      "extrait": "Sédiment compact et difficile à redispersé"
+    },
+    "difficulte": 2,
+    "tags": [
+      "sédiment défloculé"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-045",
+    "type": "unique",
+    "enonce": "Le phénomène de « caking » ou « prise en gâteau » caractérise :",
+    "options": [
+      "Le sédiment floculé",
+      "Le sédiment défloculé",
+      "La flottation des particules",
+      "La croissance de cristaux",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le caking (prise en gâteau) correspond au sédiment défloculé, compact et difficile à redisperser, où les forces de répulsion prédominent.",
+    "source": {
+      "page": 20,
+      "extrait": "Phénomène « caking » ou « prise en gâteau »"
+    },
+    "difficulte": 1,
+    "tags": [
+      "caking"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-046",
+    "type": "multiple",
+    "enonce": "Comparé au sédiment défloculé, le sédiment floculé présente :",
+    "options": [
+      "Un liquide surnageant clair",
+      "Une sédimentation plus rapide",
+      "Un sédiment plus compact",
+      "Un liquide surnageant opalescent",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le sédiment floculé présente un surnageant clair et une sédimentation rapide ; il est volumineux et poreux. Le sédiment compact et le surnageant opalescent caractérisent le sédiment défloculé.",
+    "source": {
+      "page": 20,
+      "extrait": "Liquide surnageant est clair"
+    },
+    "difficulte": 3,
+    "tags": [
+      "sédiment floculé",
+      "sédiment défloculé"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-047",
+    "type": "unique",
+    "enonce": "Une suspension dont le surnageant reste opalescent et dont le sédiment, lent à se former, devient compact présente :",
+    "options": [
+      "Un sédiment floculé",
+      "Un sédiment défloculé",
+      "Une flottation",
+      "Une croissance de cristaux",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Surnageant opalescent, sédimentation lente et sédiment compact sont les caractéristiques du sédiment défloculé (forces de répulsion prédominantes).",
+    "source": {
+      "page": 20,
+      "extrait": "Liquide surnageant est opalescent"
+    },
+    "difficulte": 2,
+    "tags": [
+      "sédiment défloculé"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-048",
+    "type": "multiple",
+    "enonce": "La formulation d'une suspension vise à obtenir une suspension stable présentant :",
+    "options": [
+      "Une mise en suspension aisée par simple agitation",
+      "Une homogénéité suffisante",
+      "Une fluidité permettant le prélèvement d'une dose thérapeutique",
+      "Des tailles de particules adaptées à la voie d'administration",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Le but de la formulation est une suspension stable avec : mise en suspension aisée par simple agitation, homogénéité suffisante, fluidité permettant le prélèvement d'une dose et tailles de particules adaptées à la voie d'administration.",
+    "source": {
+      "page": 21,
+      "extrait": "Fluidité permettant le prélèvement d'une dose thérapeutique"
+    },
+    "difficulte": 1,
+    "tags": [
+      "formulation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-049",
+    "type": "multiple",
+    "enonce": "Concernant la formulation par floculation (coagulation) :",
+    "options": [
+      "Elle consiste à rajouter un agent floculant à une concentration optimale",
+      "Elle vise à obtenir un sédiment floculé de structure lacunaire",
+      "Le sédiment obtenu est facilement redispersible",
+      "Elle vise à obtenir un sédiment compact",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La formulation par floculation consiste à rajouter un agent floculant à une concentration optimale pour obtenir un sédiment floculé, de structure lacunaire et facilement redispersible.",
+    "source": {
+      "page": 22,
+      "extrait": "sédiment floculé, de structure lacunaire et facilement redispersible"
+    },
+    "difficulte": 1,
+    "tags": [
+      "floculation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-050",
+    "type": "multiple",
+    "enonce": "Les agents floculants :",
+    "options": [
+      "Sont des substances qui permettent de réduire les forces de répulsion",
+      "Peuvent être des électrolytes",
+      "Peuvent être des tensioactifs",
+      "Peuvent être des polymères",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Les agents floculants sont des substances qui réduisent les forces de répulsion ; ce peuvent être des électrolytes, des tensioactifs, des polymères…",
+    "source": {
+      "page": 22,
+      "extrait": "Agents floculants = substance qui permet de réduire les forces de répulsion."
+    },
+    "difficulte": 1,
+    "tags": [
+      "agents floculants"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-051",
+    "type": "unique",
+    "enonce": "Un agent floculant agit en :",
+    "options": [
+      "Augmentant les forces de répulsion",
+      "Réduisant les forces de répulsion",
+      "Augmentant le potentiel zêta en valeur absolue",
+      "Augmentant la densité de la phase dispersante",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "L'agent floculant est une substance qui permet de réduire les forces de répulsion entre particules.",
+    "source": {
+      "page": 22,
+      "extrait": "Agents floculants = substance qui permet de réduire les forces de répulsion."
+    },
+    "difficulte": 1,
+    "tags": [
+      "agents floculants"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-052",
+    "type": "multiple",
+    "enonce": "Concernant la méthode de Martin :",
+    "options": [
+      "Elle fait appel à une floculation contrôlée des particules",
+      "Elle utilise un agent floculant « électrolyte » de charge opposée à celle des particules",
+      "L'agent floculant est ajouté en quantité optimale",
+      "Elle nécessite la mesure du taux de floculation",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "La méthode de Martin repose sur une floculation contrôlée par addition en quantité optimale d'un électrolyte de charge opposée à celle des particules ; elle nécessite la mesure du taux de floculation.",
+    "source": {
+      "page": 23,
+      "extrait": "agent floculant « électrolytes » de charge opposée à celle des particules"
+    },
+    "difficulte": 2,
+    "tags": [
+      "méthode de Martin"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-053",
+    "type": "unique",
+    "enonce": "Dans la méthode de Martin, l'agent floculant électrolyte doit être :",
+    "options": [
+      "De même charge que les particules",
+      "De charge opposée à celle des particules",
+      "Non chargé",
+      "Un tensioactif non ionique",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La méthode de Martin utilise un électrolyte de charge opposée à celle des particules, ajouté en quantité optimale.",
+    "source": {
+      "page": 23,
+      "extrait": "agent floculant « électrolytes » de charge opposée à celle des particules"
+    },
+    "difficulte": 2,
+    "tags": [
+      "méthode de Martin"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-054",
+    "type": "multiple",
+    "enonce": "La méthode de Martin nécessite la mesure :",
+    "options": [
+      "Du taux de floculation F = Hu/H0",
+      "Du potentiel zêta ζ",
+      "De l'angle de contact θ",
+      "De la surface spécifique de la poudre",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "La méthode de Martin nécessite la mesure du taux de floculation : F = Hu/H0 et le potentiel zêta ζ.",
+    "source": {
+      "page": 23,
+      "extrait": "Elle nécessite la mesure du taux de floculation"
+    },
+    "difficulte": 2,
+    "tags": [
+      "méthode de Martin",
+      "potentiel zêta"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-055",
+    "type": "unique",
+    "enonce": "Le taux de floculation F est exprimé par le rapport :",
+    "options": [
+      "H0/Hu",
+      "Hu/H0",
+      "Hu × H0",
+      "H0 − Hu",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le taux de floculation s'exprime par F = Hu/H0.",
+    "source": {
+      "page": 23,
+      "extrait": "F= Hu/H0"
+    },
+    "difficulte": 1,
+    "tags": [
+      "taux de floculation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-056",
+    "type": "multiple",
+    "enonce": "Concernant le potentiel zêta :",
+    "options": [
+      "C'est un potentiel électrocinétique",
+      "Il est mesuré au niveau du plan de cisaillement de la double couche",
+      "Il est mesuré au niveau de la surface même de la particule",
+      "Un potentiel zêta élevé en valeur absolue entraîne une électrorépulsion des particules",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      3
+    ],
+    "explication": "Le potentiel zêta est un potentiel électrocinétique mesuré au niveau du plan de cisaillement de la double couche. Un |ζ| élevé entraîne une électrorépulsion des particules et un sédiment défloculé.",
+    "source": {
+      "page": 24,
+      "extrait": "Potentiel électrocinétique mesuré au niveau du plan de cisaillement de la double couche."
+    },
+    "difficulte": 2,
+    "tags": [
+      "potentiel zêta"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-057",
+    "type": "unique",
+    "enonce": "Un potentiel zêta élevé en valeur absolue conduit à :",
+    "options": [
+      "Un état floculé optimal",
+      "Un sédiment défloculé",
+      "Un sédiment volumineux et poreux",
+      "Une flottation des particules",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Un potentiel zêta élevé |ζ| entraîne une électrorépulsion des particules et donc un sédiment défloculé.",
+    "source": {
+      "page": 24,
+      "extrait": "Potentiel Zeta élevé |ζ| => électrorépulsion des particules => Sédiment défloculé."
+    },
+    "difficulte": 2,
+    "tags": [
+      "potentiel zêta"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-058",
+    "type": "unique",
+    "enonce": "L'état floculé optimal correspond à un potentiel zêta :",
+    "options": [
+      "Élevé en valeur absolue",
+      "Nul (ζ = 0)",
+      "Strictement positif",
+      "Strictement négatif",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours indique qu'un potentiel zêta nul (ζ = 0) correspond à l'état floculé optimal.",
+    "source": {
+      "page": 24,
+      "extrait": "Potentiel Zeta est nul ζ= 0=> état floculé optimal."
+    },
+    "difficulte": 1,
+    "tags": [
+      "potentiel zêta"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-059",
+    "type": "multiple",
+    "enonce": "Dans la méthode de Martin appliquée à des particules chargées positivement, auxquelles on ajoute un floculant chargé négativement :",
+    "options": [
+      "Lorsque ζ > 0, les forces de répulsion prédominent et il y a caking",
+      "Lorsque ζ = 0, la charge des particules est neutralisée et il se forme des flocons",
+      "Lorsque ζ = 0, il n'y a pas de caking",
+      "Lorsque ζ < 0, les particules sont chargées négativement et il y a caking",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Avec des particules positives (ζ > 0) les répulsions prédominent (caking). À ζ = 0 la charge est neutralisée, les répulsions sont faibles, des flocons se forment (no caking). En excès de floculant (ζ < 0), les particules deviennent négatives, les répulsions prédominent à nouveau (caking).",
+    "source": {
+      "page": 25,
+      "extrait": "La charge des particules est +/- neutralisée. Les forces de répulsion sont faibles. Formation de flocons"
+    },
+    "difficulte": 3,
+    "tags": [
+      "méthode de Martin",
+      "potentiel zêta"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-060",
+    "type": "unique",
+    "enonce": "Dans la méthode de Martin, un excès d'électrolyte de charge opposée aux particules entraîne :",
+    "options": [
+      "Un état floculé optimal",
+      "Une inversion de la charge des particules avec retour du caking",
+      "Une absence définitive de caking",
+      "Une flottation des particules",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Au-delà de la quantité optimale (ζ < 0 pour des particules initialement positives), les particules deviennent chargées négativement par l'électrolyte, les forces de répulsion prédominent de nouveau et le caking réapparaît.",
+    "source": {
+      "page": 25,
+      "extrait": "Particules sont chargées négativement (électrolyte) et les forces de répulsion prédominent."
+    },
+    "difficulte": 3,
+    "tags": [
+      "méthode de Martin"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-061",
+    "type": "multiple",
+    "enonce": "Concernant la floculation par les agents tensioactifs :",
+    "options": [
+      "Les tensioactifs ioniques agissent comme les électrolytes pour réduire le potentiel zêta",
+      "Les tensioactifs ioniques permettent la coagulation",
+      "Les tensioactifs non ioniques peuvent intervenir par encombrement (stabilisation) stérique",
+      "Les tensioactifs non ioniques agissent en augmentant le potentiel zêta",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les tensioactifs ioniques agissent comme les électrolytes pour réduire le potentiel zêta et permettre la coagulation ; les non ioniques peuvent intervenir par encombrement (stabilisation) stérique.",
+    "source": {
+      "page": 26,
+      "extrait": "Tensioactifs non ioniques peuvent également intervenir par encombrement (stabilisation) stérique."
+    },
+    "difficulte": 2,
+    "tags": [
+      "floculation",
+      "tensioactifs"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-062",
+    "type": "unique",
+    "enonce": "Les tensioactifs non ioniques peuvent intervenir dans la stabilisation des suspensions par :",
+    "options": [
+      "Réduction du potentiel zêta",
+      "Encombrement stérique",
+      "Augmentation de la densité de la phase dispersante",
+      "Formation d'un pont liquide",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Les tensioactifs non ioniques interviennent par encombrement (stabilisation) stérique, alors que les ioniques agissent comme les électrolytes sur le potentiel zêta.",
+    "source": {
+      "page": 26,
+      "extrait": "Tensioactifs non ioniques peuvent également intervenir par encombrement (stabilisation) stérique."
+    },
+    "difficulte": 2,
+    "tags": [
+      "tensioactifs"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-063",
+    "type": "multiple",
+    "enonce": "Concernant la floculation par les polymères :",
+    "options": [
+      "Les polymères hydrophiles s'adsorbent sur la surface solide",
+      "Ils forment des ponts d'ancrage",
+      "Ils stabilisent les suspensions aqueuses par encombrement stérique",
+      "Ils stabilisent les suspensions aqueuses par augmentation de la viscosité du véhicule dispersant",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Les polymères hydrophiles s'adsorbent sur la surface solide pour former des ponts d'ancrage et stabilisent les suspensions aqueuses par encombrement stérique et par augmentation de la viscosité du véhicule dispersant.",
+    "source": {
+      "page": 27,
+      "extrait": "former des ponts d'ancrage et stabilisent les suspensions aqueuses par mécanisme d'encombrement stérique"
+    },
+    "difficulte": 2,
+    "tags": [
+      "floculation",
+      "polymères"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-064",
+    "type": "multiple",
+    "enonce": "Concernant la floculation par les liquides :",
+    "options": [
+      "Elle est réservée aux particules hydrophiles dispersées dans un milieu hydrophobe",
+      "De faibles quantités d'eau ajoutées sont collectées par les particules",
+      "L'eau forme un pont liquide entre les particules",
+      "Elle s'accompagne d'une augmentation importante de la viscosité de la préparation",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "La floculation par les liquides est réservée aux particules hydrophiles dispersées dans un milieu hydrophobe : les faibles quantités d'eau ajoutées, collectées par les particules, forment un pont liquide entre elles, avec floculation et augmentation importante de la viscosité.",
+    "source": {
+      "page": 28,
+      "extrait": "Réservée aux particules hydrophiles dispersées dans un milieu hydrophobe."
+    },
+    "difficulte": 2,
+    "tags": [
+      "floculation",
+      "liquides"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-065",
+    "type": "unique",
+    "enonce": "La floculation par les liquides est réservée :",
+    "options": [
+      "Aux particules hydrophobes dispersées dans l'eau",
+      "Aux particules hydrophiles dispersées dans un milieu hydrophobe",
+      "Aux particules hydrophiles dispersées dans l'eau",
+      "Aux suspensions parentérales",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Elle est réservée aux particules hydrophiles dispersées dans un milieu hydrophobe ; l'eau ajoutée en faible quantité forme un pont liquide entre les particules.",
+    "source": {
+      "page": 28,
+      "extrait": "Réservée aux particules hydrophiles dispersées dans un milieu hydrophobe."
+    },
+    "difficulte": 2,
+    "tags": [
+      "floculation",
+      "liquides"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-066",
+    "type": "unique",
+    "enonce": "Le mécanisme de floculation par « pont liquide » correspond à la floculation par :",
+    "options": [
+      "Les électrolytes",
+      "Les tensioactifs ioniques",
+      "Les polymères hydrophiles",
+      "Les liquides",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      3
+    ],
+    "explication": "Dans la floculation par les liquides, les faibles quantités d'eau ajoutées sont collectées par les particules et forment un pont liquide entre elles. Les polymères, eux, forment des ponts d'ancrage.",
+    "source": {
+      "page": 28,
+      "extrait": "forment un pont liquide entre elles"
+    },
+    "difficulte": 2,
+    "tags": [
+      "floculation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-067",
+    "type": "multiple",
+    "enonce": "Concernant la formulation par augmentation de la viscosité :",
+    "options": [
+      "Elle concerne les suspensions de particules de 15 à 50 µm",
+      "Elle consiste à augmenter fortement la viscosité de la phase dispersante",
+      "La viscosité ne doit pas dépasser les limites autorisant l'administration de la suspension",
+      "L'idéal est une viscosité élevée au repos et plus faible lors de l'utilisation",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Pour des particules de 15 à 50 µm, on augmente fortement la viscosité de la phase dispersante sans dépasser les limites autorisant l'administration ; l'idéal est une viscosité élevée au repos et plus faible lors de l'utilisation.",
+    "source": {
+      "page": 29,
+      "extrait": "L'idéal = viscosité élevée au repos et une viscosité plus faible lors de l'utilisation"
+    },
+    "difficulte": 2,
+    "tags": [
+      "viscosité",
+      "formulation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-068",
+    "type": "unique",
+    "enonce": "La formulation par augmentation de la viscosité concerne, selon le cours, les suspensions de particules de :",
+    "options": [
+      "1 à 75 µm",
+      "3 à 50 µm",
+      "15 à 50 µm",
+      "50 à 100 µm",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Le cours applique la formulation par augmentation de la viscosité aux suspensions de particules de 15 à 50 µm.",
+    "source": {
+      "page": 29,
+      "extrait": "Suspension de particules de 15 à 50µm"
+    },
+    "difficulte": 2,
+    "tags": [
+      "viscosité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-069",
+    "type": "unique",
+    "enonce": "Le comportement idéal d'une suspension formulée par augmentation de la viscosité est :",
+    "options": [
+      "Une viscosité faible au repos et élevée lors de l'utilisation",
+      "Une viscosité élevée au repos et plus faible lors de l'utilisation",
+      "Une viscosité constante quelle que soit l'agitation",
+      "Une viscosité nulle au repos",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "L'idéal est une viscosité élevée au repos (freinant la sédimentation) et une viscosité plus faible lors de l'utilisation.",
+    "source": {
+      "page": 29,
+      "extrait": "L'idéal = viscosité élevée au repos et une viscosité plus faible lors de l'utilisation"
+    },
+    "difficulte": 1,
+    "tags": [
+      "viscosité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-070",
+    "type": "multiple",
+    "enonce": "Parmi les agents de viscosité, les polymères rhéofluidifiants cités dans le cours sont :",
+    "options": [
+      "La CMC sodique",
+      "La méthylcellulose (MC)",
+      "La gomme xanthane",
+      "La bentonite",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les polymères rhéofluidifiants cités sont la CMC sodique, la MC et la gomme xanthane. La bentonite est un polymère thixotrope.",
+    "source": {
+      "page": 30,
+      "extrait": "polymères rhéofluidifiants (CMC sodique, MC, gomme xanthane…)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "agents de viscosité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-071",
+    "type": "multiple",
+    "enonce": "Parmi les agents de viscosité, les polymères thixotropes cités dans le cours sont :",
+    "options": [
+      "La bentonite",
+      "Le Veegum®",
+      "La CMC sodique",
+      "La gomme xanthane",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Les polymères thixotropes cités sont la bentonite et le Veegum® ; la CMC sodique et la gomme xanthane sont des polymères rhéofluidifiants.",
+    "source": {
+      "page": 30,
+      "extrait": "polymères thixotropes (bentonite, Veegum®…)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "agents de viscosité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-072",
+    "type": "unique",
+    "enonce": "La gomme xanthane est classée dans le cours parmi :",
+    "options": [
+      "Les polymères thixotropes",
+      "Les polymères rhéofluidifiants",
+      "Les électrolytes floculants",
+      "Les mouillants",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La gomme xanthane figure parmi les polymères rhéofluidifiants, avec la CMC sodique et la MC.",
+    "source": {
+      "page": 30,
+      "extrait": "polymères rhéofluidifiants (CMC sodique, MC, gomme xanthane…)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "agents de viscosité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-073",
+    "type": "multiple",
+    "enonce": "Concernant la préparation des suspensions :",
+    "options": [
+      "La méthode chimique se fait par précipitation (modification du pH)",
+      "Par la méthode chimique, la suspension possède une certaine viscosité qui s'oppose à la sédimentation",
+      "La méthode physique consiste à disperser les constituants solides dans la phase dispersante",
+      "La méthode physique peut faire appel au microbroyage à sec ou en milieu liquide",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "La méthode chimique procède par précipitation (modification du pH) et donne une suspension d'une certaine viscosité s'opposant à la sédimentation. La méthode physique disperse les constituants solides (PA et excipients) dans la phase dispersante ou procède par microbroyage (à sec ou en milieu liquide).",
+    "source": {
+      "page": 31,
+      "extrait": "Méthode chimique : par précipitation (modification du pH)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "préparation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-074",
+    "type": "unique",
+    "enonce": "La méthode chimique de préparation des suspensions repose sur :",
+    "options": [
+      "Le microbroyage en milieu liquide",
+      "La précipitation par modification du pH",
+      "La dispersion des constituants solides dans la phase dispersante",
+      "La lyophilisation",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La méthode chimique repose sur la précipitation (modification du pH) ; la dispersion et le microbroyage relèvent de la méthode physique.",
+    "source": {
+      "page": 31,
+      "extrait": "Méthode chimique : par précipitation (modification du pH)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "préparation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-075",
+    "type": "multiple",
+    "enonce": "Concernant la présence d'air lors de la préparation d'une suspension :",
+    "options": [
+      "Elle est déconseillée",
+      "Elle impose une désaération",
+      "Elle est recommandée pour améliorer la redispersion",
+      "Elle n'a aucune importance",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le cours précise que la présence d'air est déconseillée, d'où une étape de désaération.",
+    "source": {
+      "page": 31,
+      "extrait": "La présence d'air est déconseillée => désaération"
+    },
+    "difficulte": 1,
+    "tags": [
+      "préparation",
+      "désaération"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-076",
+    "type": "multiple",
+    "enonce": "Les contrôles des suspensions comprennent :",
+    "options": [
+      "Le contrôle des matières premières : identification, pureté, dosage",
+      "Le contrôle macroscopique de la suspension",
+      "La détermination de la distribution granulométrique",
+      "La détermination du pH",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Les contrôles comprennent notamment : matières premières (identification, pureté, dosage), contrôle macroscopique, distribution granulométrique, viscosité, pH, stabilité physique, potentiel zêta et dosage du PA.",
+    "source": {
+      "page": 32,
+      "extrait": "Contrôle des matières premières : identification, pureté, dosage."
+    },
+    "difficulte": 1,
+    "tags": [
+      "contrôles"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-077",
+    "type": "multiple",
+    "enonce": "La mesure de la viscosité d'une suspension peut se faire à l'aide de :",
+    "options": [
+      "Viscosimètres à capillaire (liquides newtoniens)",
+      "Viscosimètres à mobile tournant",
+      "Un zêtamètre",
+      "Une centrifugeuse",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "La viscosité se mesure par viscosimètres à capillaire (liquides newtoniens) ou à mobile tournant. Le zêtamètre mesure le potentiel zêta ; la centrifugation sert à la sédimentation forcée.",
+    "source": {
+      "page": 32,
+      "extrait": "viscosimètres à capillaire (liquides newtoniens) ou à mobile tournant"
+    },
+    "difficulte": 2,
+    "tags": [
+      "contrôles",
+      "viscosité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-078",
+    "type": "unique",
+    "enonce": "Selon le cours, les viscosimètres à capillaire sont destinés aux :",
+    "options": [
+      "Liquides newtoniens",
+      "Liquides thixotropes",
+      "Liquides rhéofluidifiants",
+      "Sédiments floculés",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours précise : viscosimètres à capillaire (liquides newtoniens) ou à mobile tournant.",
+    "source": {
+      "page": 32,
+      "extrait": "viscosimètres à capillaire (liquides newtoniens)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "contrôles",
+      "viscosité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-079",
+    "type": "multiple",
+    "enonce": "L'étude de la stabilité physique d'une suspension comprend :",
+    "options": [
+      "La sédimentation spontanée : évolution du rapport Hu/H0 au cours du temps",
+      "La sédimentation forcée par centrifugation",
+      "L'étude de la redispersibilité de la suspension",
+      "L'étude de la structure du sédiment formé",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "La stabilité physique comprend la sédimentation spontanée (évolution de Hu/H0 au cours du temps), la sédimentation forcée (centrifugation) et l'étude de la redispersibilité et de la structure du sédiment formé.",
+    "source": {
+      "page": 33,
+      "extrait": "Sédimentation spontanée : évolution du rapport Hu/H0 au cours du temps."
+    },
+    "difficulte": 2,
+    "tags": [
+      "contrôles",
+      "stabilité physique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-080",
+    "type": "multiple",
+    "enonce": "Concernant la sédimentation forcée :",
+    "options": [
+      "Elle consiste à soumettre les suspensions à une centrifugation",
+      "Elle permet d'obtenir rapidement des résultats",
+      "Elle est utilisée pour une étude comparative",
+      "Elle consiste à suivre le rapport Hu/H0 au cours du temps sans contrainte",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La sédimentation forcée, pour une étude comparative, donne rapidement des résultats en soumettant les suspensions à une centrifugation. Le suivi de Hu/H0 dans le temps correspond à la sédimentation spontanée.",
+    "source": {
+      "page": 33,
+      "extrait": "on obtient rapidement des résultats en soumettant les suspensions à une centrifugation"
+    },
+    "difficulte": 2,
+    "tags": [
+      "contrôles",
+      "stabilité physique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-081",
+    "type": "unique",
+    "enonce": "La sédimentation spontanée est étudiée par :",
+    "options": [
+      "Une centrifugation",
+      "L'évolution du rapport Hu/H0 au cours du temps",
+      "Un zêtamètre",
+      "Un viscosimètre à mobile tournant",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La sédimentation spontanée s'étudie par l'évolution du rapport Hu/H0 au cours du temps ; la centrifugation correspond à la sédimentation forcée.",
+    "source": {
+      "page": 33,
+      "extrait": "Sédimentation spontanée : évolution du rapport Hu/H0 au cours du temps."
+    },
+    "difficulte": 1,
+    "tags": [
+      "stabilité physique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-082",
+    "type": "multiple",
+    "enonce": "Concernant les derniers contrôles des suspensions :",
+    "options": [
+      "Le potentiel zêta se mesure à l'aide d'un zêtamètre",
+      "Le dosage du PA fait partie des contrôles",
+      "Le potentiel zêta se mesure à l'aide d'un viscosimètre",
+      "Le dosage du PA n'est réalisé que sur les matières premières",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le potentiel zêta se mesure à l'aide d'un zêtamètre et le dosage du PA fait partie des contrôles de la suspension (le dosage figure aussi au contrôle des matières premières).",
+    "source": {
+      "page": 34,
+      "extrait": "Mesure du potentiel Zeta : à l'aide d'un Zeta mètre."
+    },
+    "difficulte": 1,
+    "tags": [
+      "contrôles",
+      "potentiel zêta"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-083",
+    "type": "unique",
+    "enonce": "L'appareil utilisé pour mesurer le potentiel zêta d'une suspension est :",
+    "options": [
+      "Un viscosimètre à capillaire",
+      "Un zêtamètre",
+      "Une centrifugeuse",
+      "Un granulomètre",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le potentiel zêta se mesure à l'aide d'un zêtamètre.",
+    "source": {
+      "page": 34,
+      "extrait": "Mesure du potentiel Zeta : à l'aide d'un Zeta mètre."
+    },
+    "difficulte": 1,
+    "tags": [
+      "contrôles",
+      "potentiel zêta"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-084",
+    "type": "multiple",
+    "enonce": "Parmi les associations suivantes entre instabilité et cause/correction, lesquelles sont exactes ?",
+    "options": [
+      "Flottation — mauvais mouillage — addition d'un mouillant",
+      "Croissance de cristaux — très légère solubilité des particules",
+      "Sédimentation — différence de densité entre les deux phases",
+      "Flottation — différence de densité — addition de glycérine",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Flottation : mauvais mouillage, corrigé par un mouillant ; croissance de cristaux : très légère solubilité ; sédimentation : différence de densité et gravité. La flottation n'est pas attribuée à la différence de densité dans le cours.",
+    "source": {
+      "page": 7,
+      "extrait": "3.1. Croissance de cristaux 3.2. Flottation des particules à la surface du liquide 3.3. Sédimentation"
+    },
+    "difficulte": 3,
+    "tags": [
+      "instabilités"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-085",
+    "type": "multiple",
+    "enonce": "Les mécanismes de stabilisation par encombrement stérique sont attribués dans le cours :",
+    "options": [
+      "Aux tensioactifs non ioniques",
+      "Aux polymères hydrophiles",
+      "Aux électrolytes",
+      "Aux tensioactifs ioniques",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "L'encombrement stérique est cité pour les tensioactifs non ioniques et pour les polymères hydrophiles. Électrolytes et tensioactifs ioniques agissent en réduisant le potentiel zêta.",
+    "source": {
+      "page": 27,
+      "extrait": "par mécanisme d'encombrement stérique et par augmentation de la viscosité du véhicule dispersant"
+    },
+    "difficulte": 3,
+    "tags": [
+      "floculation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-086",
+    "type": "multiple",
+    "enonce": "Parmi les agents suivants, lesquels peuvent augmenter la viscosité du milieu selon le cours ?",
+    "options": [
+      "Les polymères hydrophiles (floculation par les polymères)",
+      "L'eau ajoutée à des particules hydrophiles en milieu hydrophobe",
+      "La bentonite",
+      "La CMC sodique",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Les polymères hydrophiles augmentent la viscosité du véhicule dispersant ; la floculation par les liquides s'accompagne d'une augmentation importante de la viscosité ; bentonite et CMC sodique sont des agents de viscosité.",
+    "source": {
+      "page": 30,
+      "extrait": "polymères thixotropes (bentonite, Veegum®…)"
+    },
+    "difficulte": 3,
+    "tags": [
+      "viscosité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-087",
+    "type": "unique",
+    "enonce": "Le Veegum® est cité dans le cours comme :",
+    "options": [
+      "Un polymère rhéofluidifiant",
+      "Un polymère thixotrope",
+      "Un mouillant",
+      "Un électrolyte floculant",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le Veegum® est cité avec la bentonite parmi les polymères thixotropes utilisés comme agents de viscosité.",
+    "source": {
+      "page": 30,
+      "extrait": "polymères thixotropes (bentonite, Veegum®…)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "agents de viscosité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/qcm-088",
+    "type": "unique",
+    "enonce": "Concernant le rôle de la glycérine dans une suspension aqueuse, le cours indique qu'elle :",
+    "options": [
+      "Diminue la densité de la phase dispersante",
+      "Augmente la densité de la phase dispersante",
+      "Est un agent floculant électrolyte",
+      "Est un polymère thixotrope",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La glycérine, comme le sirop de sucre et le PEG, augmente la densité de la phase dispersante des suspensions aqueuses.",
+    "source": {
+      "page": 15,
+      "extrait": "Glycérine, sirop de sucre, PEG."
+    },
+    "difficulte": 1,
+    "tags": [
+      "densité"
+    ],
+    "origine": "genere"
+  }
+]

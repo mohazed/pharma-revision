@@ -1,0 +1,156 @@
+[
+  {
+    "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/tableau-001",
+    "titre": "Préparation à froid et à chaud des sirops de sucre",
+    "colonnes": [
+      "Procédé",
+      "Proportions (sucre / solvant)",
+      "Avantages",
+      "Inconvénients",
+      "Réalisation"
+    ],
+    "lignes": [
+      [
+        "À froid",
+        "180 g / 100 g",
+        "Préférable : évite l'altération du sucre par la chaleur",
+        "Très lente",
+        "Contact prolongé, récipient en cuivre ou acier inoxydable, agitation fréquente"
+      ],
+      [
+        "À chaud, vase ouvert",
+        "165 g / 100 g",
+        "Facile et rapide",
+        "Sirop légèrement coloré en jaune",
+        "Bain-marie bouillant, remuer de temps en temps jusqu'à ébullition"
+      ],
+      [
+        "À chaud, vase clos",
+        "180 g / 100 g",
+        "Facile et rapide",
+        "Sirop légèrement coloré en jaune",
+        "Bain-marie bouillant, remuer de temps en temps jusqu'à ébullition"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/tableau-002",
+    "titre": "Sirop de sucre et sirop sans sucre",
+    "colonnes": [
+      "Type",
+      "Composition",
+      "Intérêt"
+    ],
+    "lignes": [
+      [
+        "Sirop de sucre",
+        "Saccharose 65 %",
+        "Consistance visqueuse, goût agréable, protection microbienne"
+      ],
+      [
+        "Sirop sans sucre (polyols)",
+        "Lévulose, sorbitol, glycérol, xylitol… + épaississants",
+        "Non cariogène, intéressant pour les diabétiques"
+      ],
+      [
+        "Sirop sans sucre (édulcorants)",
+        "Saccharine, aspartam, acésulfame potassium… + épaississants",
+        "Non cariogène, intéressant pour les diabétiques"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/tableau-003",
+    "titre": "Définitions des formes liquides orales",
+    "colonnes": [
+      "Forme",
+      "Définition"
+    ],
+    "lignes": [
+      [
+        "Sirop",
+        "Préparation aqueuse sucrée et visqueuse (saccharose ≥ 45 % m/m, ou polyols ou édulcorants)"
+      ],
+      [
+        "Solution buvable",
+        "Préparation liquide homogène obtenue par dissolution d'un ou plusieurs PA dans un solvant adapté"
+      ],
+      [
+        "Suspension buvable",
+        "Dispersion de PA solides en fines particules dans un liquide où ils sont insolubles"
+      ],
+      [
+        "Émulsion buvable",
+        "Dispersion de gouttelettes d'un liquide dans un autre liquide immiscible"
+      ],
+      [
+        "Gouttes",
+        "Solutions, suspensions ou émulsions en volumes très faibles, souvent par compte-goutte"
+      ],
+      [
+        "Poudres et granulés",
+        "Formes solides dissoutes ou dispersées au moment de l'emploi dans un volume déterminé d'eau"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/carte-001",
+    "type": "carte",
+    "titre": "Préparations liquides orales",
+    "racine": {
+      "label": "Formes liquides orales",
+      "enfants": [
+        {
+          "label": "Conditionnements",
+          "enfants": [
+            {
+              "label": "Unidoses : sachet, ampoule à deux pointes, flacon unidose",
+              "enfants": []
+            },
+            {
+              "label": "Multidoses + cuillère, seringue, compte-goutte, godet",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Sirops",
+          "enfants": [
+            {
+              "label": "Formulation : sucre 65 % ou polyols/édulcorants",
+              "enfants": []
+            },
+            {
+              "label": "Préparation : froid 180 g, chaud 165/180 g",
+              "enfants": []
+            },
+            {
+              "label": "Cuite, clarification",
+              "enfants": []
+            },
+            {
+              "label": "Conservation, contrôles",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Solutions, suspensions, émulsions buvables",
+          "enfants": []
+        },
+        {
+          "label": "Gouttes buvables",
+          "enfants": []
+        },
+        {
+          "label": "Poudres et granulés",
+          "enfants": []
+        },
+        {
+          "label": "Formes anciennes",
+          "enfants": []
+        }
+      ]
+    }
+  }
+]

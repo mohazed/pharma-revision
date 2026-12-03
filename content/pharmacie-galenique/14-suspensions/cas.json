@@ -1,0 +1,227 @@
+[
+  {
+    "id": "pharmacie-galenique/14-suspensions/cas-001",
+    "titre": "Cas pratique : suspension qui forme un gâteau au fond du flacon",
+    "enonce": "Un préparateur reçoit une réclamation : une suspension buvable conservée quelques semaines présente un surnageant opalescent et un dépôt compact au fond du flacon, que l'agitation manuelle ne parvient pas à remettre en suspension. Les particules du PA sont chargées positivement.",
+    "questions": [
+      {
+        "id": "pharmacie-galenique/14-suspensions/cas-001-q1",
+        "type": "unique",
+        "enonce": "Le phénomène observé est :",
+        "options": [
+          "Une flottation",
+          "Un caking (prise en gâteau)",
+          "Une croissance de cristaux",
+          "Une floculation optimale",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "Surnageant opalescent et sédiment compact difficile à redisperser caractérisent le sédiment défloculé avec caking.",
+        "difficulte": 1,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/14-suspensions/cas-001-q2",
+        "type": "multiple",
+        "enonce": "Concernant la structure de ce sédiment :",
+        "options": [
+          "Il s'agit d'un sédiment défloculé",
+          "Les forces de répulsion prédominent",
+          "Le sédiment est volumineux et poreux",
+          "La sédimentation a été lente",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          3
+        ],
+        "explication": "Le sédiment défloculé résulte de forces de répulsion prédominantes, se forme lentement et est compact (non volumineux ni poreux).",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/14-suspensions/cas-001-q3",
+        "type": "multiple",
+        "enonce": "Pour reformuler selon la méthode de Martin, on peut :",
+        "options": [
+          "Ajouter un électrolyte chargé négativement",
+          "Ajouter l'électrolyte en quantité optimale",
+          "Viser un potentiel zêta nul",
+          "Ajouter un large excès d'électrolyte chargé négativement",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "La méthode de Martin utilise un électrolyte de charge opposée aux particules, en quantité optimale, pour atteindre ζ = 0 (état floculé optimal). Un excès inverse la charge et fait réapparaître le caking.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/14-suspensions/cas-001-q4",
+        "type": "multiple",
+        "enonce": "Pour suivre l'efficacité de la reformulation, on mesure :",
+        "options": [
+          "Le taux de floculation F = Hu/H0",
+          "Le potentiel zêta à l'aide d'un zêtamètre",
+          "La redispersibilité de la suspension",
+          "L'angle de contact θ uniquement",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "La méthode de Martin nécessite la mesure de F = Hu/H0 et du potentiel zêta (zêtamètre) ; l'étude de la redispersibilité fait partie de la stabilité physique.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/cas-002",
+    "titre": "Cas pratique : poudre hydrophobe qui flotte",
+    "enonce": "Lors de la mise au point d'une suspension aqueuse d'un PA hydrophobe, la poudre reste à la surface du liquide malgré l'agitation. Une première correction avec une grande quantité de surfactif donne une préparation mousseuse au goût désagréable.",
+    "questions": [
+      {
+        "id": "pharmacie-galenique/14-suspensions/cas-002-q1",
+        "type": "unique",
+        "enonce": "L'instabilité initiale correspond à :",
+        "options": [
+          "Une sédimentation",
+          "Une flottation des particules",
+          "Une croissance de cristaux",
+          "Un caking",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "Une poudre hydrophobe restant en surface traduit une flottation, conséquence d'un mauvais mouillage.",
+        "difficulte": 1,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/14-suspensions/cas-002-q2",
+        "type": "multiple",
+        "enonce": "L'ajout d'un mouillant a pour effet :",
+        "options": [
+          "De réduire la tension superficielle du liquide",
+          "De diminuer l'angle de contact θ",
+          "D'augmenter l'angle de contact θ",
+          "D'augmenter la densité de la phase dispersante",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Le mouillant réduit la tension superficielle du liquide et diminue l'angle de contact θ.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/14-suspensions/cas-002-q3",
+        "type": "multiple",
+        "enonce": "Concernant le second essai :",
+        "options": [
+          "La quantité de mouillant doit dépendre de la surface spécifique de la poudre",
+          "L'excès de mouillant nuit à la stabilité par effet moussant",
+          "L'excès de mouillant nuit au goût",
+          "Il faut encore augmenter la quantité de surfactif",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "La quantité de mouillant dépend de la surface spécifique ; un excès nuit à la stabilité (effet moussant) et au goût.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "pharmacie-galenique/14-suspensions/cas-003",
+    "titre": "Cas pratique : choix des excipients d'une suspension buvable",
+    "enonce": "Un laboratoire formule une suspension buvable d'un PA dont les particules mesurent environ 30 µm et sédimentent trop vite. Il envisage d'agir sur la densité et la viscosité de la phase dispersante aqueuse.",
+    "questions": [
+      {
+        "id": "pharmacie-galenique/14-suspensions/cas-003-q1",
+        "type": "multiple",
+        "enonce": "Pour réduire la différence de densité en augmentant celle de la phase dispersante, on peut ajouter :",
+        "options": [
+          "De la glycérine",
+          "Du sirop de sucre",
+          "Du PEG",
+          "De l'éthanol",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Glycérine, sirop de sucre et PEG augmentent la densité de la phase dispersante ; l'éthanol la diminue.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/14-suspensions/cas-003-q2",
+        "type": "multiple",
+        "enonce": "Concernant la formulation par augmentation de la viscosité pour ces particules :",
+        "options": [
+          "Elle est indiquée pour des particules de 15 à 50 µm",
+          "L'idéal est une viscosité élevée au repos et plus faible lors de l'utilisation",
+          "La viscosité ne doit pas dépasser les limites autorisant l'administration",
+          "L'idéal est une viscosité faible au repos",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Pour des particules de 15 à 50 µm, on augmente fortement la viscosité sans dépasser les limites d'administration ; l'idéal est une viscosité élevée au repos et plus faible à l'utilisation.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacie-galenique/14-suspensions/cas-003-q3",
+        "type": "multiple",
+        "enonce": "Parmi les agents de viscosité, sont thixotropes :",
+        "options": [
+          "La bentonite",
+          "Le Veegum®",
+          "La gomme xanthane",
+          "La CMC sodique",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Bentonite et Veegum® sont des polymères thixotropes ; CMC sodique, MC et gomme xanthane sont rhéofluidifiants.",
+        "difficulte": 2,
+        "tags": [],
+        "origine": "genere"
+      }
+    ]
+  }
+]

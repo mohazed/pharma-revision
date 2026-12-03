@@ -1,0 +1,300 @@
+[
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-001",
+    "titre": "Crise d'asthme et association bronchodilatatrice",
+    "enonce": "Un patient asthmatique en crise reçoit du salbutamol. Le médecin envisage d'y associer soit de la terbutaline, soit de la théophylline.",
+    "questions": [
+      {
+        "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-001-q1",
+        "type": "multiple",
+        "enonce": "Concernant l'association salbutamol + terbutaline :",
+        "options": [
+          "Les deux agissent sur les récepteurs bêta 2 adrénergiques des bronches",
+          "Il s'agit d'une synergie additive parfaite",
+          "Effet (A+B) = effet A + effet B",
+          "Il s'agit d'une potentialisation",
+          "Les deux agissent par des mécanismes différents"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Même récepteur (β2 bronchique) : synergie additive parfaite, effet (A+B) = somme des effets.",
+        "source": {
+          "extrait": "Salbutamol + Terbutaline : bronchodilatation (par stimulation des récepteurs bêta 2 adrénergiques des bronches)"
+        },
+        "difficulte": 1,
+        "tags": [
+          "synergie additive"
+        ],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-001-q2",
+        "type": "multiple",
+        "enonce": "Concernant l'association salbutamol + théophylline :",
+        "options": [
+          "La théophylline inhibe la phosphodiestérase",
+          "Elle entraîne une accumulation d'AMPc intracellulaire",
+          "Il s'agit d'une synergie renforçatrice",
+          "Effet (A+B) > effet A + effet B",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Mécanismes différents agissant dans le même sens : potentialisation de la bronchodilatation pendant la crise d'asthme.",
+        "source": {
+          "extrait": "l'association des 2 médicaments va provoquer une potentialisation de la bronchodilatation"
+        },
+        "difficulte": 2,
+        "tags": [
+          "synergie renforçatrice"
+        ],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-001-q3",
+        "type": "unique",
+        "enonce": "Les concentrations plasmatiques de salbutamol au cours de ces associations sont, par définition d'une interaction pharmacodynamique :",
+        "options": [
+          "Augmentées",
+          "Diminuées",
+          "Non modifiées",
+          "Annulées",
+          "Imprévisibles"
+        ],
+        "correctes": [
+          2
+        ],
+        "explication": "Une interaction pharmacodynamique survient sans modification des concentrations plasmatiques.",
+        "source": {
+          "extrait": "Sans modifications des concentrations plasmatiques des médicaments en cause"
+        },
+        "difficulte": 1,
+        "tags": [
+          "définition"
+        ],
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-002",
+    "titre": "Patient parkinsonien traité pour des nausées",
+    "enonce": "Un patient atteint de maladie de Parkinson, traité par L-dopa, se voit prescrire du métoclopramide pour des nausées. Quelques jours plus tard, ses symptômes parkinsoniens s'aggravent.",
+    "questions": [
+      {
+        "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-002-q1",
+        "type": "multiple",
+        "enonce": "Concernant le métoclopramide :",
+        "options": [
+          "C'est un antiémétique",
+          "C'est un antagoniste des récepteurs dopaminergiques",
+          "Il réduit l'activité de la L-dopa",
+          "Il potentialise la L-dopa",
+          "C'est un agoniste dopaminergique"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Le métoclopramide, antiémétique antagoniste dopaminergique, réduit l'activité de la L-dopa.",
+        "source": {
+          "extrait": "Métoclopramide (antiémétique antagoniste des récepteurs dopaminergiques) réduction de l'activité de L-dopa"
+        },
+        "difficulte": 1,
+        "tags": [
+          "L-dopa"
+        ],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-002-q2",
+        "type": "unique",
+        "enonce": "Ce type d'interaction correspond à :",
+        "options": [
+          "Une synergie additive partielle",
+          "Un antagonisme partiel",
+          "Un antagonisme total",
+          "Une synergie renforçatrice",
+          "Une interaction pharmacocinétique"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "Le cours classe L-dopa + métoclopramide dans l'antagonisme partiel : l'effet est réduit sans être annulé.",
+        "source": {
+          "extrait": "Ex: L-dopa + Métoclopramide"
+        },
+        "difficulte": 1,
+        "tags": [
+          "antagonisme partiel"
+        ],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-002-q3",
+        "type": "multiple",
+        "enonce": "Conduites à tenir proposées par le cours pour gérer une interaction :",
+        "options": [
+          "Éviter la combinaison et remplacer un des produits par un autre interagissant moins",
+          "Surveiller l'interaction (clinique)",
+          "Ajuster les posologies",
+          "Connaître le mécanisme de l'interaction",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Toutes ces mesures figurent dans la gestion d'une interaction selon le cours.",
+        "source": {
+          "extrait": "Eviter la combinaison et remplacer un des produits par un autre interagissant moins"
+        },
+        "difficulte": 1,
+        "tags": [
+          "gestion"
+        ],
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-003",
+    "titre": "Surdosage aux opioïdes aux urgences",
+    "enonce": "Un patient est admis aux urgences pour un surdosage à l'héroïne. L'équipe administre de la naloxone.",
+    "questions": [
+      {
+        "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-003-q1",
+        "type": "unique",
+        "enonce": "La naloxone illustre :",
+        "options": [
+          "Une synergie additive",
+          "Un antagonisme partiel",
+          "Un antagonisme total",
+          "Une synergie renforçatrice",
+          "Un antagonisme fonctionnel"
+        ],
+        "correctes": [
+          2
+        ],
+        "explication": "La naloxone, antidote du surdosage aux opioïdes, est l'exemple d'antagonisme total du cours.",
+        "source": {
+          "extrait": "l'utilisation de la naloxone comme antidote en cas de surdosage aux opioïdes"
+        },
+        "difficulte": 1,
+        "tags": [
+          "antagonisme total"
+        ],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-003-q2",
+        "type": "multiple",
+        "enonce": "Dans l'antagonisme total :",
+        "options": [
+          "Les effets des deux médicaments se compensent totalement",
+          "L'effet global est nul",
+          "Il est utilisé surtout en toxicologie",
+          "L'effet de l'un est seulement réduit",
+          "L'effet global est supérieur à la somme des effets"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Antagonisme total : neutralisation, effet global nul, usage surtout en toxicologie (antidote). Une simple réduction définit l'antagonisme partiel.",
+        "source": {
+          "extrait": "l'effet global est nul."
+        },
+        "difficulte": 1,
+        "tags": [
+          "antagonisme total"
+        ],
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-004",
+    "titre": "Patient sous anticoagulant oral et IMAO",
+    "enonce": "Un patient traité par anticoagulant oral consulte : il a beaucoup modifié son alimentation. Un autre patient, traité par IMAO, demande quels aliments éviter. Les deux boivent régulièrement de l'alcool.",
+    "questions": [
+      {
+        "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-004-q1",
+        "type": "unique",
+        "enonce": "Chez le patient sous anticoagulant oral, une alimentation riche en vitamine K expose à :",
+        "options": [
+          "Un risque hémorragique",
+          "Un risque accru de thromboses",
+          "Une HTA fulminante",
+          "Une hypokaliémie",
+          "Une hypoglycémie"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "Teneur en vitamine K + anticoagulants oraux : risque accru de thromboses.",
+        "source": {
+          "extrait": "Teneur en vitamine K Anticoagulants oraux (risque accru de thromboses)"
+        },
+        "difficulte": 1,
+        "tags": [
+          "vitamine K"
+        ],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-004-q2",
+        "type": "unique",
+        "enonce": "Chez le patient sous IMAO, les aliments riches en tyramine exposent à :",
+        "options": [
+          "Une hypotension",
+          "Un risque d'HTA fulminante",
+          "Un risque de thromboses",
+          "Une somnolence",
+          "Une hyperkaliémie"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "Teneur en tyramine + IMAO : risque d'HTA fulminante.",
+        "source": {
+          "extrait": "Teneur en tyramine IMAO (risque d'HTA fulminante)"
+        },
+        "difficulte": 1,
+        "tags": [
+          "tyramine"
+        ],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacologie/13-interactions-pharmacodynamiques/cas-004-q3",
+        "type": "multiple",
+        "enonce": "Concernant l'alcool, le cours précise :",
+        "options": [
+          "Il doit être évité avec tous les médicaments qui réduisent la vigilance",
+          "Il expose à un risque de somnolence",
+          "Il expose à une réduction des réflexes",
+          "La prudence s'impose en cas de conduite automobile",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Toutes ces informations figurent dans la diapositive consacrée à l'alcool.",
+        "source": {
+          "extrait": "Risque de somnolence et réduction des réflexes."
+        },
+        "difficulte": 1,
+        "tags": [
+          "alcool"
+        ],
+        "origine": "genere"
+      }
+    ]
+  }
+]

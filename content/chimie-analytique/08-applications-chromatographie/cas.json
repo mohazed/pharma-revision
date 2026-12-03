@@ -1,0 +1,213 @@
+[
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/cas-001",
+    "titre": "Dosage d'un principe actif par étalonnage externe",
+    "enonce": "Au laboratoire de contrôle, on dose un principe actif M dans une solution. On injecte d'abord un volume V d'une solution de référence de M à 50 mg/L : aire Aréf = 2000. On injecte ensuite, sans modifier les réglages de l'appareil, le même volume V de la solution échantillon : aire Aéch = 1600.",
+    "questions": [
+      {
+        "id": "chimie-analytique/08-applications-chromatographie/cas-001-q1",
+        "type": "multiple",
+        "enonce": "La méthode utilisée :",
+        "options": [
+          "Est l'étalonnage externe",
+          "Compare deux chromatogrammes obtenus successivement",
+          "Exige le même volume injecté et le même facteur K",
+          "Utilise une substance non présente dans l'échantillon ajoutée à la solution",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Étalon analysé séparément, deux chromatogrammes successifs, même volume et même K : c'est l'étalonnage externe. Aucune substance n'est ajoutée à l'échantillon.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-analytique/08-applications-chromatographie/cas-001-q2",
+        "type": "unique",
+        "enonce": "La concentration de M dans l'échantillon vaut :",
+        "options": [
+          "40 mg/L",
+          "62,5 mg/L",
+          "50 mg/L",
+          "32 mg/L",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Céch = Créf × Aéch / Aréf = 50 × 1600 / 2000 = 40 mg/L.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-analytique/08-applications-chromatographie/cas-001-q3",
+        "type": "multiple",
+        "enonce": "Pour améliorer la précision de ce dosage, on peut :",
+        "options": [
+          "Tracer une courbe d'étalonnage avec une série de solutions étalons",
+          "Injecter des volumes égaux de chaque solution étalon",
+          "Utiliser une vanne à boucle d'échantillonnage ou un injecteur automatique",
+          "Modifier les conditions chromatographiques entre les deux injections",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "La courbe d'étalonnage (volumes égaux de plusieurs étalons) améliore la précision ; la vanne à boucle et l'injecteur automatique réduisent les erreurs de volume. Les conditions doivent au contraire rester invariantes.",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/cas-002",
+    "titre": "Dosage par étalonnage interne après extraction",
+    "enonce": "On dose une substance S dans un échantillon nécessitant une extraction puis une concentration avant injection. On ajoute, dès le début du traitement, un étalon interne E à la concentration CE = 25 mg/L. Un chromatogramme d'étalonnage a permis de déterminer K = Kéch / KE = 1,2. Sur le chromatogramme de l'échantillon : Aéch = 900 et AE = 1000.",
+    "questions": [
+      {
+        "id": "chimie-analytique/08-applications-chromatographie/cas-002-q1",
+        "type": "multiple",
+        "enonce": "L'étalon interne E choisi doit :",
+        "options": [
+          "Être absent de l'échantillon",
+          "Être pur et proche chimiquement et physiquement de S",
+          "Être inerte vis-à-vis de la phase mobile et des composés de l'échantillon",
+          "Donner un pic bien séparé de tous les autres pics",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Ce sont les critères de choix de l'étalon interne cités dans le cours (substance non présente dans l'échantillon, pure, proche, inerte, pic bien séparé, propriétés voisines vis-à-vis de la détection).",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-analytique/08-applications-chromatographie/cas-002-q2",
+        "type": "multiple",
+        "enonce": "L'ajout de l'étalon dès le début du traitement :",
+        "options": [
+          "Fait de l'étalon le témoin de la bonne réalisation de l'extraction et de la concentration",
+          "Est préférable selon le cours",
+          "Est interdit car l'étalon serait perdu",
+          "Rend inutile la mesure de AE",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Le cours recommande d'introduire l'étalon dès le début du traitement ; il devient le témoin de la bonne réalisation des étapes. AE reste indispensable au calcul.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-analytique/08-applications-chromatographie/cas-002-q3",
+        "type": "unique",
+        "enonce": "La concentration de S vaut :",
+        "options": [
+          "27 mg/L",
+          "22,5 mg/L",
+          "18,75 mg/L",
+          "33,3 mg/L",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Céch = K × CE × Aéch / AE = 1,2 × 25 × 900 / 1000 = 27 mg/L.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-analytique/08-applications-chromatographie/cas-002-q4",
+        "type": "multiple",
+        "enonce": "Avantages de cette méthode par rapport à l'étalonnage externe :",
+        "options": [
+          "Meilleure précision",
+          "Erreurs liées à l'injection minimisées",
+          "Risque de variation des conditions chromatographiques minimisé",
+          "Aucun étalon à choisir",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "L'étalonnage interne offre une meilleure précision et minimise erreurs d'injection et variations des conditions ; il exige néanmoins la recherche et le bon choix de l'étalon.",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "chimie-analytique/08-applications-chromatographie/cas-003",
+    "titre": "Choisir la méthode de dosage adaptée",
+    "enonce": "Un analyste doit réaliser trois analyses : (1) déterminer la proportion de chacun des constituants d'un mélange dont tous les solutés sont élués et détectés sous forme de pics bien séparés ; (2) doser une impureté présente à l'état de traces dans un échantillon, dont il possède le produit pur en quantité suffisante ; (3) identifier les substances présentes dans un mélange.",
+    "questions": [
+      {
+        "id": "chimie-analytique/08-applications-chromatographie/cas-003-q1",
+        "type": "unique",
+        "enonce": "Pour l'analyse (1), la méthode adaptée est :",
+        "options": [
+          "La normalisation interne",
+          "La méthode des ajouts dosés",
+          "L'analyse qualitative",
+          "L'étalonnage externe",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "La normalisation interne détermine la proportion de tous les constituants, à condition que tous les solutés soient élués et détectés en pics bien séparés.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-analytique/08-applications-chromatographie/cas-003-q2",
+        "type": "multiple",
+        "enonce": "Pour l'analyse (2), avec la méthode des ajouts dosés :",
+        "options": [
+          "On ajoute l'impureté elle-même en quantités croissantes et exactement connues",
+          "Seule l'aire du pic de l'impureté augmente",
+          "Une grande reproductibilité d'injection est nécessaire",
+          "On choisit un autre composé du mélange comme étalon",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Aux ajouts dosés, l'étalon est la substance à doser elle-même, ajoutée en quantités croissantes connues ; seul son pic augmente ; la reproductibilité d'injection doit être grande. Choisir un composé du mélange relève de la normalisation interne.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "chimie-analytique/08-applications-chromatographie/cas-003-q3",
+        "type": "multiple",
+        "enonce": "Pour l'analyse (3), l'analyste exploite :",
+        "options": [
+          "Les temps de rétention",
+          "Les volumes ou distances de rétention",
+          "Les aires des pics",
+          "Le facteur de réponse K",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "L'identification (analyse qualitative) repose sur les grandeurs de rétention : temps, volume ou distance de rétention.",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  }
+]

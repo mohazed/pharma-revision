@@ -115,18 +115,18 @@
       {
         "id": "pharmacologie/02-voies-administration/cas-02-q3",
         "type": "multiple",
-        "enonce": "Les critères de choix de la voie liés au malade, pertinents ici, sont :",
+        "enonce": "Les critères de choix de la voie liés au malade sont :",
         "options": [
-          "La localisation de la maladie",
-          "L'action locale ou générale recherchée",
+          "La localisation de la maladie et la diffusion du médicament",
           "L'observance et la facilité de prise",
           "La particularité du malade (enfant)",
+          "Le psychisme du malade",
           "Toutes les propositions sont correctes"
         ],
         "correctes": [
           4
         ],
-        "explication": "Tous ces critères figurent dans la colonne « en fonction du malade » des critères de choix du cours.",
+        "explication": "Tous ces critères figurent dans la colonne « en fonction du malade » des critères de choix du cours. L'action locale ou générale recherchée est, elle, un critère lié au médicament.",
         "difficulte": 2,
         "tags": [],
         "origine": "genere"

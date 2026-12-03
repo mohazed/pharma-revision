@@ -1,0 +1,2482 @@
+[
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-001",
+    "type": "multiple",
+    "enonce": "Concernant les interactions médicamenteuses en phase pharmacodynamique, selon l'introduction du cours :",
+    "options": [
+      "Elles résultent du mécanisme d'action",
+      "Elles sont communes à toutes les molécules d'une même classe pharmacologique",
+      "Elles sont souvent prévisibles",
+      "Elles sont bien étudiées dans les essais cliniques",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le cours énumère quatre caractéristiques : elles résultent du mécanisme d'action, sont communes à toutes les molécules d'une même classe pharmacologique, sont souvent prévisibles et bien étudiées dans les essais cliniques. Toutes les propositions sont donc correctes.",
+    "source": {
+      "page": 3,
+      "extrait": "Résultent du mécanisme d'action, Elles sont communes à toutes les molécules d'une même classe pharmacologique, Souvent prévisibles"
+    },
+    "difficulte": 1,
+    "tags": [
+      "introduction"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-002",
+    "type": "multiple",
+    "enonce": "Les interactions pharmacodynamiques :",
+    "options": [
+      "Sont propres à une seule molécule d'une classe pharmacologique",
+      "Sont communes à toutes les molécules d'une même classe pharmacologique",
+      "Sont souvent imprévisibles",
+      "Sont bien étudiées dans les essais cliniques",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1,
+      3
+    ],
+    "explication": "b et d sont justes. a) Faux : elles sont communes à toutes les molécules de la classe. c) Faux : elles sont souvent prévisibles, car elles résultent du mécanisme d'action.",
+    "source": {
+      "page": 3,
+      "extrait": "Elles sont communes à toutes les molécules d'une même classe pharmacologique, Souvent prévisibles, Bien étudiées dans les essais cliniques."
+    },
+    "difficulte": 1,
+    "tags": [
+      "introduction"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-003",
+    "type": "multiple",
+    "enonce": "Selon la définition du cours, une interaction médicamenteuse pharmacodynamique correspond à :",
+    "options": [
+      "Une modification de la pharmacodynamie d'un médicament",
+      "Une modification survenant lors de la prise concomitante d'un ou plusieurs autres médicaments",
+      "Une modification des concentrations plasmatiques des médicaments en cause",
+      "Une modification survenant sans modification des concentrations plasmatiques",
+      "Une modification du métabolisme hépatique du médicament"
+    ],
+    "correctes": [
+      0,
+      1,
+      3
+    ],
+    "explication": "a, b, d) Justes : c'est une modification de la pharmacodynamie lors de la prise concomitante d'autres médicaments, sans modification des concentrations plasmatiques. c) Faux : les concentrations plasmatiques ne sont pas modifiées. e) Faux : une modification du métabolisme relève de la phase pharmacocinétique.",
+    "source": {
+      "page": 4,
+      "extrait": "Modification de la pharmacodynamie d'un médicament lors de la prise concomitante d'un autre ou plusieurs autres médicaments (Sans modifications des concentrations plasmatiques"
+    },
+    "difficulte": 1,
+    "tags": [
+      "définition"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-004",
+    "type": "unique",
+    "enonce": "Au cours d'une interaction pharmacodynamique, les concentrations plasmatiques des médicaments en cause sont :",
+    "options": [
+      "Augmentées",
+      "Diminuées",
+      "Non modifiées",
+      "Annulées",
+      "Augmentées pour l'un et diminuées pour l'autre"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Par définition, l'interaction pharmacodynamique survient sans modification des concentrations plasmatiques des médicaments en cause.",
+    "source": {
+      "page": 4,
+      "extrait": "(Sans modifications des concentrations plasmatiques des médicaments en cause)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "définition"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-005",
+    "type": "multiple",
+    "enonce": "Selon la classification du cours, la synergie peut être :",
+    "options": [
+      "Additive parfaite",
+      "Additive partielle",
+      "Renforçatrice",
+      "Compétitive",
+      "Fonctionnelle"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La synergie est additive (a. parfaite, b. partielle) ou renforçatrice. Compétitif et fonctionnel sont des types d'antagonisme.",
+    "source": {
+      "page": 5,
+      "extrait": "1. SYNERGIE Additive a. Parfaite b. Partielle Renforçatrice"
+    },
+    "difficulte": 1,
+    "tags": [
+      "classification",
+      "synergie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-006",
+    "type": "multiple",
+    "enonce": "Selon la classification du cours, l'antagonisme peut être :",
+    "options": [
+      "Fonctionnel",
+      "Non compétitif",
+      "Compétitif",
+      "Renforçateur",
+      "Additif"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'antagonisme est fonctionnel, non compétitif ou compétitif. Renforçatrice et additive sont des types de synergie.",
+    "source": {
+      "page": 5,
+      "extrait": "2.ANTAGONISME Fonctionnel Non compétitif Compétitif"
+    },
+    "difficulte": 1,
+    "tags": [
+      "classification",
+      "antagonisme"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-007",
+    "type": "multiple",
+    "enonce": "La synergie se définit comme une augmentation des effets d'un médicament A par l'administration simultanée d'un médicament B, en :",
+    "options": [
+      "Rapidité",
+      "Intensité",
+      "Durée",
+      "Concentration plasmatique",
+      "Volume de distribution"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La synergie est une augmentation des effets en rapidité, en intensité ou en durée. Les concentrations plasmatiques et la distribution relèvent de la pharmacocinétique.",
+    "source": {
+      "page": 6,
+      "extrait": "Augmentation des effets en rapidité, en intensité ou en durée par l'administration simultanée d'un médicament B"
+    },
+    "difficulte": 1,
+    "tags": [
+      "synergie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-008",
+    "type": "unique",
+    "enonce": "Les substances qui, en se fixant sur un récepteur, entraînent sa stimulation sont appelées :",
+    "options": [
+      "Antagonistes",
+      "Agonistes",
+      "Antidotes",
+      "Inhibiteurs enzymatiques",
+      "Inducteurs enzymatiques"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours définit les agonistes comme les substances qui, en se fixant sur un récepteur, entraînent sa stimulation.",
+    "source": {
+      "page": 7,
+      "extrait": "Les substances qui en se fixant sur un récepteur entraînent sa stimulation sont appelées agonistes de ce récepteur."
+    },
+    "difficulte": 1,
+    "tags": [
+      "rappel",
+      "agoniste"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-009",
+    "type": "multiple",
+    "enonce": "La liaison molécule-récepteur est caractérisée par deux paramètres essentiels :",
+    "options": [
+      "L'activité intrinsèque (efficacité)",
+      "L'affinité",
+      "La biodisponibilité",
+      "La clairance",
+      "La demi-vie"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Les deux paramètres essentiels sont l'activité intrinsèque ou efficacité (α) et l'affinité. Biodisponibilité, clairance et demi-vie sont des paramètres pharmacocinétiques.",
+    "source": {
+      "page": 7,
+      "extrait": "La liaison molécule-récepteur est caractérisée par 2 paramètres essentiels: L'activité intrinsèque ou efficacité (α)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "rappel",
+      "activité intrinsèque",
+      "affinité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-010",
+    "type": "unique",
+    "enonce": "L'activité intrinsèque (α) d'un médicament est définie par le rapport :",
+    "options": [
+      "EM / Emax",
+      "Emax / EM",
+      "DE50 / Emax",
+      "−Log [DE50]",
+      "[A'] / [A]"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "α = EM / Emax, Emax étant l'effet dont l'intensité ne peut être dépassée. −Log [DE50] définit l'affinité (PD2) ; [A'] / [A] est le rapport x de déplacement des DE50.",
+    "source": {
+      "page": 8,
+      "extrait": "= EM / EMax"
+    },
+    "difficulte": 1,
+    "tags": [
+      "activité intrinsèque"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-011",
+    "type": "multiple",
+    "enonce": "Concernant l'activité intrinsèque (α) :",
+    "options": [
+      "Elle correspond à l'intensité de l'effet",
+      "Emax est l'effet dont l'intensité ne peut être dépassée",
+      "α = 1 caractérise un agoniste parfait",
+      "α = 0 caractérise un antagoniste",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le cours définit l'activité intrinsèque comme l'intensité de l'effet (α = EM/Emax), Emax étant l'effet maximal indépassable ; α = 1 : agoniste parfait ; α = 0 : antagoniste.",
+    "source": {
+      "page": 7,
+      "extrait": "Il s'agit de l'intensité de l'effet: α = Emax = effet dont l'intensité ne peut être dépassée"
+    },
+    "difficulte": 1,
+    "tags": [
+      "activité intrinsèque"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-012",
+    "type": "unique",
+    "enonce": "Un médicament dont l'activité intrinsèque est comprise entre 0 et 1 est :",
+    "options": [
+      "Un agoniste parfait",
+      "Un agoniste partiel",
+      "Un antagoniste",
+      "Un antagoniste irréversible",
+      "Un agoniste inverse"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Si 0 < α < 1, on a affaire à un agoniste partiel ; α = 1 : agoniste parfait ; α = 0 : antagoniste.",
+    "source": {
+      "page": 7,
+      "extrait": "si α < 1, on a affaire à un agoniste partiel"
+    },
+    "difficulte": 1,
+    "tags": [
+      "activité intrinsèque",
+      "agoniste partiel"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-013",
+    "type": "unique",
+    "enonce": "Une molécule dont l'activité intrinsèque α est égale à 0 est :",
+    "options": [
+      "Un agoniste parfait",
+      "Un agoniste partiel",
+      "Un antagoniste",
+      "Un agoniste entier",
+      "Un potentialisateur"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Si α = 0, on a affaire à un antagoniste : il possède une affinité mais une activité intrinsèque nulle.",
+    "source": {
+      "page": 7,
+      "extrait": "Si α = 0, on a affaire à un antagoniste"
+    },
+    "difficulte": 1,
+    "tags": [
+      "activité intrinsèque",
+      "antagoniste"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-014",
+    "type": "multiple",
+    "enonce": "Concernant l'agoniste partiel, d'après les courbes du rappel :",
+    "options": [
+      "Son activité intrinsèque est < 1",
+      "Son efficacité est inférieure à celle d'un agoniste entier",
+      "Son activité intrinsèque est égale à 1",
+      "Son effet maximal atteint l'Emax de l'agoniste entier",
+      "Son activité intrinsèque est nulle"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Un agoniste partiel a une activité intrinsèque < 1 ; son efficacité est donc inférieure à celle d'un agoniste entier (α = 1, qui atteint l'Emax).",
+    "source": {
+      "page": 9,
+      "extrait": "Un agoniste partiel est un agoniste dont l'activité intrinsèque est < 1"
+    },
+    "difficulte": 2,
+    "tags": [
+      "agoniste partiel"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-015",
+    "type": "multiple",
+    "enonce": "Concernant l'affinité d'un médicament pour son récepteur :",
+    "options": [
+      "Elle reflète l'aptitude du médicament à se fixer sur son récepteur",
+      "Elle est estimée par la DE50",
+      "Elle caractérise la puissance du médicament",
+      "Elle est estimée par l'Emax",
+      "Elle caractérise l'efficacité du médicament"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'affinité reflète l'aptitude à se fixer sur le récepteur, est estimée par la DE50 et caractérise la puissance. L'Emax et l'efficacité relèvent de l'activité intrinsèque.",
+    "source": {
+      "page": 10,
+      "extrait": "Reflète l'aptitude du médicament ou de l'agoniste à se fixer sur son récepteur. Estimée par la DE50; elle caractérise la puissance"
+    },
+    "difficulte": 1,
+    "tags": [
+      "affinité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-016",
+    "type": "unique",
+    "enonce": "L'affinité (PD2) se calcule par :",
+    "options": [
+      "PD2 = Log [DE50]",
+      "PD2 = −Log [DE50]",
+      "PD2 = EM / Emax",
+      "PD2 = −Log [BA]",
+      "PD2 = PAx + log (x − 1)"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Affinité = PD2 = −Log [DE50]. −Log [BA] définit le PA2 d'un antagoniste.",
+    "source": {
+      "page": 10,
+      "extrait": "Affinité = PD2 = - Log [ DE50 ]"
+    },
+    "difficulte": 1,
+    "tags": [
+      "affinité",
+      "PD2"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-017",
+    "type": "multiple",
+    "enonce": "Concernant le PD2 :",
+    "options": [
+      "Plus le PD2 est important, plus le médicament est puissant",
+      "Plus le PD2 est important, moins le médicament est puissant",
+      "Plus la DE50 est petite, plus le PD2 est élevé",
+      "Le PD2 caractérise l'activité intrinsèque",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      2
+    ],
+    "explication": "a) Juste : plus PD2 est important, plus le médicament est puissant. c) Juste : PD2 = −Log [DE50], donc une DE50 petite donne un PD2 élevé. d) Faux : le PD2 mesure l'affinité, pas l'activité intrinsèque.",
+    "source": {
+      "page": 10,
+      "extrait": "Plus PD2 est important et plus le médicament est puissant."
+    },
+    "difficulte": 2,
+    "tags": [
+      "PD2",
+      "puissance"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-018",
+    "type": "unique",
+    "enonce": "D'après les courbes de quatre agonistes A, B, C et D ayant le même Emax, la puissance est d'autant plus grande que :",
+    "options": [
+      "La CE50 est grande",
+      "La CE50 est petite",
+      "L'Emax est grand",
+      "L'Emax est petit",
+      "La pente est faible"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours indique : plus la CE50 est petite, plus la puissance est grande.",
+    "source": {
+      "page": 11,
+      "extrait": "Plus le CE50 est petit, plus la puissance est grande"
+    },
+    "difficulte": 1,
+    "tags": [
+      "puissance",
+      "CE50"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-019",
+    "type": "multiple",
+    "enonce": "Dans l'application du cours (courbes A, B, C, D), on conclut :",
+    "options": [
+      "Efficacité : A = C = D >> B",
+      "Puissance : B > A > C > D",
+      "B est le plus efficace",
+      "D est le plus puissant",
+      "A, C et D ont la même efficacité"
+    ],
+    "correctes": [
+      0,
+      1,
+      4
+    ],
+    "explication": "Le cours conclut : efficacité A = C = D >> B ; puissance B > A > C > D. B est donc le plus puissant mais le moins efficace ; D est le moins puissant.",
+    "source": {
+      "page": 12,
+      "extrait": "Efficacité : A=C=D >> B Puissance : B > A > C > D"
+    },
+    "difficulte": 2,
+    "tags": [
+      "efficacité",
+      "puissance",
+      "application"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-020",
+    "type": "unique",
+    "enonce": "Dans l'application du cours, le médicament B est à la fois :",
+    "options": [
+      "Le plus efficace et le plus puissant",
+      "Le moins efficace et le plus puissant",
+      "Le plus efficace et le moins puissant",
+      "Le moins efficace et le moins puissant",
+      "Aussi efficace que A, C et D"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Efficacité : A = C = D >> B (B est le moins efficace) ; puissance : B > A > C > D (B est le plus puissant). Puissance et efficacité sont donc deux notions distinctes.",
+    "source": {
+      "page": 12,
+      "extrait": "Efficacité : A=C=D >> B Puissance : B > A > C > D"
+    },
+    "difficulte": 3,
+    "tags": [
+      "efficacité",
+      "puissance",
+      "application"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-021",
+    "type": "multiple",
+    "enonce": "Concernant la synergie additive :",
+    "options": [
+      "Les deux médicaments agissent sur le même récepteur",
+      "Elle est parfaite si Effet (A+B) = effet (A) + effet (B)",
+      "Elle est partielle si Effet (A+B) < effet (A) + effet (B)",
+      "Elle est partielle si Effet (A+B) > effet (A) + effet (B)",
+      "Les deux médicaments agissent par des mécanismes différents"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La synergie additive implique une action sur le même récepteur ; parfaite : effet (A+B) = effet A + effet B ; partielle : effet (A+B) < effet A + effet B. Un effet supérieur à la somme, par des mécanismes différents, définit la synergie renforçatrice.",
+    "source": {
+      "page": 13,
+      "extrait": "A.Synergie additive: Action sur le même R"
+    },
+    "difficulte": 1,
+    "tags": [
+      "synergie additive"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-022",
+    "type": "unique",
+    "enonce": "L'association Salbutamol + Terbutaline est un exemple de :",
+    "options": [
+      "Synergie additive parfaite",
+      "Synergie additive partielle",
+      "Synergie renforçatrice",
+      "Antagonisme compétitif",
+      "Antagonisme fonctionnel"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Salbutamol + Terbutaline : bronchodilatation par stimulation des récepteurs bêta 2 adrénergiques des bronches, exemple de synergie additive parfaite.",
+    "source": {
+      "page": 13,
+      "extrait": "Exemple : Salbutamol + Terbutaline : bronchodilatation (par stimulation des récepteurs bêta 2 adrénergiques des bronches)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "synergie additive",
+      "salbutamol"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-023",
+    "type": "multiple",
+    "enonce": "Concernant l'association Salbutamol + Terbutaline :",
+    "options": [
+      "Elle provoque une bronchodilatation",
+      "Les deux médicaments stimulent les récepteurs bêta 2 adrénergiques des bronches",
+      "Effet (A+B) = effet (A) + effet (B)",
+      "Elle illustre une potentialisation",
+      "Elle illustre un antagonisme partiel"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "C'est une synergie additive parfaite : même récepteur (bêta 2 bronchique), effet (A+B) = effet A + effet B, d'où une bronchodilatation. La potentialisation (synergie renforçatrice) est illustrée par salbutamol + théophylline.",
+    "source": {
+      "page": 13,
+      "extrait": "Synergie additve parfaite: Effet (A+B) = effet (A) + effet (B) Exemple : Salbutamol + Terbutaline"
+    },
+    "difficulte": 2,
+    "tags": [
+      "synergie additive",
+      "salbutamol"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-024",
+    "type": "unique",
+    "enonce": "La coadministration de Diazépam et de Phénobarbital dans certains cas de crises convulsives sévères est un exemple de :",
+    "options": [
+      "Synergie additive parfaite",
+      "Synergie additive partielle",
+      "Synergie renforçatrice",
+      "Antagonisme total",
+      "Antagonisme non compétitif"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours cite Diazépam + Phénobarbital (crises convulsives sévères, épilepsie réfractaire) comme exemple de synergie additive partielle : effet (A+B) < effet A + effet B.",
+    "source": {
+      "page": 13,
+      "extrait": "Exp: Coadministration de Diazépam et de Phénobarbital dans certains cas de crises convulsives sévères ou d'épilepsie réfractaire."
+    },
+    "difficulte": 1,
+    "tags": [
+      "synergie additive",
+      "diazépam"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-025",
+    "type": "multiple",
+    "enonce": "La coadministration de Diazépam et de Phénobarbital :",
+    "options": [
+      "Est utilisée dans certains cas de crises convulsives sévères",
+      "Est utilisée dans l'épilepsie réfractaire",
+      "Donne un effet (A+B) inférieur à la somme des effets",
+      "Donne un effet (A+B) supérieur à la somme des effets",
+      "Illustre une synergie additive partielle"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explication": "a, b, c, e) Justes : synergie additive partielle, effet (A+B) < effet A + effet B, utilisée dans certaines crises convulsives sévères ou l'épilepsie réfractaire. d) Faux : un effet supérieur à la somme définit la potentialisation.",
+    "source": {
+      "page": 13,
+      "extrait": "Synergie additive partielle: Effet (A+B) < effet (A) + effet (B)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "synergie additive",
+      "diazépam"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-026",
+    "type": "multiple",
+    "enonce": "Concernant la synergie renforçatrice (potentialisation) :",
+    "options": [
+      "Effet (A+B) > effet A + effet B",
+      "Les deux médicaments agissent dans le même sens",
+      "Les deux médicaments agissent par des mécanismes différents",
+      "Les deux médicaments agissent sur le même récepteur",
+      "Effet (A+B) < effet A + effet B"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La potentialisation donne un effet (A+B) supérieur à la somme des effets ; les deux médicaments agissent dans le même sens mais par des mécanismes différents. L'action sur le même récepteur caractérise la synergie additive.",
+    "source": {
+      "page": 14,
+      "extrait": "Effet (A+B) > effet A + effet B Deux médicaments agissent dans le même sens, mais par des mécanismes différents."
+    },
+    "difficulte": 1,
+    "tags": [
+      "synergie renforçatrice"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-027",
+    "type": "unique",
+    "enonce": "Le terme « potentialisation » désigne :",
+    "options": [
+      "La synergie additive parfaite",
+      "La synergie additive partielle",
+      "La synergie renforçatrice",
+      "L'antagonisme partiel",
+      "L'antagonisme fonctionnel"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Le cours présente la « synergie renforçatrice (potentialisation) ».",
+    "source": {
+      "page": 14,
+      "extrait": "B. Synergie renforçatrice (potentialisation):"
+    },
+    "difficulte": 1,
+    "tags": [
+      "synergie renforçatrice"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-028",
+    "type": "unique",
+    "enonce": "L'association Salbutamol / Théophylline est un exemple de :",
+    "options": [
+      "Synergie additive parfaite",
+      "Synergie additive partielle",
+      "Synergie renforçatrice",
+      "Antagonisme compétitif réversible",
+      "Antagonisme fonctionnel"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Salbutamol (agoniste β2) et théophylline (inhibiteur de la phosphodiestérase) agissent dans le même sens par des mécanismes différents : potentialisation de la bronchodilatation.",
+    "source": {
+      "page": 14,
+      "extrait": "Exp : Association Salbutamol/Théophylline (agoniste ² / inhibition de la phosphodiestérase (enzyme)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "synergie renforçatrice",
+      "théophylline"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-029",
+    "type": "multiple",
+    "enonce": "Dans l'association Salbutamol / Théophylline :",
+    "options": [
+      "Le salbutamol est un agoniste β2",
+      "La théophylline inhibe la phosphodiestérase",
+      "L'inhibition de la phosphodiestérase entraîne une accumulation d'AMPc intracellulaire",
+      "L'accumulation d'AMPc entraîne un relâchement des fibres musculaires lisses des bronches",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le cours détaille : salbutamol agoniste β2, théophylline inhibitrice de la phosphodiestérase → accumulation de l'AMPc intracellulaire → relâchement des fibres musculaires lisses bronchiques, d'où potentialisation de la bronchodilatation pendant une crise d'asthme.",
+    "source": {
+      "page": 14,
+      "extrait": "cette inhibition va permettre une accumulation de l'AMPc intracellulaire avec relâchement des fibres musculaires lisses des bronches"
+    },
+    "difficulte": 2,
+    "tags": [
+      "synergie renforçatrice",
+      "théophylline",
+      "AMPc"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-030",
+    "type": "unique",
+    "enonce": "La théophylline augmente l'AMPc intracellulaire en :",
+    "options": [
+      "Stimulant les récepteurs β2",
+      "Inhibant la phosphodiestérase",
+      "Stimulant la phosphodiestérase",
+      "Bloquant les récepteurs muscariniques",
+      "Bloquant les récepteurs α adrénergiques"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La théophylline inhibe la phosphodiestérase (enzyme), ce qui permet l'accumulation de l'AMPc intracellulaire.",
+    "source": {
+      "page": 14,
+      "extrait": "inhibition de la phosphodiestérase (enzyme), cette inhibition va permettre une accumulation de l'AMPc intracellulaire"
+    },
+    "difficulte": 2,
+    "tags": [
+      "théophylline",
+      "AMPc"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-031",
+    "type": "unique",
+    "enonce": "L'association Salbutamol / Théophylline provoque, pendant une crise d'asthme :",
+    "options": [
+      "Une bronchoconstriction",
+      "Une potentialisation de la bronchodilatation",
+      "Une simple addition des effets bronchodilatateurs",
+      "Une neutralisation des effets",
+      "Une diminution de l'AMPc intracellulaire"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "L'association des 2 médicaments provoque une potentialisation de la bronchodilatation pendant une crise d'asthme (synergie renforçatrice, effet supérieur à la somme).",
+    "source": {
+      "page": 14,
+      "extrait": "l'association des 2 médicaments va provoquer une potentialisation de la bronchodilatation pendant une crise d'asthme."
+    },
+    "difficulte": 1,
+    "tags": [
+      "synergie renforçatrice",
+      "asthme"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-032",
+    "type": "multiple",
+    "enonce": "Distinguer synergie additive et synergie renforçatrice :",
+    "options": [
+      "La synergie additive suppose une action sur le même récepteur",
+      "La synergie renforçatrice suppose des mécanismes différents",
+      "Salbutamol + Terbutaline illustre la synergie renforçatrice",
+      "Salbutamol / Théophylline illustre la synergie additive",
+      "Dans la synergie renforçatrice, l'effet de l'association dépasse la somme des effets"
+    ],
+    "correctes": [
+      0,
+      1,
+      4
+    ],
+    "explication": "a, b, e) Justes. c) Faux : salbutamol + terbutaline (même récepteur β2) est une synergie additive parfaite. d) Faux : salbutamol / théophylline (mécanismes différents) est une synergie renforçatrice.",
+    "source": {
+      "page": 14,
+      "extrait": "Deux médicaments agissent dans le même sens, mais par des mécanismes différents."
+    },
+    "difficulte": 2,
+    "tags": [
+      "synergie additive",
+      "synergie renforçatrice"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-033",
+    "type": "multiple",
+    "enonce": "Il y a antagonisme quand l'activité d'un médicament A est, par l'administration simultanée d'un médicament B :",
+    "options": [
+      "Diminuée",
+      "Annulée",
+      "Augmentée en intensité",
+      "Augmentée en durée",
+      "Augmentée en rapidité"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "L'antagonisme correspond à une activité de A diminuée (antagonisme partiel) ou annulée (antagonisme total). Les augmentations d'effet définissent la synergie.",
+    "source": {
+      "page": 15,
+      "extrait": "Il y a antagonisme quand l'activité d'un médicament A est diminuée ou annulée par l'administration simultanée d'un médicament B."
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-034",
+    "type": "multiple",
+    "enonce": "Selon la nature de l'antagonisme :",
+    "options": [
+      "Si l'activité est diminuée, l'antagonisme est partiel",
+      "Si l'activité est annulée, l'antagonisme est total",
+      "Si l'activité est diminuée, l'antagonisme est total",
+      "Si l'activité est annulée, l'antagonisme est partiel",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Si l'activité est diminuée : antagonisme partiel ; si elle est annulée : antagonisme total.",
+    "source": {
+      "page": 15,
+      "extrait": "Si diminuée Antagonisme partiel Si annulée Antagonisme total"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme partiel",
+      "antagonisme total"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-035",
+    "type": "multiple",
+    "enonce": "Concernant l'antagonisme partiel :",
+    "options": [
+      "Un médicament bloque partiellement l'effet d'un autre",
+      "Il réduit l'intensité de l'effet de l'autre médicament",
+      "Il n'annule pas totalement son action",
+      "L'effet global est nul",
+      "Il est surtout utilisé en toxicologie comme antidote"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'antagonisme partiel bloque partiellement l'effet, réduit son intensité sans l'annuler totalement. L'effet global nul et l'usage comme antidote caractérisent l'antagonisme total.",
+    "source": {
+      "page": 16,
+      "extrait": "se produit lorsqu'un médicament bloque partiellement l'effet d'un autre, sans l'empêcher complètement."
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme partiel"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-036",
+    "type": "unique",
+    "enonce": "L'association L-dopa + Métoclopramide illustre :",
+    "options": [
+      "Une synergie additive",
+      "Une synergie renforçatrice",
+      "Un antagonisme partiel",
+      "Un antagonisme total",
+      "Un antagonisme fonctionnel"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Le cours cite L-dopa + Métoclopramide comme exemple d'antagonisme partiel : réduction de l'activité de la L-dopa.",
+    "source": {
+      "page": 16,
+      "extrait": "Ex: L-dopa + Métoclopramide (antiémétique antagoniste des récepteurs dopaminergiques) réduction de l'activité de L-dopa"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme partiel",
+      "L-dopa"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-037",
+    "type": "multiple",
+    "enonce": "Concernant l'association L-dopa + Métoclopramide :",
+    "options": [
+      "Le métoclopramide est un antiémétique",
+      "Le métoclopramide est un antagoniste des récepteurs dopaminergiques",
+      "Elle réduit l'activité de la L-dopa",
+      "Elle expose à un risque d'aggravation de la maladie de Parkinson",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le métoclopramide, antiémétique antagoniste des récepteurs dopaminergiques, réduit l'activité de la L-dopa, d'où le risque d'aggravation de la maladie de Parkinson.",
+    "source": {
+      "page": 16,
+      "extrait": "réduction de l'activité de L-dopa d'où le risque d'aggravation de la maladie de Parkinson."
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme partiel",
+      "L-dopa",
+      "métoclopramide"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-038",
+    "type": "multiple",
+    "enonce": "Concernant l'antagonisme total :",
+    "options": [
+      "Les effets des 2 médicaments se compensent totalement",
+      "L'effet global est nul",
+      "Il est utilisé surtout en toxicologie",
+      "Il permet d'annuler les effets toxiques d'un des produits (antidote)",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Dans l'antagonisme total, les effets se compensent totalement (neutralisation), l'effet global est nul ; en pratique, il est utilisé surtout en toxicologie comme antidote.",
+    "source": {
+      "page": 17,
+      "extrait": "lorsque les effets des 2 médicaments se compensent totalement (neutralisation de l'effet)  l'effet global est nul."
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme total"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-039",
+    "type": "unique",
+    "enonce": "L'utilisation de la naloxone en cas de surdosage aux opioïdes est un exemple de :",
+    "options": [
+      "Synergie additive",
+      "Antagonisme partiel",
+      "Antagonisme total",
+      "Antagonisme fonctionnel",
+      "Synergie renforçatrice"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "La naloxone, antidote en cas de surdosage aux opioïdes (héroïne, morphine), illustre l'antagonisme total : neutralisation de l'effet.",
+    "source": {
+      "page": 17,
+      "extrait": "Ex: l'utilisation de la naloxone comme antidote en cas de surdosage aux opioïdes (comme l'héroïne ou la morphine)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme total",
+      "naloxone"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-040",
+    "type": "multiple",
+    "enonce": "La naloxone :",
+    "options": [
+      "Est utilisée comme antidote",
+      "Est utilisée en cas de surdosage aux opioïdes",
+      "Peut être utilisée en cas de surdosage à l'héroïne ou à la morphine",
+      "Potentialise l'effet des opioïdes",
+      "Illustre un antagonisme partiel"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La naloxone est un antidote du surdosage aux opioïdes (héroïne, morphine) : exemple d'antagonisme total, non de potentialisation ni d'antagonisme partiel.",
+    "source": {
+      "page": 17,
+      "extrait": "l'utilisation de la naloxone comme antidote en cas de surdosage aux opioïdes"
+    },
+    "difficulte": 1,
+    "tags": [
+      "naloxone",
+      "antidote"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-041",
+    "type": "unique",
+    "enonce": "Dans la pratique courante, l'antagonisme total est utilisé surtout :",
+    "options": [
+      "En cardiologie",
+      "En toxicologie",
+      "En pneumologie",
+      "En neurologie",
+      "En endocrinologie"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours précise que cette association est utilisée surtout en toxicologie pour annuler les effets toxiques d'un des produits (antidote).",
+    "source": {
+      "page": 17,
+      "extrait": "Dans la pratique courante, cette association est utilisée surtout en toxicologie"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme total",
+      "toxicologie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-042",
+    "type": "multiple",
+    "enonce": "Selon le mécanisme de l'antagonisme :",
+    "options": [
+      "L'antagonisme compétitif se fait sur le même site du récepteur",
+      "L'antagonisme non compétitif fait intervenir 2 sites différents du récepteur",
+      "L'antagonisme fonctionnel fait intervenir 2 récepteurs différents",
+      "L'antagonisme compétitif peut être réversible ou irréversible",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Compétitif : même site du récepteur (réversible ou irréversible) ; non compétitif : 2 sites différents dans le récepteur ; fonctionnel : 2 récepteurs différents.",
+    "source": {
+      "page": 18,
+      "extrait": "Compétitif (même site dans le R) Non compétitif (02 sites différents dans le R) Fonctionnel: (02 R différents)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "mécanisme",
+      "antagonisme"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-043",
+    "type": "unique",
+    "enonce": "L'antagonisme dans lequel l'agoniste et l'antagoniste agissent sur deux récepteurs différents est :",
+    "options": [
+      "Compétitif réversible",
+      "Compétitif irréversible",
+      "Non compétitif",
+      "Fonctionnel",
+      "Total"
+    ],
+    "correctes": [
+      3
+    ],
+    "explication": "L'antagonisme fonctionnel fait intervenir 2 récepteurs différents. Le non compétitif fait intervenir 2 sites différents d'un même récepteur.",
+    "source": {
+      "page": 18,
+      "extrait": "Fonctionnel: (02 R différents)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme fonctionnel"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-044",
+    "type": "multiple",
+    "enonce": "Concernant l'agoniste et l'antagoniste :",
+    "options": [
+      "L'agoniste possède une affinité et une activité intrinsèque",
+      "L'antagoniste possède une affinité",
+      "L'antagoniste a une activité intrinsèque nulle",
+      "L'antagoniste n'a pas d'affinité pour le récepteur",
+      "L'agoniste a une activité intrinsèque nulle"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Agoniste : affinité et activité intrinsèque ; antagoniste : affinité, activité intrinsèque nulle (affinité sans efficacité = antagoniste compétitif).",
+    "source": {
+      "page": 19,
+      "extrait": "Agoniste : affinité, activité intrinsèque. Antagoniste : affinité , activité intrinsèque nulle."
+    },
+    "difficulte": 1,
+    "tags": [
+      "agoniste",
+      "antagoniste"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-045",
+    "type": "multiple",
+    "enonce": "Concernant l'antagonisme compétitif réversible :",
+    "options": [
+      "Il se fait via les mêmes sites des récepteurs",
+      "L'affinité de l'agoniste pour son récepteur est diminuée",
+      "Il est surmontable par augmentation de la concentration de l'agoniste",
+      "L'effet maximal est diminué",
+      "L'affinité de l'agoniste n'est pas modifiée"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Antagonisme compétitif réversible : mêmes sites, affinité de l'agoniste diminuée, surmontable par augmentation de la concentration d'agoniste ; l'effet maximal reste le même (activité intrinsèque maintenue).",
+    "source": {
+      "page": 19,
+      "extrait": "Via les mêmes sites des récepteurs L'affinité de l'agoniste pour son récepteur est diminuée Surmontable par augmentation de [C] de l'agoniste"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme compétitif réversible"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-046",
+    "type": "multiple",
+    "enonce": "Dans l'antagonisme compétitif réversible, en notant PD2A l'affinité de l'agoniste seul et PD2AB l'affinité en présence de l'antagoniste :",
+    "options": [
+      "PD2AB < PD2A",
+      "PD2AB = PD2A",
+      "Effet AB max = Effet A max",
+      "Effet AB max < Effet A max",
+      "L'activité intrinsèque est maintenue"
+    ],
+    "correctes": [
+      0,
+      2,
+      4
+    ],
+    "explication": "PD2AB < PD2A : affinité diminuée ; Effet AB max = Effet A max : activité intrinsèque maintenue. PD2AB = PD2A et Effet AB max < Effet A max caractérisent l'antagonisme non compétitif.",
+    "source": {
+      "page": 19,
+      "extrait": "PD2AB < PD2A ----affinité diminuée Effet AB max = Effet A max -----activité intrinsèque maintenue"
+    },
+    "difficulte": 2,
+    "tags": [
+      "antagonisme compétitif réversible",
+      "PD2"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-047",
+    "type": "unique",
+    "enonce": "Le couple Dobutamine / Acébutolol est cité comme exemple de :",
+    "options": [
+      "Synergie additive",
+      "Antagonisme compétitif réversible",
+      "Antagonisme compétitif irréversible",
+      "Antagonisme non compétitif",
+      "Antagonisme fonctionnel"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Dobutamine (agoniste β1) / Acébutolol (antagoniste β1) : exemple d'antagonisme compétitif réversible.",
+    "source": {
+      "page": 19,
+      "extrait": "Exp: Dobutamine/Acébutolol (agoniste 1/antagoniste 1)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme compétitif réversible",
+      "dobutamine"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-048",
+    "type": "multiple",
+    "enonce": "Concernant les courbes effet/log dose dans l'antagonisme compétitif réversible :",
+    "options": [
+      "Les courbes ont une forme identique",
+      "La courbe de l'agoniste est déplacée vers la droite en présence de l'antagoniste",
+      "L'intensité de l'effet maximal reste la même",
+      "Le déplacement est exprimé par x = [A'] / [A]",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Les courbes ont une forme identique, l'Emax reste le même ; la courbe A/B est décalée (DE50 A' > DE50 A), le déplacement étant x = [A'] / [A].",
+    "source": {
+      "page": 20,
+      "extrait": "Les courbes ont une forme identique L'affinité PD2 de l'agoniste pour son récepteur est diminuée"
+    },
+    "difficulte": 2,
+    "tags": [
+      "antagonisme compétitif réversible",
+      "courbes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-049",
+    "type": "unique",
+    "enonce": "Dans l'antagonisme compétitif réversible, le déplacement de la DE50 est noté :",
+    "options": [
+      "x = [A] / [A']",
+      "x = [A'] / [A]",
+      "x = EM / Emax",
+      "x = −Log [BA]",
+      "x = PD2A − PD2AB"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours note X = [A'] / [A], rapport des DE50 de l'agoniste en présence (A') et en absence (A) de l'antagoniste.",
+    "source": {
+      "page": 20,
+      "extrait": "X = [A'] / [A]"
+    },
+    "difficulte": 2,
+    "tags": [
+      "déplacement",
+      "DE50"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-050",
+    "type": "unique",
+    "enonce": "L'exemple illustrant l'antagonisme compétitif réversible au niveau des récepteurs muscariniques est :",
+    "options": [
+      "Acétylcholine / atropine",
+      "Acétylcholine / anesthésiques locaux",
+      "Insuline / glucagon",
+      "Phénoxybenzamine / récepteurs α",
+      "Salbutamol / théophylline"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le schéma de l'antagonisme compétitif réversible montre l'acétylcholine et l'atropine en compétition sur les récepteurs muscariniques : l'atropine n'a pas d'action pharmacologique.",
+    "source": {
+      "page": 21,
+      "extrait": "acétylcholine Récepteurs muscariniques atropine A. Antagonisme compétitif réversible"
+    },
+    "difficulte": 2,
+    "tags": [
+      "antagonisme compétitif réversible",
+      "atropine"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-051",
+    "type": "multiple",
+    "enonce": "Sur le schéma acétylcholine / atropine au niveau des récepteurs muscariniques :",
+    "options": [
+      "L'acétylcholine entraîne une action pharmacologique",
+      "L'atropine n'entraîne pas d'action pharmacologique",
+      "Il s'agit d'un antagonisme compétitif réversible",
+      "Il s'agit d'un antagonisme non compétitif",
+      "L'atropine agit sur un récepteur différent de celui de l'acétylcholine"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Acétylcholine : action pharmacologique ; atropine fixée sur le même récepteur muscarinique : pas d'action pharmacologique. C'est un antagonisme compétitif réversible (même récepteur).",
+    "source": {
+      "page": 21,
+      "extrait": "Action pharmacologique Pas d'action pharmacologique acétylcholine Récepteurs muscariniques atropine"
+    },
+    "difficulte": 2,
+    "tags": [
+      "atropine",
+      "acétylcholine"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-052",
+    "type": "unique",
+    "enonce": "« Affinité sans efficacité » caractérise :",
+    "options": [
+      "Un agoniste parfait",
+      "Un agoniste partiel",
+      "Un antagoniste compétitif",
+      "Un antagoniste fonctionnel",
+      "Un potentialisateur"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Le cours indique : affinité sans efficacité = antagoniste compétitif.",
+    "source": {
+      "page": 19,
+      "extrait": "Affinité sans efficacité = antagoniste compétitif."
+    },
+    "difficulte": 2,
+    "tags": [
+      "antagoniste compétitif"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-053",
+    "type": "multiple",
+    "enonce": "Concernant l'antagonisme compétitif irréversible :",
+    "options": [
+      "A et B occupent le même récepteur",
+      "La liaison de l'antagoniste est irréversible",
+      "Les récepteurs deviennent plus rares et l'effet est diminué",
+      "Il est insurmontable par augmentation de la concentration de l'agoniste",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Dans l'antagonisme compétitif irréversible, A et B occupent le même récepteur, la liaison de l'antagoniste est irréversible, les récepteurs disponibles sont plus rares (effet diminué) et l'augmentation de la concentration de l'agoniste ne permet pas de déplacer l'antagoniste : insurmontable.",
+    "source": {
+      "page": 22,
+      "extrait": "A et B occupent le même récepteur. Liaison de l'antagoniste irréversible."
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme compétitif irréversible"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-054",
+    "type": "unique",
+    "enonce": "Dans l'antagonisme compétitif irréversible, l'augmentation de la concentration de l'agoniste :",
+    "options": [
+      "Permet de déplacer l'antagoniste",
+      "Ne permet pas de déplacer l'antagoniste",
+      "Restaure l'effet maximal",
+      "Augmente le nombre de récepteurs disponibles",
+      "Rend l'antagonisme réversible"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "L'augmentation de la concentration de l'agoniste ne permet pas de déplacer l'antagoniste : l'antagonisme est insurmontable.",
+    "source": {
+      "page": 22,
+      "extrait": "Augmentation de la concentration de l'agoniste ne permet pas de déplacer l'antagoniste  insurmontable"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme compétitif irréversible"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-055",
+    "type": "unique",
+    "enonce": "La phénoxybenzamine est citée comme exemple d'antagonisme :",
+    "options": [
+      "Compétitif réversible",
+      "Compétitif irréversible",
+      "Non compétitif",
+      "Fonctionnel",
+      "Partiel par effet antiémétique"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le phénoxybenzamine bloque les récepteurs α adrénergiques : exemple d'antagonisme compétitif irréversible.",
+    "source": {
+      "page": 22,
+      "extrait": "Exp : Le phénoxybenzamine bloque les récepteurs α adrénergiques."
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme compétitif irréversible",
+      "phénoxybenzamine"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-056",
+    "type": "unique",
+    "enonce": "La phénoxybenzamine bloque :",
+    "options": [
+      "Les récepteurs β1 adrénergiques",
+      "Les récepteurs β2 adrénergiques",
+      "Les récepteurs α adrénergiques",
+      "Les récepteurs muscariniques",
+      "Les récepteurs dopaminergiques"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Le phénoxybenzamine bloque les récepteurs α adrénergiques (antagonisme compétitif irréversible).",
+    "source": {
+      "page": 23,
+      "extrait": "phénoxybenzamine Récepteurs alpha-adrénergiques B. Antagonisme compétitif irréversible"
+    },
+    "difficulte": 1,
+    "tags": [
+      "phénoxybenzamine"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-057",
+    "type": "multiple",
+    "enonce": "Comparer l'antagonisme compétitif réversible et irréversible :",
+    "options": [
+      "Dans les deux cas, agoniste et antagoniste occupent le même récepteur",
+      "Le réversible est surmontable par augmentation de la concentration de l'agoniste",
+      "L'irréversible est insurmontable",
+      "Dans le réversible, l'effet maximal reste le même",
+      "Dans l'irréversible, l'effet maximal reste toujours le même"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "a, b, c, d) Justes. e) Faux : dans l'irréversible, les récepteurs deviennent plus rares et l'effet est diminué.",
+    "source": {
+      "page": 22,
+      "extrait": "Récepteurs plus rares ; effet diminué"
+    },
+    "difficulte": 2,
+    "tags": [
+      "antagonisme compétitif réversible",
+      "antagonisme compétitif irréversible"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-058",
+    "type": "multiple",
+    "enonce": "Concernant l'antagonisme non compétitif :",
+    "options": [
+      "Il se fait via des sites de fixation différents",
+      "L'affinité de l'agoniste pour son récepteur n'est pas modifiée",
+      "Il n'est pas surmontable par augmentation de la concentration de l'agoniste",
+      "L'activité intrinsèque est diminuée",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Antagonisme non compétitif : sites de fixation différents, affinité non modifiée (PD2A = PD2AB), non surmontable, activité intrinsèque diminuée (Effet AB max < Effet A max).",
+    "source": {
+      "page": 24,
+      "extrait": "Via des sites de fixation différents L'affinité de l'agoniste pour son récepteur n'est pas modifiée"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme non compétitif"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-059",
+    "type": "multiple",
+    "enonce": "Dans l'antagonisme non compétitif :",
+    "options": [
+      "PD2A = PD2AB",
+      "PD2AB < PD2A",
+      "Effet AB max < Effet A max",
+      "Effet AB max = Effet A max",
+      "L'affinité est non modifiée"
+    ],
+    "correctes": [
+      0,
+      2,
+      4
+    ],
+    "explication": "PD2A = PD2AB : affinité non modifiée ; Effet AB max < Effet A max : activité intrinsèque diminuée. Les propositions b et d caractérisent l'antagonisme compétitif réversible.",
+    "source": {
+      "page": 24,
+      "extrait": "PD2A = PD2AB ------affinité non modifiée Effet AB max < Effet A max ------activité intrinsèque diminuée"
+    },
+    "difficulte": 2,
+    "tags": [
+      "antagonisme non compétitif",
+      "PD2"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-060",
+    "type": "unique",
+    "enonce": "L'association acétylcholine + anesthésiques locaux est un exemple d'antagonisme :",
+    "options": [
+      "Compétitif réversible",
+      "Compétitif irréversible",
+      "Non compétitif",
+      "Fonctionnel",
+      "Total utilisé comme antidote"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Les anesthésiques locaux insensibilisent les récepteurs de l'acétylcholine : antagonisme non compétitif.",
+    "source": {
+      "page": 24,
+      "extrait": "Exemple: Ach + anesthésiques locaux Les anesthésiques locaux : insensibilisation de ces récepteurs----antagoniste non compétitif"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme non compétitif",
+      "anesthésiques locaux"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-061",
+    "type": "unique",
+    "enonce": "Les anesthésiques locaux antagonisent l'acétylcholine par :",
+    "options": [
+      "Compétition sur le même site du récepteur",
+      "Insensibilisation des récepteurs",
+      "Stimulation d'un récepteur aux effets opposés",
+      "Inhibition de la phosphodiestérase",
+      "Liaison irréversible au site de l'acétylcholine"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours indique : les anesthésiques locaux insensibilisent ces récepteurs, ce sont des antagonistes non compétitifs.",
+    "source": {
+      "page": 24,
+      "extrait": "Les anesthésiques locaux : insensibilisation de ces récepteurs----antagoniste non compétitif"
+    },
+    "difficulte": 2,
+    "tags": [
+      "anesthésiques locaux"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-062",
+    "type": "multiple",
+    "enonce": "Sur la courbe effet/log C de l'antagonisme non compétitif :",
+    "options": [
+      "L'effet maximal de l'agoniste + antagoniste est diminué",
+      "L'effet maximal reste égal à 100 %",
+      "La courbe agoniste + antagoniste plafonne en dessous de celle de l'agoniste seul",
+      "Les courbes ont une forme strictement identique avec le même Emax",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      2
+    ],
+    "explication": "En présence de l'antagoniste non compétitif, l'Emax est abaissé (activité intrinsèque diminuée) : la courbe plafonne plus bas que celle de l'agoniste seul. Des courbes identiques de même Emax caractérisent l'antagonisme compétitif réversible.",
+    "source": {
+      "page": 24,
+      "extrait": "Effet AB max < Effet A max ------activité intrinsèque diminuée"
+    },
+    "difficulte": 2,
+    "tags": [
+      "antagonisme non compétitif",
+      "courbes"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-063",
+    "type": "multiple",
+    "enonce": "Un antagonisme est surmontable par augmentation de la concentration de l'agoniste dans le cas de l'antagonisme :",
+    "options": [
+      "Compétitif réversible",
+      "Compétitif irréversible",
+      "Non compétitif",
+      "Acétylcholine + anesthésiques locaux",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Seul l'antagonisme compétitif réversible est surmontable. L'irréversible est insurmontable et le non compétitif n'est pas surmontable (ACh + anesthésiques locaux en est l'exemple).",
+    "source": {
+      "page": 19,
+      "extrait": "Surmontable par augmentation de [C] de l'agoniste"
+    },
+    "difficulte": 2,
+    "tags": [
+      "surmontable",
+      "antagonisme"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-064",
+    "type": "multiple",
+    "enonce": "L'affinité de l'agoniste pour son récepteur est diminuée dans l'antagonisme :",
+    "options": [
+      "Compétitif réversible",
+      "Compétitif irréversible",
+      "Non compétitif",
+      "Acétylcholine + anesthésiques locaux",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "L'affinité est diminuée dans l'antagonisme compétitif réversible et dans le compétitif irréversible. Elle n'est pas modifiée dans le non compétitif, dont ACh + anesthésiques locaux est l'exemple.",
+    "source": {
+      "page": 22,
+      "extrait": "Liaison de l'antagoniste irréversible. Affinité diminuée"
+    },
+    "difficulte": 3,
+    "tags": [
+      "affinité",
+      "antagonisme"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-065",
+    "type": "multiple",
+    "enonce": "Concernant l'antagonisme fonctionnel (physiologique) :",
+    "options": [
+      "A et B agissent sur la même fonction physiologique mais en sens inverse",
+      "A et B agissent sur des récepteurs différents",
+      "Les effets biologiques sont opposés",
+      "A et B se fixent sur le même site du même récepteur",
+      "Il est aussi appelé antagonisme physiologique"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explication": "a, b, c, e) Justes : action sur la même fonction en sens inverse, via des récepteurs différents, effets biologiques opposés ; il est dit fonctionnel ou physiologique. d) Faux : le même site caractérise l'antagonisme compétitif.",
+    "source": {
+      "page": 25,
+      "extrait": "A et B ont une action sur la même fonction physiologique mais en sens inverse. Récepteurs différents. Effets biologiques opposés"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme fonctionnel"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-066",
+    "type": "multiple",
+    "enonce": "Le cours cite comme exemples d'antagonisme fonctionnel :",
+    "options": [
+      "Insuline / glucagon",
+      "Système nerveux sympathique et système nerveux parasympathique",
+      "Acétylcholine / atropine",
+      "Dobutamine / acébutolol",
+      "Acétylcholine / anesthésiques locaux"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Exemples d'antagonisme fonctionnel : insuline / glucagon ; SN sympathique et SN parasympathique. Acétylcholine/atropine et dobutamine/acébutolol sont des antagonismes compétitifs réversibles ; ACh/anesthésiques locaux, un non compétitif.",
+    "source": {
+      "page": 25,
+      "extrait": "Exemples: Insuline / glucagon SN sympathique et SN parasympathique"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme fonctionnel",
+      "insuline"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-067",
+    "type": "unique",
+    "enonce": "Insuline et glucagon illustrent un antagonisme :",
+    "options": [
+      "Compétitif réversible",
+      "Compétitif irréversible",
+      "Non compétitif",
+      "Fonctionnel",
+      "Partiel par insensibilisation"
+    ],
+    "correctes": [
+      3
+    ],
+    "explication": "Insuline / glucagon : même fonction physiologique, sens inverse, récepteurs différents : antagonisme fonctionnel (physiologique).",
+    "source": {
+      "page": 25,
+      "extrait": "D. Antagonisme fonctionnel (physiologique)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "antagonisme fonctionnel"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-068",
+    "type": "multiple",
+    "enonce": "Concernant la caractérisation des antagonistes :",
+    "options": [
+      "BA est la concentration de l'antagoniste qui provoque un déplacement égal à 2 de la DE50",
+      "Bx est la concentration de l'antagoniste qui provoque un déplacement x de la DE50",
+      "PA2 = −Log [BA]",
+      "PAx = −Log [Bx]",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le cours définit BA (déplacement de 2 de la DE50), Bx (déplacement x), PA2 = −Log [BA] et PAx = −Log [Bx].",
+    "source": {
+      "page": 26,
+      "extrait": "BA : concentration de l'antagoniste qui provoque un déplacement égal à 2 de la DE50."
+    },
+    "difficulte": 2,
+    "tags": [
+      "PA2",
+      "caractérisation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-069",
+    "type": "unique",
+    "enonce": "La relation entre PA2 et PAx est :",
+    "options": [
+      "PA2 = PAx − log (x − 1)",
+      "PA2 = PAx + log (x − 1)",
+      "PA2 = PAx + log (x + 1)",
+      "PA2 = PAx × log x",
+      "PA2 = −Log [Bx]"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours donne : PA2 = PAx + log (x – 1).",
+    "source": {
+      "page": 26,
+      "extrait": "PA2 = PAx + log (x – 1)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "PA2",
+      "PAx"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-070",
+    "type": "unique",
+    "enonce": "Parmi plusieurs antagonistes, le plus puissant est celui qui a :",
+    "options": [
+      "Le PA2 le plus faible",
+      "Le PA2 le plus élevé",
+      "La BA la plus élevée",
+      "L'activité intrinsèque la plus élevée",
+      "Le PD2 le plus faible"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "L'antagoniste ayant le PA2 le plus élevé est le plus puissant. Comme PA2 = −Log [BA], cela correspond à la BA la plus faible.",
+    "source": {
+      "page": 26,
+      "extrait": "L'antagoniste ayant le PA2 le plus élevé, est l'antagoniste le plus puissant."
+    },
+    "difficulte": 1,
+    "tags": [
+      "PA2",
+      "puissance"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-071",
+    "type": "multiple",
+    "enonce": "Un antagoniste X a un PA2 de 8 et un antagoniste Y un PA2 de 6. On peut affirmer :",
+    "options": [
+      "X est plus puissant que Y",
+      "Y est plus puissant que X",
+      "La BA de X est plus faible que celle de Y",
+      "La BA de X est plus élevée que celle de Y",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      2
+    ],
+    "explication": "L'antagoniste au PA2 le plus élevé (X) est le plus puissant. PA2 = −Log [BA] : un PA2 plus grand correspond à une BA plus faible.",
+    "source": {
+      "page": 26,
+      "extrait": "PA2 = - Log [BA]"
+    },
+    "difficulte": 3,
+    "tags": [
+      "PA2",
+      "puissance"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-072",
+    "type": "multiple",
+    "enonce": "Concernant les interactions pharmacodynamiques avec l'alimentation :",
+    "options": [
+      "Les aliments riches en vitamine K interagissent avec les anticoagulants oraux",
+      "Cette interaction expose à un risque accru de thromboses",
+      "Les aliments riches en tyramine interagissent avec les IMAO",
+      "L'association tyramine + IMAO expose à un risque d'HTA fulminante",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le cours cite : teneur en vitamine K / anticoagulants oraux (risque accru de thromboses) ; teneur en tyramine / IMAO (risque d'HTA fulminante).",
+    "source": {
+      "page": 27,
+      "extrait": "Teneur en vitamine K Anticoagulants oraux (risque accru de thromboses) Teneur en tyramine IMAO (risque d'HTA fulminante)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "alimentation",
+      "vitamine K",
+      "tyramine"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-073",
+    "type": "unique",
+    "enonce": "Chez un patient sous anticoagulant oral, un apport alimentaire riche en vitamine K expose à :",
+    "options": [
+      "Un risque hémorragique accru",
+      "Un risque accru de thromboses",
+      "Une HTA fulminante",
+      "Une hypoglycémie",
+      "Une somnolence"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Teneur en vitamine K + anticoagulants oraux : risque accru de thromboses.",
+    "source": {
+      "page": 27,
+      "extrait": "Teneur en vitamine K Anticoagulants oraux (risque accru de thromboses)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "vitamine K",
+      "anticoagulants oraux"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-074",
+    "type": "unique",
+    "enonce": "Chez un patient traité par IMAO, une alimentation riche en tyramine expose à :",
+    "options": [
+      "Un risque accru de thromboses",
+      "Une hypotension sévère",
+      "Un risque d'HTA fulminante",
+      "Une hyperkaliémie",
+      "Une hypoglycémie"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Teneur en tyramine + IMAO : risque d'HTA fulminante.",
+    "source": {
+      "page": 27,
+      "extrait": "Teneur en tyramine IMAO (risque d'HTA fulminante)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "tyramine",
+      "IMAO"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-075",
+    "type": "multiple",
+    "enonce": "Concernant les interactions pharmacodynamiques avec l'alcool :",
+    "options": [
+      "L'alcool doit être évité avec tous les médicaments qui réduisent la vigilance",
+      "Il existe un risque de somnolence",
+      "Il existe un risque de réduction des réflexes",
+      "La prudence s'impose en cas de conduite automobile ou d'utilisation de machines",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "L'alcool doit être évité avec tous les médicaments qui réduisent la vigilance : risque de somnolence et réduction des réflexes, prudence en cas de conduite automobile ou d'utilisation de machines.",
+    "source": {
+      "page": 28,
+      "extrait": "L'alcool doit être évité avec tous les médicaments qui réduisent la vigilance."
+    },
+    "difficulte": 1,
+    "tags": [
+      "alcool"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-076",
+    "type": "multiple",
+    "enonce": "Parmi les outils de détection des interactions cités dans le cours :",
+    "options": [
+      "Vidal expert",
+      "Thériaque",
+      "Prescrire",
+      "Stockley's drug interactions",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le cours cite comme outils de détection : Vidal expert, Thériaque, Prescrire, Stockley's drug interactions, Thesaurus et Drugs.com.",
+    "source": {
+      "page": 29,
+      "extrait": "OUTILS DE DÉTECTION Vidal expert Thériaque Prescrire Stockley's drug interactions Thesaurus"
+    },
+    "difficulte": 1,
+    "tags": [
+      "outils de détection"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-077",
+    "type": "multiple",
+    "enonce": "Outils de détection des interactions cités dans le cours :",
+    "options": [
+      "Thesaurus",
+      "Drugs.com",
+      "Thériaque",
+      "Vidal expert",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Thesaurus, Drugs.com, Thériaque et Vidal expert figurent tous parmi les outils de détection cités.",
+    "source": {
+      "page": 29,
+      "extrait": "Thesaurus GESTION D'UNE INTERACTION Drugs.com"
+    },
+    "difficulte": 1,
+    "tags": [
+      "outils de détection"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-078",
+    "type": "multiple",
+    "enonce": "Pour gérer une interaction, le cours propose de :",
+    "options": [
+      "Éviter la combinaison et remplacer un des produits par un autre interagissant moins",
+      "Espacer les prises",
+      "Surveiller l'interaction par dosage sanguin du médicament",
+      "Surveiller l'effet par un test biologique ou clinique",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Mesures de gestion : éviter la combinaison et remplacer un produit, espacement, surveillance par dosage sanguin, test biologique ou évaluation clinique.",
+    "source": {
+      "page": 30,
+      "extrait": "Eviter la combinaison et remplacer un des produits par un autre interagissant moins; Espacement;"
+    },
+    "difficulte": 1,
+    "tags": [
+      "gestion"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-079",
+    "type": "unique",
+    "enonce": "Lors de l'association captopril + spironolactone, le paramètre biologique à surveiller cité par le cours est :",
+    "options": [
+      "La glycémie",
+      "La kaliémie",
+      "L'INR",
+      "La créatininémie",
+      "La natrémie"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Les deux médicaments sont hyperkaliémiants : on surveille la kaliémie.",
+    "source": {
+      "page": 30,
+      "extrait": "kaliémie quand les deux mdts sont hyperkaliémiants: captopril + spironolactone"
+    },
+    "difficulte": 1,
+    "tags": [
+      "gestion",
+      "kaliémie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-080",
+    "type": "unique",
+    "enonce": "Lors de l'association β-bloquant + hypoglycémiant, le paramètre biologique à surveiller cité par le cours est :",
+    "options": [
+      "La kaliémie",
+      "La glycémie",
+      "La calcémie",
+      "L'INR",
+      "La natrémie"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le cours cite la glycémie pour l'association β-bloquant + hypoglycémiant.",
+    "source": {
+      "page": 30,
+      "extrait": "glycémie: -β bloquant + hypoglycémiant"
+    },
+    "difficulte": 1,
+    "tags": [
+      "gestion",
+      "glycémie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-081",
+    "type": "multiple",
+    "enonce": "Concernant l'association captopril + spironolactone :",
+    "options": [
+      "Les deux médicaments sont hyperkaliémiants",
+      "Elle nécessite une surveillance de la kaliémie",
+      "Les deux médicaments sont hypokaliémiants",
+      "Elle nécessite une surveillance de la glycémie",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Captopril et spironolactone sont tous deux hyperkaliémiants : on surveille la kaliémie. La glycémie concerne l'association β-bloquant + hypoglycémiant.",
+    "source": {
+      "page": 30,
+      "extrait": "kaliémie quand les deux mdts sont hyperkaliémiants: captopril + spironolactone"
+    },
+    "difficulte": 2,
+    "tags": [
+      "kaliémie",
+      "captopril"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-082",
+    "type": "multiple",
+    "enonce": "Parmi les mesures de gestion d'une interaction :",
+    "options": [
+      "Ajuster les posologies en cas de diminution ou d'augmentation de l'effet pharmacologique",
+      "Prendre en considération la demi-vie du médicament en cause",
+      "Changer la voie d'administration de l'un des produits",
+      "Surveiller régulièrement toute interaction à risque",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le cours cite : ajustement posologique (en tenant compte de la demi-vie du médicament en cause), changement de voie d'administration, surveillance régulière de toute interaction à risque.",
+    "source": {
+      "page": 31,
+      "extrait": "Ajuster les posologies quand il y a diminution ou augmentation de l'effet pharmacologique"
+    },
+    "difficulte": 1,
+    "tags": [
+      "gestion"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-083",
+    "type": "multiple",
+    "enonce": "Concernant la gestion d'une interaction :",
+    "options": [
+      "La connaissance du mécanisme de l'interaction est parfois indispensable",
+      "Seules les interactions graves doivent être surveillées ponctuellement",
+      "Toute interaction à risque doit être régulièrement surveillée",
+      "Lors de l'ajustement posologique, la demi-vie du médicament en cause n'a pas d'importance",
+      "On peut changer la voie d'administration de l'un des produits"
+    ],
+    "correctes": [
+      0,
+      2,
+      4
+    ],
+    "explication": "a, c, e) Justes. b) Faux : toute interaction à risque doit être régulièrement surveillée. d) Faux : il faut prendre en considération la demi-vie du médicament en cause.",
+    "source": {
+      "page": 31,
+      "extrait": "Toute interaction à risque doit être régulièrement surveillée; La connaissance du mécanisme de l'interaction est parfois indispensable."
+    },
+    "difficulte": 2,
+    "tags": [
+      "gestion"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-084",
+    "type": "multiple",
+    "enonce": "Pour limiter la survenue des interactions, le cours recommande de :",
+    "options": [
+      "Connaître les diverses propriétés des médicaments qu'on utilise",
+      "Se méfier des médicaments à marge thérapeutique étroite",
+      "Utiliser la monothérapie chaque fois que cela est possible",
+      "Vérifier que la spécialité prescrite n'est pas déjà une association de plusieurs médicaments",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "La conclusion énumère ces quatre mesures : connaître les propriétés des médicaments, se méfier des marges thérapeutiques étroites, privilégier la monothérapie, vérifier qu'une spécialité n'est pas déjà une association.",
+    "source": {
+      "page": 32,
+      "extrait": "Se méfier des médicaments à marge thérapeutique étroite. Utiliser la monothérapie chaque fois que cela est possible."
+    },
+    "difficulte": 1,
+    "tags": [
+      "conclusion",
+      "prévention"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-085",
+    "type": "multiple",
+    "enonce": "Pour limiter les interactions, il faut :",
+    "options": [
+      "Privilégier la polythérapie",
+      "Utiliser la monothérapie chaque fois que possible",
+      "Se méfier des médicaments à marge thérapeutique large",
+      "Se méfier des médicaments à marge thérapeutique étroite",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1,
+      3
+    ],
+    "explication": "Le cours recommande la monothérapie chaque fois que possible et la méfiance vis-à-vis des médicaments à marge thérapeutique étroite.",
+    "source": {
+      "page": 32,
+      "extrait": "Se méfier des médicaments à marge thérapeutique étroite. Utiliser la monothérapie chaque fois que cela est possible."
+    },
+    "difficulte": 1,
+    "tags": [
+      "conclusion",
+      "prévention"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-086",
+    "type": "multiple",
+    "enonce": "Concernant l'expérimentation sur organe isolé, son intérêt est de :",
+    "options": [
+      "Étudier les effets d'une substance sur un système déterminé",
+      "Éviter les réactions complexes d'un organisme",
+      "Quantifier la réponse pharmacologique",
+      "Étudier le mécanisme d'action fondamental de nombreux agents pharmacologiques",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Les préparations d'organe isolé servent à l'étude du mécanisme d'action fondamental ; leur intérêt : étudier les effets sur un système déterminé, éviter les réactions complexes d'un organisme, quantifier la réponse pharmacologique.",
+    "source": {
+      "page": 33,
+      "extrait": "Etudier les effets d'une substance sur un système déterminé. Éviter les réactions complexes d'un organisme. Quantifier la réponse pharmacologique."
+    },
+    "difficulte": 1,
+    "tags": [
+      "organe isolé"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-087",
+    "type": "multiple",
+    "enonce": "Parmi les organes utilisés en expérimentation sur organe isolé, le cours cite :",
+    "options": [
+      "Le jéjunum de lapin",
+      "L'iléon de cobaye",
+      "L'utérus de ratte gravide",
+      "Le fundus isolé de l'estomac de rat",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Organes cités : jéjunum de lapin, iléon de cobaye, utérus de ratte gravide, fundus isolé de l'estomac de rat, oreillette isolée de cobaye.",
+    "source": {
+      "page": 34,
+      "extrait": "Jéjunum de lapin. Iléon de cobaye. Utérus de ratte gravide. Fundus isolé de l'estomac de rat."
+    },
+    "difficulte": 1,
+    "tags": [
+      "organe isolé"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-088",
+    "type": "multiple",
+    "enonce": "Organes utilisés sur organe isolé selon le cours :",
+    "options": [
+      "Iléon de lapin",
+      "Jéjunum de lapin",
+      "Oreillette isolée de cobaye",
+      "Iléon de cobaye",
+      "Utérus de ratte non gravide"
+    ],
+    "correctes": [
+      1,
+      2,
+      3
+    ],
+    "explication": "Le cours cite le jéjunum de lapin, l'iléon de cobaye, l'oreillette isolée de cobaye. L'iléon est celui du cobaye (pas du lapin) et l'utérus est celui de la ratte gravide.",
+    "source": {
+      "page": 34,
+      "extrait": "Jéjunum de lapin. Iléon de cobaye. Utérus de ratte gravide. Fundus isolé de l'estomac de rat. Oreillette isolée de cobaye."
+    },
+    "difficulte": 2,
+    "tags": [
+      "organe isolé"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-089",
+    "type": "unique",
+    "enonce": "Après isolement de l'organe d'un animal fraîchement sacrifié, on le laisse reposer pendant :",
+    "options": [
+      "90 s",
+      "1 à 2 min",
+      "30 min",
+      "2 h",
+      "24 h"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "On laisse reposer l'organe pendant 30 min avant de le fixer. 90 s est la durée de contact avec la substance ; 1 à 2 min le repos entre deux essais.",
+    "source": {
+      "page": 35,
+      "extrait": "Laisser reposer l'organe pendant 30mn."
+    },
+    "difficulte": 1,
+    "tags": [
+      "organe isolé",
+      "protocole"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-090",
+    "type": "unique",
+    "enonce": "Dans le protocole sur organe isolé, la substance est laissée au contact de l'organe pendant :",
+    "options": [
+      "30 s",
+      "90 s",
+      "30 min",
+      "1 à 2 min",
+      "5 min"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "On laisse au contact de la substance pendant 90 s, puis on arrête le kymographe, évacue le bain et effectue 2 lavages.",
+    "source": {
+      "page": 35,
+      "extrait": "Laisser au contact de la substance pendant 90s."
+    },
+    "difficulte": 1,
+    "tags": [
+      "organe isolé",
+      "protocole"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-091",
+    "type": "multiple",
+    "enonce": "Concernant le protocole d'expérimentation sur organe isolé :",
+    "options": [
+      "L'organe est attaché aux deux extrémités à la tige de fixation et au stylet enregistreur",
+      "La substance est ajoutée dans le bain à organe",
+      "Après le contact, on arrête le kymographe, on évacue le bain et on effectue 2 lavages",
+      "On laisse l'organe se reposer 1 à 2 min avant de recommencer",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Ces quatre étapes figurent dans le protocole du cours, après l'isolement de l'organe et 30 min de repos.",
+    "source": {
+      "page": 35,
+      "extrait": "Arrêter le kymographe, évacuer le contenu du bain, effectuer 2 lavages."
+    },
+    "difficulte": 2,
+    "tags": [
+      "organe isolé",
+      "protocole"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-092",
+    "type": "multiple",
+    "enonce": "Dans le protocole sur organe isolé :",
+    "options": [
+      "L'organe est prélevé sur un animal fraîchement sacrifié",
+      "On effectue un seul lavage après chaque essai",
+      "On effectue 2 lavages après chaque essai",
+      "L'organe se repose 30 min entre deux essais",
+      "L'organe se repose 1 à 2 min entre deux essais"
+    ],
+    "correctes": [
+      0,
+      2,
+      4
+    ],
+    "explication": "a, c, e) Justes. b) Faux : 2 lavages. d) Faux : les 30 min de repos ont lieu après l'isolement ; entre deux essais, le repos est de 1 à 2 min.",
+    "source": {
+      "page": 35,
+      "extrait": "Laisser l'organe se reposer pendant 1 à 2 mn puis recommencer de nouveau."
+    },
+    "difficulte": 3,
+    "tags": [
+      "organe isolé",
+      "protocole"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-093",
+    "type": "multiple",
+    "enonce": "Associer correctement chaque exemple à son type d'interaction :",
+    "options": [
+      "Salbutamol + Terbutaline : synergie additive parfaite",
+      "Salbutamol / Théophylline : synergie renforçatrice",
+      "Naloxone / opioïdes : antagonisme total",
+      "L-dopa + Métoclopramide : antagonisme partiel",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Toutes les associations sont exactes selon le cours.",
+    "source": {
+      "page": 14,
+      "extrait": "Exp : Association Salbutamol/Théophylline (agoniste ² / inhibition de la phosphodiestérase (enzyme)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "synthèse"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/13-interactions-pharmacodynamiques/qcm-094",
+    "type": "multiple",
+    "enonce": "Associer correctement chaque exemple à son mécanisme d'antagonisme :",
+    "options": [
+      "Dobutamine / Acébutolol : compétitif réversible",
+      "Phénoxybenzamine : compétitif irréversible",
+      "Acétylcholine + anesthésiques locaux : fonctionnel",
+      "Insuline / glucagon : non compétitif",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "a, b) Justes. c) Faux : ACh + anesthésiques locaux est un antagonisme non compétitif. d) Faux : insuline / glucagon est un antagonisme fonctionnel.",
+    "source": {
+      "page": 24,
+      "extrait": "Exemple: Ach + anesthésiques locaux"
+    },
+    "difficulte": 3,
+    "tags": [
+      "synthèse",
+      "antagonisme"
+    ],
+    "origine": "genere"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/calcul-001",
+    "titre": "Masse de sucre pour un sirop préparé à froid",
+    "enonce": "On prépare un sirop de sucre à froid avec {solvant} g de solvant. Quelle masse de sucre faut-il utiliser ?",
+    "variables": {
+      "solvant": {
+        "min": 100,
+        "max": 2000,
+        "pas": 50,
+        "unite": "g"
+      }
+    },
+    "formule": "solvant * 180 / 100",
+    "unite": "g",
+    "decimales": 0,
+    "etapes": [
+      "À froid : 180 g de sucre pour 100 g de solvant",
+      "Masse de sucre = {solvant} × 180 / 100",
+      "Masse de sucre = {resultat} g"
+    ],
+    "rappel": "Préparation à froid (et à chaud en vase clos) : 180 g de sucre pour 100 g de solvant."
+  },
+  {
+    "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/calcul-002",
+    "titre": "Masse de sucre pour un sirop préparé à chaud en vase ouvert",
+    "enonce": "On prépare un sirop de sucre à chaud, en vase ouvert, avec {solvant} g de solvant. Quelle masse de sucre faut-il utiliser ?",
+    "variables": {
+      "solvant": {
+        "min": 100,
+        "max": 2000,
+        "pas": 50,
+        "unite": "g"
+      }
+    },
+    "formule": "solvant * 165 / 100",
+    "unite": "g",
+    "decimales": 1,
+    "etapes": [
+      "À chaud en vase ouvert : 165 g de sucre pour 100 g de solvant",
+      "Masse de sucre = {solvant} × 165 / 100",
+      "Masse de sucre = {resultat} g"
+    ],
+    "rappel": "Préparation à chaud : vase ouvert 165 g de sucre pour 100 g de solvant ; vase clos 180 g pour 100 g."
+  },
+  {
+    "id": "pharmacie-galenique/15-preparations-liquides-voie-orale/calcul-003",
+    "titre": "Masse de solvant pour une quantité de sucre donnée (à froid)",
+    "enonce": "On dispose de {sucre} g de sucre pour préparer un sirop à froid. Quelle masse de solvant faut-il utiliser ?",
+    "variables": {
+      "sucre": {
+        "min": 180,
+        "max": 3600,
+        "pas": 90,
+        "unite": "g"
+      }
+    },
+    "formule": "sucre * 100 / 180",
+    "unite": "g",
+    "decimales": 1,
+    "etapes": [
+      "À froid : 180 g de sucre pour 100 g de solvant",
+      "Masse de solvant = {sucre} × 100 / 180",
+      "Masse de solvant = {resultat} g"
+    ],
+    "rappel": "Préparation à froid : 180 g de sucre pour 100 g de solvant."
+  }
+]

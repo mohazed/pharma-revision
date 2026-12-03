@@ -1,0 +1,105 @@
+[
+  {
+    "id": "semiologie/09-hypertension-arterielle/calcul-001",
+    "titre": "Pression artérielle moyenne (PAM)",
+    "enonce": "Un patient a une PAS de {pas} mmHg et une PAD de {pad} mmHg. Calculez sa pression artérielle moyenne.",
+    "variables": {
+      "pas": {
+        "min": 100,
+        "max": 200,
+        "pas": 2,
+        "unite": "mmHg"
+      },
+      "pad": {
+        "min": 60,
+        "max": 110,
+        "pas": 2,
+        "unite": "mmHg"
+      }
+    },
+    "formule": "(pas + 2 * pad) / 3",
+    "unite": "mmHg",
+    "decimales": 0,
+    "etapes": [
+      "Calculer 2 × PAD",
+      "Ajouter la PAS",
+      "Diviser par 3 : PAM = (PAS + 2 PAD) / 3"
+    ],
+    "rappel": "Formule du cours (mesure oscillométrique) : PAM = PAS + 2 PAD/3, c'est-à-dire (PAS + 2 × PAD) ÷ 3. Exemple : 120/80 → (120 + 160) ÷ 3 ≈ 93 mmHg."
+  },
+  {
+    "id": "semiologie/09-hypertension-arterielle/calcul-002",
+    "titre": "Longueur minimale de la vessie du brassard",
+    "enonce": "La circonférence mesurée au milieu du bras d'un patient est de {circ} cm. Quelle est la longueur minimale de la vessie gonflable du brassard ?",
+    "variables": {
+      "circ": {
+        "min": 18,
+        "max": 48,
+        "pas": 1,
+        "unite": "cm"
+      }
+    },
+    "formule": "0.75 * circ",
+    "unite": "cm",
+    "decimales": 1,
+    "etapes": [
+      "Longueur de la vessie = 75 à 100 % de la circonférence du bras",
+      "Longueur minimale = 0,75 × circonférence"
+    ],
+    "rappel": "Vessie : longueur 75 à 100 % et largeur 37 à 50 % de la circonférence mesurée au milieu du bras."
+  },
+  {
+    "id": "semiologie/09-hypertension-arterielle/calcul-003",
+    "titre": "Largeur maximale de la vessie du brassard",
+    "enonce": "La circonférence mesurée au milieu du bras d'un patient est de {circ} cm. Quelle est la largeur maximale de la vessie gonflable du brassard ?",
+    "variables": {
+      "circ": {
+        "min": 18,
+        "max": 48,
+        "pas": 1,
+        "unite": "cm"
+      }
+    },
+    "formule": "0.5 * circ",
+    "unite": "cm",
+    "decimales": 1,
+    "etapes": [
+      "Largeur de la vessie = 37 à 50 % de la circonférence du bras",
+      "Largeur maximale = 0,50 × circonférence"
+    ],
+    "rappel": "Vessie : longueur 75 à 100 % et largeur 37 à 50 % de la circonférence du bras."
+  },
+  {
+    "id": "semiologie/09-hypertension-arterielle/calcul-004",
+    "titre": "PAS retenue au cabinet (moyenne des 2 dernières mesures)",
+    "enonce": "Trois mesures successives de la PAS donnent {m1}, {m2} puis {m3} mmHg. Quelle valeur de PAS retient-on ?",
+    "variables": {
+      "m1": {
+        "min": 130,
+        "max": 180,
+        "pas": 2,
+        "unite": "mmHg"
+      },
+      "m2": {
+        "min": 125,
+        "max": 175,
+        "pas": 2,
+        "unite": "mmHg"
+      },
+      "m3": {
+        "min": 120,
+        "max": 170,
+        "pas": 2,
+        "unite": "mmHg"
+      }
+    },
+    "formule": "(m2 + m3) / 2",
+    "unite": "mmHg",
+    "decimales": 0,
+    "etapes": [
+      "Écarter la 1re mesure",
+      "Faire la moyenne des 2 dernières : (m2 + m3) ÷ 2"
+    ],
+    "rappel": "Au cabinet : 3 mesures (2 si normales) à 1 minute d'intervalle ; utiliser la moyenne des 2 dernières mesures."
+  }
+]

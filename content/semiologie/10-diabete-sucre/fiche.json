@@ -1,0 +1,96 @@
+{
+  "id": "semiologie/10-diabete-sucre/fiche",
+  "titre": "Le diabète sucré",
+  "sections": [
+    {
+      "titre": "Définition et épidémiologie",
+      "points": [
+        "Trouble métabolique **chronique** : hyperglycémie **persistante** par défaut de sécrétion d'insuline, insulinorésistance, ou les deux.",
+        "Prévalence mondiale ~8,5 % ; DT2 = 90–95 % des cas ; DT1 + DT2 ≈ 95 % des diabètes ; 10e cause de mortalité (OMS).",
+        "Risque cardiovasculaire global × 2 à 3 ; 1re cause mondiale de cécité < 60 ans, d'IRT et d'amputation non traumatique."
+      ]
+    },
+    {
+      "titre": "Diagnostic (ADA 2026)",
+      "points": [
+        "GAJ **≥ 1,26 g/L** (7,0 mmol/L), jeûne strict ≥ 8 h.",
+        "HbA1c **≥ 6,5 %** (48 mmol/mol), méthode NGSP/DCCT.",
+        "HGPO 75 g : glycémie à 2 h **≥ 2,00 g/L** (11,1 mmol/L).",
+        "Glycémie aléatoire ≥ 2,00 g/L si symptômes ou crise hyperglycémique.",
+        "Hors hyperglycémie symptomatique : **2 résultats anormaux** (2 tests différents ou même test répété)."
+      ]
+    },
+    {
+      "titre": "Prédiabète et limites de l'HbA1c",
+      "points": [
+        "HGJ : GAJ 1,00–1,25 g/L ; ITG : HGPO 2 h 1,40–1,99 g/L ; HbA1c 5,7–6,4 %.",
+        "HbA1c faussée : drépanocytose, thalassémies, anémies (ferriprives, mégaloblastiques), IRC, grossesse, néoplasies, hépatites chroniques → **critères glycémiques exclusivement**."
+      ]
+    },
+    {
+      "titre": "Classification",
+      "points": [
+        "**DT1** : insulinopénie absolue (auto-immunité anti-cellules β), sujet jeune, HLA, maigre, début brutal, acétonurie +++.",
+        "**DT2** : insulinorésistance + insulinosécrétion déficiente, adulte > 40 ans, surpoids/obésité 80 %, début insidieux, ATCD familiaux +++.",
+        "**Gestationnel** : dépistage universel 24–28 SA, HGPO 75 g ; T0 ≥ 0,92, T60 ≥ 1,80, T120 ≥ 1,53 g/L ; **1 valeur suffit**.",
+        "**LADA** : DT1 lent de l'adulte > 30 ans, anti-GAD/IA2 +, peptide C bas, insulinodépendance en 6 mois à 2–10 ans.",
+        "**MODY** : monogénique autosomique dominant, < 25 ans, non obèse, Ac négatifs ; MODY 2 (glucokinase) + MODY 3 (HNF1A) ≈ 80 %.",
+        "**Secondaires** (DT2 = diagnostic d'élimination) : médicaments (corticoïdes ++), pancréas (pancréatite chronique, mucoviscidose, cancer, hémochromatose), endocrinopathies (Cushing, acromégalie, phéochromocytome, hyperthyroïdie)."
+      ]
+    },
+    {
+      "titre": "Circonstances de découverte et examen",
+      "points": [
+        "Syndrome cardinal (polyurie, polydipsie, polyphagie, amaigrissement), dépistage fortuit (≥ 35–45 ans, FINDRISC), infections récidivantes, complication inaugurale.",
+        "Interrogatoire : ATCD, médicaments diabétogènes, mode de vie, signes d'organes cibles, contexte psychosocial.",
+        "IMC (surpoids 25–29, obésité ≥ 30) ; tour de taille H > 102 cm, F > 88 cm.",
+        "TA 2 bras couché/debout (HTA ≥ 140/90 ; hypotension orthostatique PAS ≥ 20 ou PAD ≥ 10) ; pouls + IPS (< 0,90 AOMI, > 1,40 médiacalcose).",
+        "Monofilament 10 g, diapason 128 Hz, ROT ; pieds nus ; acanthosis nigricans ; fond d'œil après dilatation."
+      ]
+    },
+    {
+      "titre": "Complications aiguës",
+      "points": [
+        "**Hypoglycémie iatrogène** (la plus fréquente) : niveau 1 < 0,70 g/L (adrénergique), niveau 2 < 0,54 g/L (neuroglycopénie), niveau 3 = besoin d'un tiers.",
+        "Sulfamides (glibenclamide, glimépiride, gliclazide) : récidive 24–72 h → hospitalisation, G10 % continu.",
+        "**CAD** (déficit absolu, mortalité < 1–5 %) : DT1, < 24 h, Kussmaul, haleine acétonique ; glycémie ≥ 2,0 g/L, β-OHB ≥ 3,0 mmol/L, pH < 7,30 et/ou HCO3⁻ < 18.",
+        "**SHH** (déficit relatif + déshydratation, mortalité 5–20 %) : DT2 âgé, insidieux, coma calme ; glycémie ≥ 6,0 g/L, osmolalité efficace > 300 ; état mixte 27–33 %.",
+        "**MALA** (mortalité 30–50 %) : lactates > 5,0 mmol/L, pH < 7,35 ; metformine max 1 000 mg/j si DFGe 30–44, CI si < 30.",
+        "**CAD euglycémique sous iSGLT2** : glycémie < 2,0 g/L ; doser β-OHB et pH ; arrêt 3–4 j avant chirurgie.",
+        "Facteurs déclenchants : **ACIDITES**."
+      ]
+    },
+    {
+      "titre": "Complications chroniques et biologie",
+      "points": [
+        "Micro : rétinopathie (FO annuel), néphropathie (DFG + RAC annuels), neuropathies périphérique et autonome.",
+        "Macro : coronaropathie (ischémie silencieuse, risque × 2 à 4), AVC/AIT, AOMI distale et silencieuse ; pied diabétique (20–25 % de plaies, 1re cause d'amputation non traumatique).",
+        "Biologie : glycosurie au-delà de ~1,60–1,80 g/L ; auto-anticorps (anti-GAD, IA2, IAA, ZnT8) et peptide C ; RAC < 30 / 30–300 / > 300 mg/g ; bilan lipidique."
+      ]
+    },
+    {
+      "titre": "Rôle du pharmacien",
+      "points": [
+        "Repérage du syndrome cardinal et orientation vers le dépistage ; repérage des médicaments diabétogènes.",
+        "Règle **SADMANS** en cas de déshydratation : suspendre iSGLT2, metformine, sulfamides, IEC/ARA2, diurétiques, AINS.",
+        "Signes d'alerte : nausées sous iSGLT2, hypoglycémie sous sulfamide, plaie du pied."
+      ]
+    }
+  ],
+  "aRetenir": [
+    "Diagnostic : GAJ ≥ 1,26 g/L ou HbA1c ≥ 6,5 %, 2 tests requis hors urgence.",
+    "Toujours éliminer un diabète secondaire avant de conclure à un DT2.",
+    "Examen : pieds nus, monofilament, pouls/IPS, hypotension orthostatique.",
+    "Urgences : ACIDITES, CAD euglycémique sous iSGLT2, metformine contre-indiquée si DFG < 30.",
+    "Hypoglycémie sous sulfamide : récidive 24–72 h → hospitalisation obligatoire."
+  ],
+  "pieges": [
+    "Une glycémie normale n'exclut pas une CAD sous iSGLT2.",
+    "Diabète gestationnel : 1 seule valeur ≥ seuil suffit (pas 2).",
+    "LADA : peptide C **bas** et anticorps positifs ; MODY : anticorps **négatifs**.",
+    "Coma hypoglycémique = coma **agité** avec sueurs ; coma **calme** = SHH.",
+    "IPS > 1,40 = médiacalcose (et non un IPS normal).",
+    "L'HbA1c n'est pas fiable en cas d'hémoglobinopathie, d'anémie, d'IRC ou de grossesse.",
+    "La faim douloureuse est un signe adrénergique, pas un signe de neuroglycopénie."
+  ]
+}

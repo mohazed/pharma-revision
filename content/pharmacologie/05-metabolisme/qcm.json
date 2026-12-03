@@ -522,7 +522,7 @@
     ],
     "explication": "Les réactions de phase I sont l'oxydation, la réduction et l'hydrolyse (a, b, c justes). La glucuroconjugaison et l'acétylation sont des réactions de phase II (conjugaison).",
     "source": {
-      "page": 12,
+      "page": 11,
       "extrait": "On trouve les réactions d'oxydation, de réduction et d'hydrolyse"
     },
     "difficulte": 1,
@@ -2205,7 +2205,7 @@
     ],
     "explication": "Toutes les propositions sont conformes au cours : l'induction accélère le métabolisme ; selon la nature des métabolites, elle raccourcit l'effet (métabolites inactifs), entraîne des effets indésirables (métabolites toxiques) ou accroît la durée de l'effet (métabolites actifs).",
     "source": {
-      "page": 34,
+      "page": 33,
       "extrait": "C'est une accélération du métabolisme des médicaments suite à la stimulation des systèmes enzymatiques par un médicament inducteur"
     },
     "difficulte": 2,
@@ -2417,7 +2417,7 @@
     "explication": "Le tableau des inducteurs cite les barbituriques (phénobarbital), la phénytoïne, la primidone, la rifampicine, la carbamazépine, la griséofulvine et la phénylbutazone (a à d justes). La cimétidine est un inhibiteur.",
     "source": {
       "page": 38,
-      "extrait": "Barbituriques: PhénobarbitalPhénytoinePrimidoneRifampicine CarbamazépineGriséofulvinePhénylbutazone"
+      "extrait": "Barbituriques: Phénobarbital Phénytoine Primidone Rifampicine Carbamazépine Griséofulvine Phénylbutazone"
     },
     "difficulte": 1,
     "tags": [
@@ -2445,7 +2445,7 @@
     "explication": "Le tableau des inhibiteurs cite cimétidine, chloramphénicol, disulfirame, isoniazide, macrolides et antifongiques azolés (a à d justes). La griséofulvine est un inducteur.",
     "source": {
       "page": 38,
-      "extrait": "Cimétidine ChloramphénicolDisulfiramIsoniazideMacrolidesAntifongiques azolés"
+      "extrait": "Cimétidine Chloramphénicol Disulfiram Isoniazide Macrolides Antifongiques azolés"
     },
     "difficulte": 1,
     "tags": [
@@ -2471,7 +2471,7 @@
     "explication": "L'isoniazide et les antifongiques azolés figurent parmi les inhibiteurs. La primidone, la phénylbutazone et la griséofulvine sont des inducteurs enzymatiques.",
     "source": {
       "page": 38,
-      "extrait": "Cimétidine ChloramphénicolDisulfiramIsoniazideMacrolidesAntifongiques azolés"
+      "extrait": "Cimétidine Chloramphénicol Disulfiram Isoniazide Macrolides Antifongiques azolés"
     },
     "difficulte": 2,
     "tags": [
@@ -2497,7 +2497,7 @@
     "explication": "a) Juste : la carbamazépine figure dans le tableau des inducteurs enzymatiques. b) Juste : carbamazépine → époxycarbamazépine (actif à partir d'actif). c) et d) Fausses : un inducteur augmente l'activité enzymatique. e) Fausse : c'est une molécule active.",
     "source": {
       "page": 38,
-      "extrait": "PhénobarbitalPhénytoinePrimidoneRifampicine CarbamazépineGriséofulvinePhénylbutazone"
+      "extrait": "Barbituriques: Phénobarbital Phénytoine Primidone Rifampicine Carbamazépine Griséofulvine Phénylbutazone"
     },
     "difficulte": 2,
     "tags": [
@@ -2904,6 +2904,33 @@
     "tags": [
       "hydrolyse",
       "plasma"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "pharmacologie/05-metabolisme/qcm-110",
+    "type": "multiple",
+    "enonce": "Selon le cours, le foie est le principal lieu du métabolisme des médicaments car :",
+    "options": [
+      "Il possède un équipement enzymatique riche et varié",
+      "Son débit sanguin est d'environ 1,5 L/min",
+      "Il est placé entre le tube digestif et le reste de l'organisme",
+      "Il est dépourvu d'enzymes microsomales",
+      "Il reçoit environ 350 mL/min de sang par la veine porte"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "a) Juste : le cours cite un équipement enzymatique riche et varié. b) Juste : débit sanguin de 1,5 L/min (veine porte). c) Juste : rôle de « douane » entre le tube digestif et le reste de l'organisme. d) Fausse : le foie est riche en enzymes microsomales. e) Fausse : 350 mL/min correspond à l'artère hépatique, la veine porte apporte environ 1,5 L/min.",
+    "source": {
+      "page": 6,
+      "extrait": "Équipement enzymatique riche et varié Débit sanguin: 1.5 L/min"
+    },
+    "difficulte": 1,
+    "tags": [
+      "lieu du métabolisme"
     ],
     "origine": "genere"
   }

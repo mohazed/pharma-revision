@@ -1,0 +1,86 @@
+{
+  "id": "chimie-therapeutique/10-antipaludiques/fiche",
+  "titre": "Les antipaludiques : l'essentiel",
+  "sections": [
+    {
+      "titre": "Le paludisme en Algérie",
+      "points": [
+        "Parasite découvert en **Algérie en 1880** par **Laveran** (médecin français)",
+        "Années 1960 : principal problème de santé ; derniers cas autochtones en **2013** (Argentine : 2010)",
+        "Algérie certifiée exempte par l'OMS mais confrontée au **paludisme d'importation** (Adrar : 62 cas en 2022 ; Bordj Badji Mokhtar : 145 cas en 2024)"
+      ]
+    },
+    {
+      "titre": "Physiopathologie et clinique",
+      "points": [
+        "Espèces : *P. falciparum*, *P. vivax*, *P. ovale*, *P. malariae*, *P. knowlesi* ; vecteur : **anophèle femelle**",
+        "*P. vivax* et *P. ovale* : **fièvre tierce bénigne** ; *P. malariae* : **fièvre quarte**",
+        "*P. falciparum* : **fièvre maligne** (convulsions puis coma hyperthermique)",
+        "Symptômes communs : anémie hémolytique, splénomégalie, hépatomégalie, détérioration de l'état général"
+      ]
+    },
+    {
+      "titre": "Historique",
+      "points": [
+        "1630 : poudre de **quinquina** (*Cinchona officinalis*) ; 1820 : **quinine** isolée par Pelletier et Caventou (seul traitement jusque vers 1930)",
+        "1928 pamaquine (Schuleman) ; 1939 chloroquine ; 1944 proguanil (Curd) ; 1946 primaquine",
+        "Résistances de *P. falciparum* à la chloroquine → aminoalcools inspirés de la quinine (**méfloquine**) ; puis dérivés d'*Artemisia annua*"
+      ]
+    },
+    {
+      "titre": "4-aminoquinoléines : chloroquine",
+      "points": [
+        "Chloroquine, amodiaquine, pipéraquine ; chloroquine = 4-[(4'-diéthylamino-1'-méthyl)butylamino]-**7-chloro**quinoléine",
+        "Synthèse (1941, États-Unis) : 3-chloroaniline + éthoxyméthylènemalonate de diéthyle → cyclisation → hydrolyse → décarboxylation → 7-chloro-4-hydroxyquinoléine → **POCl3** → 4,7-dichloroquinoléine, puis condensation avec la N1,N1-diéthylpentane-1,4-diamine",
+        "Mécanisme : séquestrée dans la **vacuole digestive**, inhibe **hème → hémozoïne** ; hème toxique létal",
+        "Résistance : **efflux** de chloroquine de la vacuole ; actif sur formes intra-érythrocytaires de toutes les espèces, **inactif sur les formes quiescentes**"
+      ]
+    },
+    {
+      "titre": "Arylamino-alcools : méfloquine",
+      "points": [
+        "[2,8-bis(trifluorométhyl)quinoléin-4-yl]pipéridin-2-ylméthanol",
+        "Schizonticide **intra-érythrocytaire uniquement**, mécanisme identique à la chloroquine",
+        "Effets secondaires : gastro-intestinaux, dermatologiques, cardiovasculaires"
+      ]
+    },
+    {
+      "titre": "8-aminoquinoléines : primaquine",
+      "points": [
+        "Primaquine, tafénoquine ; primaquine = 8-{4'-amino-1'-méthyl(butylamino)}-**6-méthoxy**quinoléine",
+        "Détruit stades hépatiques tardifs et **formes quiescentes** de *P. vivax*/*P. ovale* → évite les reviviscences ; **gamétocytocide** sur les 4 espèces",
+        "Toujours associée à un schizontocide sanguin (chloroquine) ; **traitement radical** de 14 jours"
+      ]
+    },
+    {
+      "titre": "Proguanil, atovaquone, antibiotiques",
+      "points": [
+        "Proguanil (biguanide) : **prodrogue** → **cycloguanil** (diaminotriazine, antifolinique) inhibant la **DHFR**",
+        "Atovaquone (hydroxynaphtoquinone) : **complexe bc1 (III)** mitochondrial ; résistances rapides → association synergique avec le proguanil",
+        "Antibiotiques : synthèse des protéines ; doxycycline **CI** enfant/femme enceinte ; clindamycine et azithromycine = médicaments de secours"
+      ]
+    },
+    {
+      "titre": "Artémisinine, ACT, prophylaxie, vaccin",
+      "points": [
+        "Artémisinine : **lactone sesquiterpénique** à **groupe peroxyde** ; cible : **ATPase-Ca2+** du parasite ; dérivés : artésunate, artéméther",
+        "ACT (OMS, **2002**) : artésunate–amodiaquine, artésunate–méfloquine",
+        "Chimioprophylaxie : **1 à 10 jours** avant le départ, **1 à 4 semaines** après la sortie de zone",
+        "Vaccin **RTS,S/AS01** (OMS, octobre 2021) chez l'enfant, zones à *P. falciparum*"
+      ]
+    }
+  ],
+  "aRetenir": [
+    "Chloroquine : 7-chloro, chaîne en 4, vacuole digestive, hème → hémozoïne",
+    "Primaquine : 6-méthoxy, chaîne en 8, formes quiescentes et gamétocytes, 14 jours",
+    "Proguanil → cycloguanil → DHFR ; atovaquone → complexe III ; artémisinine → ATPase-Ca2+",
+    "ACT recommandées par l'OMS depuis 2002"
+  ],
+  "pieges": [
+    "Fièvre **quarte** = *P. malariae* ; fièvre **tierce bénigne** = *P. vivax* et *P. ovale*",
+    "Proguanil **1944**, primaquine **1946** (ne pas inverser)",
+    "La chloroquine n'a **aucune** activité sur les formes tissulaires quiescentes",
+    "Prophylaxie : 1 à **10 jours** avant, 1 à **4 semaines** après",
+    "Doxycycline CI chez l'enfant et la femme enceinte, contrairement à la clindamycine et l'azithromycine"
+  ]
+}
