@@ -88,6 +88,12 @@ export const progressionVide = (): Progression => ({
   enCours: null,
 });
 
+/** Examens retirés du site : leurs statistiques n'ont plus de question correspondante. */
+const EXAMENS_RETIRES = ["annales/emd1-pharmacologie-2023/", "annales/examen-td1-pharmacologie/"];
+
+const sansRetirees = (questions: Progression["questions"]): Progression["questions"] =>
+  Object.fromEntries(Object.entries(questions).filter(([id]) => !EXAMENS_RETIRES.some((e) => id.startsWith(e))));
+
 /** Migration d'un ancien schéma vers le schéma courant. */
 export function migrer(brut: unknown): Progression {
   const base = progressionVide();
@@ -99,7 +105,7 @@ export function migrer(brut: unknown): Progression {
     ...p,
     version: VERSION_SCHEMA,
     reglages: { ...base.reglages, ...(p.reglages ?? {}) },
-    questions: p.questions ?? {},
+    questions: sansRetirees(p.questions ?? {}),
     cartes: p.cartes ?? {},
     jours: Array.isArray(p.jours) ? p.jours : [],
     resultats: Array.isArray(p.resultats) ? p.resultats : [],

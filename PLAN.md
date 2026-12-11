@@ -101,7 +101,7 @@ Confirmed formula:
 
 ## 6. Past exams (annales) and exam style
 
-Source: `past exams/` (8 photos, e.g. **EMD1 de Pharmacologie, Faculté de Pharmacie, Université d'Alger 1, 17/12/2023, 1h**).
+Source: `past exams/` (photos de sujets). Les premiers sujets transcrits venaient d'une autre faculté et ont été retirés du site.
 
 Observed style, which all generated QCMs will follow:
 - Instruction: « Cochez la ou les proposition(s) correcte(s) ».

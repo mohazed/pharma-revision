@@ -5,7 +5,7 @@ import Annales from "../islands/Annales";
 import { getIndex } from "../lib/content";
 const index = getIndex();
 ---
-<Base titre="Annales" description="Les anciens sujets d'EMD de la Faculté de Pharmacie d'Alger, à passer en conditions réelles et chronométrées.">
+<Base titre="Annales" description="Les anciens sujets d'EMD, à passer en conditions réelles et chronométrées.">
   <EnTete surtitre="Sujets d'EMD" titre="Annales" sousTitre="Les anciens examens, transcrits et corrigés à partir des cours. Chaque question est aussi intégrée au cours correspondant (badge « Annale »)." />
   <Annales client:only="react" annales={index.annales}>
     <p slot="fallback" class="text-ink-muted">Chargement…</p>

@@ -19,8 +19,8 @@ export default function Annales({ annales }: { annales: IndexDonnees["annales"] 
   if (annales.length === 0)
     return (
       <div className="carte p-6 text-center">
-        <p className="font-semibold">Les annales sont en cours de transcription.</p>
-        <p className="text-ink-muted">Elles apparaîtront ici dès qu'elles seront prêtes.</p>
+        <p className="font-semibold">Aucun sujet d'EMD n'est disponible pour le moment.</p>
+        <p className="text-ink-muted">Les sujets apparaîtront ici dès qu'ils seront ajoutés.</p>
       </div>
     );
 

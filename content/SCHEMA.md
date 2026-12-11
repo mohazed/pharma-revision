@@ -57,7 +57,7 @@ IDs must be globally unique and stable: `<module-slug>/<cours-folder>/<type>-<n>
   , "annale": "EMD1 Pharmacologie 2023" // only when origine = "annale"
 }
 ```
-Exam style rules (Faculté de Pharmacie d'Alger, EMD): stem then 5 options a–e; "Cochez la ou les proposition(s) correcte(s)"; regularly use catch-alls like « Toutes les propositions sont correctes », « Toutes les propositions sont fausses », « Aucune réponse n'est juste » (place them as option e); distractors differ from right answers by one precise word (ordre un/zéro, augmente/diminue, acide/base…). Mostly "multiple".
+Exam style rules (EMD): stem then 5 options a–e; "Cochez la ou les proposition(s) correcte(s)"; regularly use catch-alls like « Toutes les propositions sont correctes », « Toutes les propositions sont fausses », « Aucune réponse n'est juste » (place them as option e); distractors differ from right answers by one precise word (ordre un/zéro, augmente/diminue, acide/base…). Mostly "multiple".
 
 ## Flashcard
 `{ "id", "recto": "question/terme", "verso": "réponse concise", "tags": [] }`
@@ -108,7 +108,7 @@ Carte mentale (optional, in the same file as an object with `"type": "carte"`): 
 ## Annale file
 ```json
 { "id": "emd1-pharmacologie-2023", "titre": "EMD1 de Pharmacologie", "date": "2023-12-17", "duree": 60,
-  "faculte": "Faculté de Pharmacie – Université d'Alger 1",
+  "faculte": "Faculté de médecine d'Oran – Département de pharmacie",
   "questions": [ { ...Qcm, "origine": "annale", "cours": "pharmacologie/02-voies-d-administration" | null, "verifie": true|false } ] }
 ```
 Annale questions always use `"type": "multiple"`, even when only one answer is correct, because the real EMD says « Cochez la ou les proposition(s) correcte(s) » and students don't know how many answers are right.

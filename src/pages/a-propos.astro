@@ -6,13 +6,13 @@ import { DEPOT } from "../lib/signaler";
 const index = getIndex();
 const nbCours = index.modules.reduce((t, m) => t + m.cours.length, 0);
 ---
-<Base titre="À propos" description="PharmaRévision : un site gratuit, sans compte et sans cookies, pour réviser la 3e année de pharmacie à Alger." etroit>
+<Base titre="À propos" description="PharmaRévision : un site gratuit, sans compte et sans cookies, pour réviser la 3e année de pharmacie à Oran." etroit>
   <EnTete titre="À propos de PharmaRévision" />
   <div class="flex flex-col gap-4">
     <section class="carte p-5">
       <h2 class="mb-2 text-lg">Le projet</h2>
-      <p>PharmaRévision est un site <strong>gratuit</strong> pour préparer les EMD de <strong>3e année de pharmacie</strong> (Faculté de Pharmacie d'Alger, promotion 2026/2027). Il propose actuellement {nbCours} cours et {index.totalQcm} QCM corrigés, des flashcards, des fiches, des cas cliniques, des calculs et des examens blancs.</p>
-      <p class="mt-2">Tout le contenu est rédigé <strong>uniquement à partir des supports de cours</strong> : chaque question cite sa source (cours et page). Une erreur ? Utilisez le bouton « ⚑ Signaler » sous la question, ou ouvrez un ticket sur <a href={`${DEPOT}/issues`} class="text-primary-ink underline" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+      <p>PharmaRévision est un site <strong>gratuit</strong> pour préparer les EMD de <strong>3e année de pharmacie</strong>. Il propose des QCM <strong>générés par IA</strong>, construits selon la même méthodologie que les EMD de <strong>notre faculté de médecine d'Oran, département de pharmacie</strong>. Il compte actuellement {nbCours} cours et {index.totalQcm} QCM corrigés, des flashcards, des fiches, des cas cliniques, des calculs et des examens blancs.</p>
+      <p class="mt-2"><strong>La plupart du contenu est rédigé à partir des supports de cours actuels.</strong> Les QCM tirés des cours citent leur source (cours et page). Une erreur ? Utilisez le bouton « ⚑ Signaler » sous la question, ou ouvrez un ticket sur <a href={`${DEPOT}/issues`} class="text-primary-ink underline" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
     </section>
     <section class="carte p-5">
       <h2 class="mb-2 text-lg">Vie privée</h2>

@@ -1,6 +1,8 @@
 # PharmaRévision — guide pour Claude
 
-Site statique gratuit de révision pour la 3e année de pharmacie (Faculté de Pharmacie d'Alger). Spécification : `PLAN.md`. Format du contenu : `content/SCHEMA.md`.
+Site statique gratuit de révision pour la 3e année de pharmacie (Faculté de médecine d'Oran, département de pharmacie). Spécification : `PLAN.md`. Format du contenu : `content/SCHEMA.md`.
+
+Les anciens sujets d'EMD d'une autre faculté ont été retirés à la demande du propriétaire : ne pas les rajouter (ni depuis `past exams/`, ni depuis l'historique git).
 
 ## Règles absolues
 - **100 % français** : chaque texte visible, `aria-label`, titre de page, meta description, message d'erreur, état vide. `<html lang="fr">`. Nombres au format français (`0,5`) via `src/lib/format.ts`.

@@ -1,6 +1,6 @@
 # PharmaRévision
 
-Site **gratuit** de révision pour la **3e année de pharmacie** (Faculté de Pharmacie d'Alger) : QCM corrigés tirés des cours, flashcards à répétition espacée, fiches, cas cliniques, exercices de calcul, structures chimiques, tableaux, mnémotechniques, glossaire, examens blancs et annales.
+Site **gratuit** de révision pour la **3e année de pharmacie** (Faculté de médecine d'Oran, département de pharmacie) : QCM corrigés tirés des cours, flashcards à répétition espacée, fiches, cas cliniques, exercices de calcul, structures chimiques, tableaux, mnémotechniques, glossaire, examens blancs et annales.
 
 - Sans compte, sans cookies : la progression reste dans le navigateur (export / import possibles).
 - Installable sur téléphone (PWA) et utilisable hors ligne.
