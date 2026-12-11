@@ -71,7 +71,7 @@
       2,
       3
     ],
-    "explication": "Voie orale monocompartimentale : Cp = E·e^(−ke·t) − A·e^(−ka·t) ; la droite d'élimination (ordonnée E) est extrapolée et les résidus donnent la droite d'absorption. L'équation b est celle du bicompartimental IV.",
+    "explication": "Voie orale monocompartimentale : Cp = E·e^(−ke·t) − A·e^(−ka·t) ; la droite d'élimination (ordonnée E) est extrapolée et les résidus donnent la droite d'absorption. L'équation **Cp = D·e^(−kd·t) + E·e^(−ke·t)** est celle du bicompartimental IV.",
     "source": {
       "page": 17,
       "extrait": "Cp = E. e-Ke.t - A. e-Ka.t"
@@ -1313,7 +1313,7 @@
       2,
       3
     ],
-    "explication": "DC en administration réitérée = Cmax × Vd/F (e faux : F et Vd inversés).",
+    "explication": "DC en administration réitérée = Cmax × Vd/F : **DC (réitérée) = Cmax × F / Vd** est fausse, car F et Vd sont inversés.",
     "source": {
       "page": 55,
       "extrait": "DC = Cmax x Vd / F"
@@ -1585,7 +1585,7 @@
       1,
       2
     ],
-    "explication": "Fausses : Css = R0/Cl (a) ; le temps d'équilibre ne dépend que de la demi-vie (b) ; la DC concerne les T1/2 intermédiaires, longues ou très longues (c).",
+    "explication": "Fausses : **Css = R0 × Cl** (en réalité Css = R0/Cl) ; **le temps d'atteinte du plateau dépend de la dose** (le temps d'équilibre ne dépend que de la demi-vie) ; **la DC est indiquée pour les médicaments à T1/2 très courte** (la DC concerne les T1/2 intermédiaires, longues ou très longues).",
     "source": {
       "page": 52,
       "extrait": "Le temps mis pour atteindre l'équilibre ne dépend que de la demi vie"

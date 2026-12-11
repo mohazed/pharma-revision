@@ -39,7 +39,7 @@
       1,
       3
     ],
-    "explication": "b et d sont justes. a) Faux : elles sont communes à toutes les molécules de la classe. c) Faux : elles sont souvent prévisibles, car elles résultent du mécanisme d'action.",
+    "explication": "**Communes à toutes les molécules d'une même classe** et **bien étudiées dans les essais cliniques** sont justes. **Propres à une seule molécule d'une classe** est faux : elles sont communes à toutes les molécules de la classe. **Souvent imprévisibles** est faux : elles sont souvent prévisibles, car elles résultent du mécanisme d'action.",
     "source": {
       "page": 3,
       "extrait": "Elles sont communes à toutes les molécules d'une même classe pharmacologique, Souvent prévisibles, Bien étudiées dans les essais cliniques."
@@ -66,7 +66,7 @@
       1,
       3
     ],
-    "explication": "a, b, d) Justes : c'est une modification de la pharmacodynamie lors de la prise concomitante d'autres médicaments, sans modification des concentrations plasmatiques. c) Faux : les concentrations plasmatiques ne sont pas modifiées. e) Faux : une modification du métabolisme relève de la phase pharmacocinétique.",
+    "explication": "**Une modification de la pharmacodynamie**, **lors de la prise concomitante d'autres médicaments** et **sans modification des concentrations plasmatiques** sont justes : c'est une modification de la pharmacodynamie lors de la prise concomitante d'autres médicaments, sans modification des concentrations plasmatiques. **Une modification des concentrations plasmatiques** est faux : elles ne sont pas modifiées. **Une modification du métabolisme hépatique** est faux : cela relève de la phase pharmacocinétique.",
     "source": {
       "page": 4,
       "extrait": "Modification de la pharmacodynamie d'un médicament lors de la prise concomitante d'un autre ou plusieurs autres médicaments (Sans modifications des concentrations plasmatiques"
@@ -118,7 +118,7 @@
       1,
       2
     ],
-    "explication": "La synergie est additive (a. parfaite, b. partielle) ou renforçatrice. Compétitif et fonctionnel sont des types d'antagonisme.",
+    "explication": "La synergie est additive (parfaite ou partielle) ou renforçatrice. Compétitif et fonctionnel sont des types d'antagonisme.",
     "source": {
       "page": 5,
       "extrait": "1. SYNERGIE Additive a. Parfaite b. Partielle Renforçatrice"
@@ -435,7 +435,7 @@
       0,
       2
     ],
-    "explication": "a) Juste : plus PD2 est important, plus le médicament est puissant. c) Juste : PD2 = −Log [DE50], donc une DE50 petite donne un PD2 élevé. d) Faux : le PD2 mesure l'affinité, pas l'activité intrinsèque.",
+    "explication": "**Plus le PD2 est important, plus le médicament est puissant** est juste. **Plus la DE50 est petite, plus le PD2 est élevé** est juste : PD2 = −Log [DE50], donc une DE50 petite donne un PD2 élevé. **Le PD2 caractérise l'activité intrinsèque** est faux : le PD2 mesure l'affinité, pas l'activité intrinsèque.",
     "source": {
       "page": 10,
       "extrait": "Plus PD2 est important et plus le médicament est puissant."
@@ -653,7 +653,7 @@
       2,
       4
     ],
-    "explication": "a, b, c, e) Justes : synergie additive partielle, effet (A+B) < effet A + effet B, utilisée dans certaines crises convulsives sévères ou l'épilepsie réfractaire. d) Faux : un effet supérieur à la somme définit la potentialisation.",
+    "explication": "**Utilisée dans certaines crises convulsives sévères**, **utilisée dans l'épilepsie réfractaire**, **effet (A+B) inférieur à la somme des effets** et **synergie additive partielle** sont justes : synergie additive partielle, effet (A+B) < effet A + effet B, utilisée dans certaines crises convulsives sévères ou l'épilepsie réfractaire. **Effet (A+B) supérieur à la somme des effets** est faux : un effet supérieur à la somme définit la potentialisation.",
     "source": {
       "page": 13,
       "extrait": "Synergie additive partielle: Effet (A+B) < effet (A) + effet (B)"
@@ -838,7 +838,7 @@
       1,
       4
     ],
-    "explication": "a, b, e) Justes. c) Faux : salbutamol + terbutaline (même récepteur β2) est une synergie additive parfaite. d) Faux : salbutamol / théophylline (mécanismes différents) est une synergie renforçatrice.",
+    "explication": "**La synergie additive suppose une action sur le même récepteur**, **la synergie renforçatrice suppose des mécanismes différents** et **dans la synergie renforçatrice, l'effet dépasse la somme des effets** sont justes. **Salbutamol + Terbutaline illustre la synergie renforçatrice** est faux : salbutamol + terbutaline (même récepteur β2) est une synergie additive parfaite. **Salbutamol / Théophylline illustre la synergie additive** est faux : salbutamol / théophylline (mécanismes différents) est une synergie renforçatrice.",
     "source": {
       "page": 14,
       "extrait": "Deux médicaments agissent dans le même sens, mais par des mécanismes différents."
@@ -1497,7 +1497,7 @@
       2,
       3
     ],
-    "explication": "a, b, c, d) Justes. e) Faux : dans l'irréversible, les récepteurs deviennent plus rares et l'effet est diminué.",
+    "explication": "**Même récepteur occupé dans les deux cas**, **réversible surmontable par augmentation de l'agoniste**, **irréversible insurmontable** et **effet maximal inchangé dans le réversible** sont justes. **Dans l'irréversible, l'effet maximal reste toujours le même** est faux : dans l'irréversible, les récepteurs deviennent plus rares et l'effet est diminué.",
     "source": {
       "page": 22,
       "extrait": "Récepteurs plus rares ; effet diminué"
@@ -1550,7 +1550,7 @@
       2,
       4
     ],
-    "explication": "PD2A = PD2AB : affinité non modifiée ; Effet AB max < Effet A max : activité intrinsèque diminuée. Les propositions b et d caractérisent l'antagonisme compétitif réversible.",
+    "explication": "**PD2A = PD2AB** et **l'affinité est non modifiée** sont justes : affinité non modifiée ; **Effet AB max < Effet A max** est juste : activité intrinsèque diminuée. **PD2AB < PD2A** et **Effet AB max = Effet A max** sont faux : ils caractérisent l'antagonisme compétitif réversible.",
     "source": {
       "page": 24,
       "extrait": "PD2A = PD2AB ------affinité non modifiée Effet AB max < Effet A max ------activité intrinsèque diminuée"
@@ -1710,7 +1710,7 @@
       2,
       4
     ],
-    "explication": "a, b, c, e) Justes : action sur la même fonction en sens inverse, via des récepteurs différents, effets biologiques opposés ; il est dit fonctionnel ou physiologique. d) Faux : le même site caractérise l'antagonisme compétitif.",
+    "explication": "**Même fonction physiologique en sens inverse**, **récepteurs différents**, **effets biologiques opposés** et **aussi appelé antagonisme physiologique** sont justes : action sur la même fonction en sens inverse, via des récepteurs différents, effets biologiques opposés ; il est dit fonctionnel ou physiologique. **Se fixent sur le même site du même récepteur** est faux : le même site caractérise l'antagonisme compétitif.",
     "source": {
       "page": 25,
       "extrait": "A et B ont une action sur la même fonction physiologique mais en sens inverse. Récepteurs différents. Effets biologiques opposés"
@@ -2180,7 +2180,7 @@
       2,
       4
     ],
-    "explication": "a, c, e) Justes. b) Faux : toute interaction à risque doit être régulièrement surveillée. d) Faux : il faut prendre en considération la demi-vie du médicament en cause.",
+    "explication": "**La connaissance du mécanisme est parfois indispensable**, **toute interaction à risque doit être régulièrement surveillée** et **on peut changer la voie d'administration de l'un des produits** sont justes. **Seules les interactions graves doivent être surveillées ponctuellement** est faux : toute interaction à risque doit être régulièrement surveillée. **La demi-vie n'a pas d'importance** est faux : il faut prendre en considération la demi-vie du médicament en cause.",
     "source": {
       "page": 31,
       "extrait": "Toute interaction à risque doit être régulièrement surveillée; La connaissance du mécanisme de l'interaction est parfois indispensable."
@@ -2415,7 +2415,7 @@
       2,
       4
     ],
-    "explication": "a, c, e) Justes. b) Faux : 2 lavages. d) Faux : les 30 min de repos ont lieu après l'isolement ; entre deux essais, le repos est de 1 à 2 min.",
+    "explication": "**Organe prélevé sur un animal fraîchement sacrifié**, **2 lavages après chaque essai** et **repos de 1 à 2 min entre deux essais** sont justes. **Un seul lavage** est faux : il y a 2 lavages. **Repos de 30 min entre deux essais** est faux : les 30 min de repos ont lieu après l'isolement ; entre deux essais, le repos est de 1 à 2 min.",
     "source": {
       "page": 35,
       "extrait": "Laisser l'organe se reposer pendant 1 à 2 mn puis recommencer de nouveau."
@@ -2467,7 +2467,7 @@
       0,
       1
     ],
-    "explication": "a, b) Justes. c) Faux : ACh + anesthésiques locaux est un antagonisme non compétitif. d) Faux : insuline / glucagon est un antagonisme fonctionnel.",
+    "explication": "**Dobutamine / Acébutolol : compétitif réversible** et **Phénoxybenzamine : compétitif irréversible** sont justes. **Acétylcholine + anesthésiques locaux : fonctionnel** est faux : c'est un antagonisme non compétitif. **Insuline / glucagon : non compétitif** est faux : c'est un antagonisme fonctionnel.",
     "source": {
       "page": 24,
       "extrait": "Exemple: Ach + anesthésiques locaux"

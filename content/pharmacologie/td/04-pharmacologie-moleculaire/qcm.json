@@ -15,7 +15,7 @@
       1,
       2
     ],
-    "explication": "La préparation est un organe isolé (jéjunum de lapin) placé dans un bain à organe : a, b et c reprennent les deux objectifs de l'énoncé. d est faux : il s'agit d'un organe isolé, pas d'un animal entier. e est donc faux.",
+    "explication": "La préparation est un organe isolé (jéjunum de lapin) placé dans un bain à organe : **jéjunum isolé monté en bain à organe**, **étude de l'acétylcholine** et **étude de la scopolamine vis-à-vis de l'acétylcholine** reprennent le montage et les deux objectifs de l'énoncé. **L'expérience in vivo chez le lapin entier** est fausse : il s'agit d'un organe isolé, pas d'un animal entier. **Toutes les propositions sont correctes** est donc fausse.",
     "source": {
       "page": 1,
       "extrait": "Une préparation à base de jéjunum isolé de l'estomac de lapin est montée dans le but d'étudier"
@@ -43,7 +43,7 @@
       2,
       3
     ],
-    "explication": "On lave, on laisse reposer 2 min (a juste, b faux), on ajoute 5 µg/ml de scopolamine (c) qu'on laisse agir 3 min (d) puis on ajoute les doses croissantes d'acétylcholine : la scopolamine précède l'agoniste (e faux).",
+    "explication": "On lave, on laisse reposer 2 min : **l'organe est lavé puis laissé au repos 2 min** est juste et **3 min de repos après le lavage** est faux. On ajoute 5 µg/ml de scopolamine (juste) qu'on laisse agir 3 min avant l'acétylcholine (juste), puis on ajoute les doses croissantes d'acétylcholine : **la scopolamine ajoutée après les doses d'acétylcholine** est fausse, puisque la scopolamine précède l'agoniste.",
     "source": {
       "page": 1,
       "extrait": "On lave et on laisse l'organe se reposer pendant 2 min, on ajoute dans le bain 5 g/ml de scopolamine"
@@ -70,7 +70,7 @@
       0,
       2
     ],
-    "explication": "Les doses d'acétylcholine sont croissantes (b faux) jusqu'à reproduire les effets obtenus avec l'acétylcholine seule (a). Le tableau II va de 20 à 200 µg/ml (c) ; 10 à 100 µg/ml correspond au tableau I (d faux).",
+    "explication": "Les doses d'acétylcholine sont croissantes (**doses décroissantes** est faux) jusqu'à reproduire les effets obtenus avec l'acétylcholine seule (juste). Le tableau II va de 20 à 200 µg/ml (**de 20 à 200 µg/ml** est juste) ; 10 à 100 µg/ml correspond au tableau I (**de 10 à 100 µg/ml** est faux).",
     "source": {
       "page": 1,
       "extrait": "jusqu'à l'obtention des effets ayant la même intensité que l'acétylcholine seule."
@@ -124,7 +124,7 @@
       1,
       2
     ],
-    "explication": "% = contraction / 60 × 100 : 15/60 = 25 % (a), 30/60 = 50 % (b), 50/60 ≈ 83,3 % (c). À 70 µg/ml la contraction est de 40 mm, soit ≈ 66,7 % et non 58,3 % (d faux), donc e faux.",
+    "explication": "% = contraction / 60 × 100 : 15/60 = 25 % (30 µg/ml, juste), 30/60 = 50 % (60 µg/ml, juste), 50/60 ≈ 83,3 % (80 µg/ml, juste). À 70 µg/ml la contraction est de 40 mm, soit ≈ 66,7 % et non 58,3 % (**70 µg/ml donnent environ 58,3 %** est faux), donc **Toutes les propositions sont correctes** est fausse.",
     "source": {
       "page": 2,
       "extrait": "réponse en pourcentage de réponse maximale en fonction du logarithme décimale de la dose"
@@ -154,7 +154,7 @@
       3,
       4
     ],
-    "explication": "Les quatre valeurs sont exactes ; l'abscisse de la courbe demandée est le logarithme décimal de la dose. La proposition e est donc juste.",
+    "explication": "Les quatre valeurs sont exactes ; l'abscisse de la courbe demandée est le logarithme décimal de la dose. La proposition **Toutes les propositions sont correctes** est donc juste.",
     "source": {
       "page": 2,
       "extrait": "réponse en pourcentage de réponse maximale en fonction du logarithme décimale de la dose"
@@ -181,7 +181,7 @@
       0,
       1
     ],
-    "explication": "L'énoncé demande la réponse en pourcentage de la réponse maximale en fonction du logarithme décimal de la dose : a et b justes, c et d faux.",
+    "explication": "L'énoncé demande la réponse en pourcentage de la réponse maximale en fonction du logarithme décimal de la dose : **réponse en pourcentage de la réponse maximale en ordonnée** et **logarithme décimal de la dose en abscisse** sont justes ; **la dose en échelle linéaire** et **la contraction brute en mm** sont fausses.",
     "source": {
       "page": 2,
       "extrait": "réponse en pourcentage de réponse maximale en fonction du logarithme décimale de la dose"
@@ -207,7 +207,7 @@
       0,
       2
     ],
-    "explication": "50 % de 60 mm = 30 mm, obtenus avec 60 µg/ml d'acétylcholine seule (a, c). 30 est la contraction en mm, pas la dose (b faux) ; 50 µg/ml donnent 25 mm (d faux) ; 120 µg/ml est la CE50 en présence de scopolamine (e faux).",
+    "explication": "50 % de 60 mm = 30 mm, obtenus avec 60 µg/ml d'acétylcholine seule (**vaut 60 µg/ml** et **correspond à une contraction de 30 mm** sont justes). 30 est la contraction en mm, pas la dose (**vaut 30 µg/ml** est faux) ; 50 µg/ml donnent 25 mm (**vaut 50 µg/ml** est faux) ; 120 µg/ml est la CE50 en présence de scopolamine (**vaut 120 µg/ml** est faux).",
     "source": {
       "page": 1,
       "extrait": "Contraction du Jéjunum (mm) 5 10 15 20 25 30 40 50 60 60"
@@ -234,7 +234,7 @@
       2,
       3
     ],
-    "explication": "En présence de scopolamine, 30 mm (50 %) sont obtenus avec 120 µg/ml (a), soit le double de 60 µg/ml (c) : x = 120/60 = 2 (d). b est la valeur sans antagoniste, donc e faux.",
+    "explication": "En présence de scopolamine, 30 mm (50 %) sont obtenus avec 120 µg/ml (juste), soit le double de 60 µg/ml (juste) : x = 120/60 = 2 (juste). La valeur de 60 µg/ml est celle sans antagoniste (**elle vaut 60 µg/ml** est faux), donc **Toutes les propositions sont correctes** est fausse.",
     "source": {
       "page": 1,
       "extrait": "Dose d'acétylcholine en présence de scopolamine (g)/ml 20 40 60 80 100 120 140 160 180 200"
@@ -262,7 +262,7 @@
       1,
       3
     ],
-    "explication": "60 µg/ml = 60 mg/L = 0,06 g/L ; 0,06 / 181,7 ≈ 3,3 × 10⁻⁴ mol/L (b juste, c faux d'un facteur 1000). Le poids moléculaire utilisé est celui de l'acétylcholine (d).",
+    "explication": "60 µg/ml = 60 mg/L = 0,06 g/L (juste) ; 0,06 / 181,7 ≈ 3,3 × 10⁻⁴ mol/L (**environ 3,3 × 10⁻⁴ mol/L** est juste, **environ 3,3 × 10⁻⁷ mol/L** est faux d'un facteur 1000). Le poids moléculaire utilisé est celui de l'acétylcholine (juste).",
     "source": {
       "page": 2,
       "extrait": "Poids moléculaire Acétylcholine = 181,7gr/mol"
@@ -315,7 +315,7 @@
       1,
       3
     ],
-    "explication": "CE50 = 120 µg/ml = 6,6 × 10⁻⁴ mol/L ; pD2 = − log (6,6 × 10⁻⁴) ≈ 3,18. Il diminue (c faux) de 3,48 − 3,18 ≈ 0,30 = log 2, car la CE50 est doublée.",
+    "explication": "CE50 = 120 µg/ml = 6,6 × 10⁻⁴ mol/L ; pD2 = − log (6,6 × 10⁻⁴) ≈ 3,18. Il diminue (**augmente par rapport à l'acétylcholine seule** est faux) de 3,48 − 3,18 ≈ 0,30 = log 2, car la CE50 est doublée.",
     "source": {
       "page": 2,
       "extrait": "Calculer les PD2 de l'Acétylcholine seule et l'Acétylcholine en présence scopolamine."
@@ -341,7 +341,7 @@
       0,
       1
     ],
-    "explication": "Il faut une dose double d'acétylcholine pour le même effet : la courbe se déplace vers la droite (b, d faux) et l'affinité apparente de l'agoniste diminue (a). L'effet maximal (60 mm) est conservé (c faux).",
+    "explication": "Il faut une dose double d'acétylcholine pour le même effet : la courbe se déplace vers la droite (**vers la droite** est juste, **vers la gauche** est faux) et l'affinité apparente de l'agoniste diminue (juste). L'effet maximal (60 mm) est conservé (**diminution de l'effet maximal** est faux).",
     "source": {
       "page": 2,
       "extrait": "Comparer les deux courbes et déduire de quel phénomène il s'agit ?"
@@ -422,7 +422,7 @@
       1,
       3
     ],
-    "explication": "Dans l'antagonisme compétitif, agoniste et antagoniste se disputent le même récepteur ; l'effet est surmontable et l'affinité apparente de l'agoniste diminue. L'effet maximal (activité intrinsèque) est conservé : c faux, donc e faux.",
+    "explication": "Dans l'antagonisme compétitif, agoniste et antagoniste se disputent le même récepteur ; l'effet est surmontable et l'affinité apparente de l'agoniste diminue. L'effet maximal (activité intrinsèque) est conservé : **une diminution de l'activité intrinsèque** est faux, donc **Toutes les propositions sont correctes** est fausse.",
     "source": {
       "page": 1,
       "extrait": "jusqu'à l'obtention des effets ayant la même intensité que l'acétylcholine seule."
@@ -449,7 +449,7 @@
       1,
       2
     ],
-    "explication": "5 µg/ml = 5 mg/L = 5 × 10⁻³ g/L ; 5 × 10⁻³ / 384,3 ≈ 1,3 × 10⁻⁵ mol/L. d est faux d'un facteur 1000.",
+    "explication": "5 µg/ml = 5 mg/L = 5 × 10⁻³ g/L ; 5 × 10⁻³ / 384,3 ≈ 1,3 × 10⁻⁵ mol/L. **Environ 1,3 × 10⁻² mol/L** est faux d'un facteur 1000.",
     "source": {
       "page": 2,
       "extrait": "Poids moléculaire Scopolamine = 384,3 gr/mol"
@@ -476,7 +476,7 @@
       1,
       3
     ],
-    "explication": "La dose d'acétylcholine est multipliée par 2 en présence de 5 µg/ml de scopolamine : x = 2 (c faux, 5 est la concentration de scopolamine en µg/ml). Le pAx est donc ici un pA2.",
+    "explication": "La dose d'acétylcholine est multipliée par 2 en présence de 5 µg/ml de scopolamine : x = 2 (**ici x = 5** est faux, 5 est la concentration de scopolamine en µg/ml). Le pAx est donc ici un pA2.",
     "source": {
       "page": 2,
       "extrait": "Calculer le PAx et le PA2 de la scopolamine vis-à-vis de l'acétylcholine."
@@ -530,7 +530,7 @@
       1,
       2
     ],
-    "explication": "Le pA2 caractérise l'antagoniste : plus il faut peu d'antagoniste pour doubler la dose d'agoniste, plus − log [B] est grand et plus l'affinité de l'antagoniste est forte. Le pD2 est la grandeur de l'agoniste (d faux).",
+    "explication": "Le pA2 caractérise l'antagoniste : plus il faut peu d'antagoniste pour doubler la dose d'agoniste, plus − log [B] est grand et plus l'affinité de l'antagoniste est forte. Le pD2 est la grandeur de l'agoniste (**une grandeur propre à l'agoniste** est faux).",
     "source": {
       "page": 2,
       "extrait": "Calculer le PAx et le PA2 de la scopolamine vis-à-vis de l'acétylcholine."
@@ -584,7 +584,7 @@
       1,
       2
     ],
-    "explication": "L'énoncé précise que l'acétylcholine est un parasympathomimétique direct et donne son poids moléculaire (181,7 g/mol). Le tableau I montre une contraction croissante avec la dose. Elle est agoniste, non antagoniste (d faux).",
+    "explication": "L'énoncé précise que l'acétylcholine est un parasympathomimétique direct et donne son poids moléculaire (181,7 g/mol). Le tableau I montre une contraction croissante avec la dose. Elle est agoniste, non antagoniste (**C'est un antagoniste** est faux).",
     "source": {
       "page": 2,
       "extrait": "A quelle catégorie appartient la scopolamine sachant que l'acétylcholine est un parasympathomimétique direct ?"
@@ -611,7 +611,7 @@
       1,
       2
     ],
-    "explication": "D'après le tableau II : 40 → 10 mm, 120 → 30 mm, 200 → 60 mm. 100 µg/ml donnent 25 mm (et non 50 mm), donc d et e faux.",
+    "explication": "D'après le tableau II : 40 → 10 mm, 120 → 30 mm, 200 → 60 mm. 100 µg/ml donnent 25 mm (et non 50 mm), donc **100 µg/ml donnent 50 mm** et **Toutes les propositions sont correctes** sont faux.",
     "source": {
       "page": 1,
       "extrait": "Dose d'acétylcholine en présence de scopolamine (g)/ml 20 40 60 80 100 120 140 160 180 200"
@@ -665,7 +665,7 @@
       1,
       2
     ],
-    "explication": "60 → 15 mm = 25 % ; 140 → 40 mm ≈ 66,7 % ; 160 → 50 mm ≈ 83,3 %. 20 µg/ml donnent 5 mm, soit ≈ 8,3 % (d faux).",
+    "explication": "60 → 15 mm = 25 % ; 140 → 40 mm ≈ 66,7 % ; 160 → 50 mm ≈ 83,3 %. 20 µg/ml donnent 5 mm, soit ≈ 8,3 % (**20 µg/ml donnent environ 16,7 %** est faux).",
     "source": {
       "page": 1,
       "extrait": "Dose d'acétylcholine en présence de scopolamine (g)/ml 20 40 60 80 100 120 140 160 180 200"
@@ -850,7 +850,7 @@
       1,
       2
     ],
-    "explication": "De 10 à 60 µg/ml : +5 mm par palier (5 → 30 mm) ; de 60 à 90 : +10 mm par palier (30 → 60 mm) ; puis plateau à 60 mm. La réponse n'est donc pas proportionnelle sur toute la gamme (d et e faux).",
+    "explication": "De 10 à 60 µg/ml : +5 mm par palier (5 → 30 mm) ; de 60 à 90 : +10 mm par palier (30 → 60 mm) ; puis plateau à 60 mm. La réponse n'est donc pas proportionnelle sur toute la gamme (**la contraction est proportionnelle à la dose sur toute la gamme** et **Toutes les propositions sont correctes** sont faux).",
     "source": {
       "page": 1,
       "extrait": "Contraction du Jéjunum (mm) 5 10 15 20 25 30 40 50 60 60"
@@ -878,7 +878,7 @@
       1,
       2
     ],
-    "explication": "L'énoncé donne 181,7 g/mol pour l'acétylcholine et 384,3 g/mol pour la scopolamine (d inverse les valeurs). Ils permettent de convertir les µg/ml en mol/L, indispensables au calcul des p (− log de concentrations molaires).",
+    "explication": "L'énoncé donne 181,7 g/mol pour l'acétylcholine et 384,3 g/mol pour la scopolamine (**Acétylcholine : 384,3 g/mol** inverse les valeurs). Ils permettent de convertir les µg/ml en mol/L, indispensables au calcul des p (− log de concentrations molaires).",
     "source": {
       "page": 2,
       "extrait": "Poids moléculaire Scopolamine = 384,3 gr/mol"

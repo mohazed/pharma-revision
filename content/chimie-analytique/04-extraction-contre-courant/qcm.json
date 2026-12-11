@@ -501,7 +501,7 @@
     "correctes": [
       0
     ],
-    "explication": "ρ = 1 − (α−1)/(αⁿ⁺¹−1) = (αⁿ⁺¹ − 1 − α + 1)/(αⁿ⁺¹ − 1) = (αⁿ⁺¹ − α)/(αⁿ⁺¹ − 1). La forme d est la fraction restante.",
+    "explication": "ρ = 1 − (α−1)/(αⁿ⁺¹−1) = (αⁿ⁺¹ − 1 − α + 1)/(αⁿ⁺¹ − 1) = (αⁿ⁺¹ − α)/(αⁿ⁺¹ − 1). La forme (α − 1)/(αⁿ⁺¹ − 1) est la fraction restante.",
     "source": {
       "page": 4,
       "extrait": "ρ = (α n+1 − α)/(α n+1 − 1)"
@@ -911,7 +911,7 @@
       2,
       4
     ],
-    "explication": "a, b, c et e sont des formules du contre-courant. 1 − 1/(1+α)ⁿ est le rendement de l'extraction répétée.",
+    "explication": "Les formules de QAn, de HEET, du nombre d'étages n et la relation de conservation QA0 = QAn + QB1 sont celles du contre-courant. 1 − 1/(1+α)ⁿ est le rendement de l'extraction répétée.",
     "source": {
       "page": 4,
       "extrait": "QB1 = QA0 – QAn"

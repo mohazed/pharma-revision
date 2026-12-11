@@ -15,7 +15,7 @@
       3,
       4
     ],
-    "explication": "La phase biopharmaceutique va de la forme pharmaceutique au passage du PA en solution : elle comprend la libération (a, e) et la dissolution (d). L'absorption appartient à la phase pharmacocinétique (ADME), donc b est fausse. L'interaction médicament–organisme correspond à la phase pharmacodynamique (c fausse).",
+    "explication": "La phase biopharmaceutique va de la forme pharmaceutique au passage du PA en solution : elle comprend **la libération** du principe actif (la libération concerne l'administration extravasculaire d'une forme solide) et **la dissolution**. **L'absorption** appartient à la phase pharmacocinétique (ADME) : fausse. **L'interaction médicament–organisme** correspond à la phase pharmacodynamique : fausse.",
     "source": {
       "page": 3,
       "extrait": "Libération : mise à disposition du PA (principe actif) après l'administration extravasculaire d'une forme pharmaceutique solide."
@@ -41,7 +41,7 @@
     "correctes": [
       1
     ],
-    "explication": "Le cours précise que pour traverser les membranes, le PA doit être dispersé à l'état de solution (b). C'est au contraire la fraction non ionisée qui traverse les membranes (a fausse). Une forme solide doit d'abord être libérée puis dissoute (d fausse). La liaison aux protéines plasmatiques n'est pas une condition de passage évoquée (c fausse).",
+    "explication": "Le cours précise que pour traverser les membranes, le PA doit être **dispersé à l'état de solution**. C'est au contraire la fraction non ionisée qui traverse les membranes, donc **obligatoirement sous forme ionisée** est faux. Une **forme solide non désagrégée** doit d'abord être libérée puis dissoute : fausse. **Lié à une protéine plasmatique** n'est pas une condition de passage évoquée : fausse.",
     "source": {
       "page": 3,
       "extrait": "Pour pouvoir traverser les membranes, le PA doit être dispersé à l'état de solution."
@@ -70,7 +70,7 @@
       2,
       3
     ],
-    "explication": "La phase pharmacocinétique décrit le devenir du médicament dans l'organisme : Absorption, Distribution, Métabolisme, Élimination (ADME), donc a, b, d et c sont justes. La libération appartient à la phase biopharmaceutique (e fausse).",
+    "explication": "La phase pharmacocinétique décrit le devenir du médicament dans l'organisme : Absorption, Distribution, Métabolisme, Élimination (ADME), donc **l'absorption**, **la distribution**, **le métabolisme** et **l'élimination** sont justes. **La libération du principe actif** appartient à la phase biopharmaceutique : fausse.",
     "source": {
       "page": 4,
       "extrait": "Absorption Distribution Métabolisme Elimination"
@@ -96,7 +96,7 @@
     "correctes": [
       1
     ],
-    "explication": "L'absorption est le transfert des médicaments de leur site d'administration vers la circulation générale (b). Le passage du sang vers les tissus correspond à la distribution (d fausse), la transformation en métabolites au métabolisme (c fausse). L'absorption n'est pas une condition nécessaire à l'effet thérapeutique, par exemple pour les topiques intestinaux (a fausse), donc e est fausse.",
+    "explication": "L'absorption est le transfert des médicaments de leur site d'administration vers la circulation générale, ce qui correspond à **ce transfert vers la circulation générale**. Le passage du sang vers les tissus correspond à la distribution, la transformation en métabolites au métabolisme : ces définitions sont fausses. **Une condition toujours nécessaire à l'effet thérapeutique** est fausse, car l'absorption n'est pas nécessaire, par exemple pour les topiques intestinaux ; **toutes les propositions sont correctes** est donc fausse aussi.",
     "source": {
       "page": 6,
       "extrait": "Transfert des médicaments de leur site d'administration vers la circulation générale"
@@ -121,7 +121,7 @@
     "correctes": [
       2
     ],
-    "explication": "Le cours cite les topiques intestinaux comme exemple montrant que l'absorption n'est pas une condition nécessaire à l'effet thérapeutique (c). Ils n'ont donc pas besoin d'être absorbés ni de rejoindre la circulation générale (a, d fausses). Ils ne sont pas cités comme exemple de transport actif (b fausse).",
+    "explication": "Le cours cite les topiques intestinaux comme exemple montrant que **l'absorption n'est pas une condition nécessaire à l'effet thérapeutique** : juste. Ils n'ont donc pas besoin d'être absorbés ni de rejoindre la circulation générale, donc **doivent obligatoirement être absorbés** et **agissent après passage dans la circulation générale** sont fausses. Ils ne sont pas cités comme exemple de **transport actif** : fausse.",
     "source": {
       "page": 6,
       "extrait": "L'absorption n'est pas une condition nécessaire à l'effet thérapeutique Ex: les topiques intestinaux"
@@ -148,7 +148,7 @@
       1,
       3
     ],
-    "explication": "La diffusion passive se fait par pénétration par dissolution (d), dans le sens du gradient de concentration (b), et concerne la fraction liposoluble et non ionisée (a). Elle ne nécessite pas d'énergie (c fausse) et ne fait pas intervenir de transporteur (e fausse).",
+    "explication": "La diffusion passive se fait par pénétration par dissolution dans la membrane, **dans le sens du gradient de concentration**, et concerne **la fraction liposoluble et non ionisée** : ces trois propositions sont justes. Elle ne **nécessite pas d'énergie** et ne **fait pas intervenir de transporteur** : ces deux propositions sont fausses.",
     "source": {
       "page": 8,
       "extrait": "Dans le sens du gradient de concentration , Concerne la fraction liposoluble et non ionisée"
@@ -174,7 +174,7 @@
     "correctes": [
       0
     ],
-    "explication": "La diffusion passive se fait sans transporteur (a), donc il n'y a pas de phénomène de saturation, de compétition ni de spécificité (b, d, c fausses). La proposition e est donc fausse.",
+    "explication": "La diffusion passive **ne nécessite pas de transporteur** : juste. Il n'y a donc ni **phénomène de saturation**, ni **spécificité**, ni **compétition** : ces propositions sont fausses. **Toutes les propositions sont correctes** est donc fausse.",
     "source": {
       "page": 8,
       "extrait": "Pas de transporteurs: pas de phénomène de saturation; compétition et de spécificité."
@@ -203,7 +203,7 @@
       3,
       4
     ],
-    "explication": "La diffusion facilitée se fait dans le sens du gradient de concentration (a), nécessite un transporteur (e), présente saturation, spécificité et compétition (b) ; l'exemple cité est la résorption duodénale des ions Ca++ (d). Elle ne nécessite pas d'énergie (c fausse).",
+    "explication": "La diffusion facilitée se fait **dans le sens du gradient de concentration**, **nécessite un transporteur**, présente **saturation, spécificité et compétition** ; l'exemple cité est **la résorption duodénale des ions Ca++**. Ces quatre propositions sont justes. Elle **ne nécessite pas d'énergie** : la proposition affirmant le contraire est fausse.",
     "source": {
       "page": 8,
       "extrait": "Exp : résorption duodénale des ions Ca++."
@@ -232,7 +232,7 @@
       3,
       4
     ],
-    "explication": "Le transport actif se fait contre le gradient de concentration (b), nécessite un transporteur spécifique (d) et de l'énergie par hydrolyse de l'ATP (e). Les exemples cités sont la méthyldopa et la vitamine B12 (c). Il présente au contraire saturation, spécificité et compétition (a fausse).",
+    "explication": "Le transport actif se fait **contre le gradient de concentration**, **nécessite un transporteur spécifique** et **de l'énergie fournie par l'hydrolyse de l'ATP**. Les exemples cités sont **la méthyldopa et la vitamine B12**. Ces quatre propositions sont justes. Il présente au contraire saturation, spécificité et compétition : **il ne présente pas de phénomène de saturation** est fausse.",
     "source": {
       "page": 10,
       "extrait": "Nécessite de l'énergie (hydrolyse de l'ATP), Phénomène de saturation ;spécificité et compétition. Exp: la méthyldopa, vitamine B12."
@@ -286,7 +286,7 @@
       2,
       4
     ],
-    "explication": "Les deux mécanismes nécessitent un transporteur (b) et présentent saturation, spécificité et compétition (c, e). Seul le transport actif consomme de l'énergie (d fausse) et se fait contre le gradient de concentration (a fausse) ; la diffusion facilitée se fait dans le sens du gradient sans énergie.",
+    "explication": "Les deux mécanismes **nécessitent un transporteur** et présentent un **phénomène de saturation** et de **compétition** (avec la spécificité) : justes. Seul le transport actif consomme de l'énergie et se fait contre le gradient de concentration, donc **passage contre le gradient** et **consommation d'énergie** sont fausses ; la diffusion facilitée se fait dans le sens du gradient sans énergie.",
     "source": {
       "page": 10,
       "extrait": "Nécessite un transporteur spécifique, Nécessite de l'énergie (hydrolyse de l'ATP), Phénomène de saturation ;spécificité et compétition."
@@ -314,7 +314,7 @@
       0,
       3
     ],
-    "explication": "La diffusion passive et la diffusion facilitée se font toutes deux dans le sens du gradient de concentration (a) et sans énergie (d). Seule la diffusion facilitée nécessite un transporteur et présente une saturation (c, b fausses), donc e est fausse.",
+    "explication": "La diffusion passive et la diffusion facilitée se font toutes deux **dans le sens du gradient de concentration** et **sans consommation d'énergie** : justes. Seule la diffusion facilitée nécessite un transporteur et présente une saturation, donc **phénomène de saturation** et **présence d'un transporteur** sont fausses, et **toutes les propositions sont correctes** est fausse.",
     "source": {
       "page": 8,
       "extrait": "Se fait dans le sens du gradient de concentration, Nécessite un transporteur, Pas d'énergie,"
@@ -344,7 +344,7 @@
       2,
       4
     ],
-    "explication": "Sur le graphique du cours, la diffusion facilitée par un transporteur atteint une Vmax, et le Km correspond à la concentration donnant Vmax/2 (a, e). Cette saturation est due au transporteur (c). La diffusion simple, sans transporteur, n'est pas saturable : sa vitesse ne présente pas de plateau (d fausse, b juste).",
+    "explication": "Sur le graphique du cours, la diffusion facilitée par un transporteur atteint **une vitesse maximale (Vmax)**, et **le Km correspond à la concentration donnant Vmax/2** : justes. **Cette saturation est due à l'intervention d'un transporteur** : juste. La diffusion simple, sans transporteur, **n'est pas saturable** : juste ; sa vitesse ne présente pas de plateau, donc **la vitesse de la diffusion simple atteint un plateau** est fausse.",
     "source": {
       "page": 9,
       "extrait": "Vitesse de transport Vmax Vmax/2 Diffusion simple Diffusion facilitée par un transporteur Km"
@@ -372,7 +372,7 @@
       3,
       4
     ],
-    "explication": "La filtration est le passage de l'eau et de petites molécules (e) à travers les pores membranaires (b), selon la pression osmotique (hydrostatique) (d). Les grosses molécules passent par endocytose (phagocytose), pas par filtration (a fausse). L'hydrolyse de l'ATP caractérise le transport actif (c fausse).",
+    "explication": "La filtration est le passage de **l'eau et de petites molécules** à travers **les pores membranaires**, selon **la pression osmotique (hydrostatique)** : ces trois propositions sont justes. Les grosses molécules passent par endocytose (phagocytose), pas par filtration : **elle concerne les grosses molécules** est fausse. L'hydrolyse de l'ATP caractérise le transport actif : **elle nécessite l'hydrolyse de l'ATP** est fausse.",
     "source": {
       "page": 11,
       "extrait": "Filtration: passage de l'eau et de petites molécules à travers les pores membranaires , selon la pression osmotique (hydrostatique)."
@@ -400,7 +400,7 @@
       3,
       4
     ],
-    "explication": "L'endocytose est le passage de particules (c) : phagocytose pour les grosses molécules (e) et pinocytose pour les liquides (d). La phagocytose ne concerne pas les liquides (b fausse). Le passage de l'eau à travers les pores correspond à la filtration (a fausse).",
+    "explication": "L'endocytose est **le passage de particules** : phagocytose pour **les grosses molécules** et pinocytose pour **les liquides** : justes. **La phagocytose concerne les liquides** est fausse. **Le passage de l'eau à travers les pores membranaires** correspond à la filtration : fausse pour l'endocytose.",
     "source": {
       "page": 11,
       "extrait": "Endocytose: passage des particules : Grosses molécules : phagocytose. Liquides : pinocytose."
@@ -453,7 +453,7 @@
       3,
       4
     ],
-    "explication": "Les facteurs physico-chimiques liés au médicament sont le caractère de solubilité, la taille de la molécule et l'état d'ionisation (e, d, a). La surface de contact et l'épaisseur de la membrane sont des facteurs liés aux propriétés de la membrane et du milieu (b, c fausses).",
+    "explication": "Les facteurs physico-chimiques liés au médicament sont **le caractère de solubilité**, **la taille de la molécule** et **l'état d'ionisation**. **La surface de contact membranaire** et **l'épaisseur de la membrane** sont des facteurs liés aux propriétés de la membrane et du milieu : fausses.",
     "source": {
       "page": 12,
       "extrait": "Caractère de solubilité Taille de la molécule État D'ionisation"
@@ -480,7 +480,7 @@
       3,
       4
     ],
-    "explication": "Toute substance doit être en solution pour être résorbée (e, hydrosolubilité) et la liposolubilité permet de traverser la membrane lipidique par diffusion (d). Un équilibre entre les deux est nécessaire (b), donc a est fausse. La liposolubilité est portée par la fraction non ionisée (c fausse).",
+    "explication": "**Toute substance doit être en solution** pour être résorbée (hydrosolubilité) et **la liposolubilité permet de traverser par diffusion la membrane lipidique** : justes. **Un état d'équilibre doit exister entre hydrosolubilité et liposolubilité** : juste, donc **plus un médicament est hydrosoluble, mieux il traverse toujours les membranes lipidiques** est fausse. **La liposolubilité portée par la fraction ionisée** est fausse : elle est portée par la fraction non ionisée.",
     "source": {
       "page": 13,
       "extrait": "Un état d'équilibre doit exister entre l'hydrosolubilité et la liposolubilité."
@@ -509,7 +509,7 @@
       3,
       4
     ],
-    "explication": "Le Ks renseigne sur la liposolubilité, portée par la fraction non ionisée (a, d). Plus il est élevé, plus le médicament est liposoluble et plus il passe une membrane lipidique (e, b). Un Ks élevé ne traduit donc pas une hydrosolubilité élevée (c fausse).",
+    "explication": "Le Ks **renseigne sur la liposolubilité**, **portée par la fraction non ionisée** : juste. **Plus il est élevé, plus le médicament est liposoluble** et **plus le principe actif passe une membrane lipidique** : justes. Un Ks élevé ne traduit donc pas une hydrosolubilité élevée : **plus il est élevé, plus le médicament est hydrosoluble** est fausse.",
     "source": {
       "page": 13,
       "extrait": "Plus le Ks est élevé, plus le médicament est liposoluble. Plus le Ks est élevé, plus le PA passe une membrane lipidique"
@@ -536,7 +536,7 @@
       0,
       1
     ],
-    "explication": "Plus le Ks est élevé, plus le médicament est liposoluble et plus il passe une membrane lipidique : A est donc plus liposoluble (b) et traverse mieux la membrane (a). d, c et e contredisent cette règle.",
+    "explication": "Plus le Ks est élevé, plus le médicament est liposoluble et plus il passe une membrane lipidique : **A est plus liposoluble que B** et **A traverse mieux une membrane lipidique que B** sont donc justes. **B est plus liposoluble que A**, **le Ks ne renseigne pas sur la liposolubilité** et **A et B traversent identiquement les membranes** contredisent cette règle : fausses.",
     "source": {
       "page": 13,
       "extrait": "Plus le Ks est élevé, plus le PA passe une membrane lipidique"
@@ -561,7 +561,7 @@
     "correctes": [
       0
     ],
-    "explication": "Le cours présente la taille (PM) comme un facteur physico-chimique du médicament : plus la taille augmente, plus l'absorption diminue (a juste, c et b fausses). Il s'agit d'un facteur lié au médicament et non à la membrane (d fausse).",
+    "explication": "Le cours présente la taille (PM) comme un facteur physico-chimique du médicament : **l'augmentation de la taille diminue l'absorption** est juste, alors que **aucune influence** et **l'augmentation de la taille augmente l'absorption** sont fausses. **Un facteur lié aux propriétés de la membrane** est faux : c'est un facteur lié au médicament.",
     "source": {
       "page": 14,
       "extrait": "Taille (PM) Absorption"
@@ -590,7 +590,7 @@
       2,
       3
     ],
-    "explication": "Les médicaments sont des acides faibles ou des bases faibles (a), caractérisés par leur pKa (d) ; leur état d'ionisation dépend du pH du milieu (b). Seule la fraction non ionisée traverse les membranes (c juste, e fausse).",
+    "explication": "**Les médicaments sont soit des acides faibles soit des bases faibles**, **caractérisés par leur pKa** ; **leur état d'ionisation dépend du pH du milieu**. **Seule la fraction non ionisée traverse les membranes** est juste, donc **seule la fraction ionisée traverse les membranes** est fausse.",
     "source": {
       "page": 15,
       "extrait": "Seule la fraction non ionisée traverse les membranes."
@@ -619,7 +619,7 @@
       2,
       3
     ],
-    "explication": "Pour un acide : R-COOH ⇌ R-COO− + H+, avec pH = pKa + log [ionisée]/[non ionisée] (a juste, e fausse : c'est la formule de la base). R-COO− est la forme ionisée (d) et R-COOH la forme non ionisée (c). Si pH = pKa, le log vaut 0, donc le rapport vaut 1 (b).",
+    "explication": "Pour un acide : R-COOH ⇌ R-COO− + H+, avec **pH = pKa + log [forme ionisée] / [forme non ionisée]** (juste) ; la formule inverse, **pH = pKa + log [forme non ionisée] / [forme ionisée]**, est fausse : c'est celle de la base. **R-COO− est la forme ionisée** et **R-COOH la forme non ionisée** : justes. **Lorsque pH = pKa**, le log vaut 0, donc le rapport vaut 1 : les formes sont en quantités égales (juste).",
     "source": {
       "page": 16,
       "extrait": "Pour un acide : R-COOH R-COO- +H + [forme ionisée] PH= pKa + log [forme non ionisée]"
@@ -647,7 +647,7 @@
       3,
       4
     ],
-    "explication": "Pour une base : R-NH2 + H+ ⇌ R-NH3+, avec pH = pKa + log [non ionisée]/[ionisée] (e juste, c fausse). R-NH3+ est la forme ionisée (d juste, a fausse), obtenue par captation d'un proton (b).",
+    "explication": "Pour une base : R-NH2 + H+ ⇌ R-NH3+, avec **pH = pKa + log [forme non ionisée] / [forme ionisée]** (juste ; la formule avec le rapport inverse est fausse). **La forme ionisée est R-NH3+** (juste), donc **la forme non ionisée est R-NH3+** est fausse. **La base capte un proton H+ pour s'ioniser** : juste.",
     "source": {
       "page": 16,
       "extrait": "Pour une base: R-NH2+H + R-NH3+ [forme non ionisée] PH=PKa+log [forme ionisée]"
@@ -675,7 +675,7 @@
       2,
       3
     ],
-    "explication": "Pour un acide : log([I]/[NI]) = pH − pKa = 2 − 4 = −2, donc [I]/[NI] = 10⁻² = 1/100 (c juste, b fausse). La forme non ionisée est majoritaire (d juste, e fausse) ; or seule la fraction non ionisée traverse les membranes, ce qui favorise le passage (a).",
+    "explication": "Pour un acide : log([I]/[NI]) = pH − pKa = 2 − 4 = −2, donc [I]/[NI] = 10⁻² = 1/100 : **le rapport vaut 1/100** est juste, **le rapport vaut 100** est faux. **La forme non ionisée est largement majoritaire** est juste, **la forme ionisée est largement majoritaire** est fausse ; or seule la fraction non ionisée traverse les membranes, ce qui **favorise le passage transmembranaire par diffusion passive**.",
     "source": {
       "page": 16,
       "extrait": "PH= pKa + log [forme ionisée] [forme non ionisée]"
@@ -704,7 +704,7 @@
       2,
       3
     ],
-    "explication": "Pour une base : log([NI]/[I]) = pH − pKa = 7 − 9 = −2, donc [NI]/[I] = 1/100 (b). La forme ionisée représente 100/101 ≈ 99 % (c), donc la forme non ionisée est minoritaire (a fausse). Seule la fraction non ionisée traversant les membranes, le passage est limité (d).",
+    "explication": "Pour une base : log([NI]/[I]) = pH − pKa = 7 − 9 = −2, donc **[NI]/[I] = 1/100** (juste). La forme ionisée représente 100/101, soit **environ 99 %** (juste), donc **la forme non ionisée est majoritaire** est fausse. Seule la fraction non ionisée traversant les membranes, **le passage transmembranaire est limité** (juste).",
     "source": {
       "page": 16,
       "extrait": "PH=PKa+log [forme non ionisée] [forme ionisée]"
@@ -731,7 +731,7 @@
     "correctes": [
       0
     ],
-    "explication": "D'après la théorie de diffusion par le pH, les acides forts (pKa < 2,5) ont une absorption limitée (a). L'absorption dépendante du pH concerne les acides faibles (2,5 < pKa < 7,5) (b fausse), et l'absorption indépendante du pH les acides très faibles (pKa > 7,5) (d fausse).",
+    "explication": "D'après la théorie de diffusion par le pH, les acides forts (pKa < 2,5) ont **une absorption limitée** : juste. **L'absorption dépendante du pH** concerne les acides faibles (2,5 < pKa < 7,5) : fausse. **L'absorption indépendante du pH et excellente** concerne les acides très faibles (pKa > 7,5) : fausse.",
     "source": {
       "page": 17,
       "extrait": "Acide fort pKa<2.5 Abs limitée"
@@ -788,7 +788,7 @@
       2,
       4
     ],
-    "explication": "Une base de pKa < 5 est une base très faible (e), dont l'absorption est indépendante du pH (c). Les bases fortes ont un pKa > 11 (b fausse) et les bases faibles, à absorption dépendante du pH, ont un pKa entre 5 et 11 (a, d fausses).",
+    "explication": "Une base de pKa < 5 est **une base très faible**, dont **l'absorption est indépendante du pH** : justes. Les bases fortes ont un pKa > 11, donc **une base forte à absorption limitée** est fausse. Les bases faibles, à absorption dépendante du pH, ont un pKa entre 5 et 11 : **une base faible** et **une absorption dépendante du pH** sont fausses.",
     "source": {
       "page": 17,
       "extrait": "Bases très faibles pKa<5 Abs indépendante du pH"
@@ -815,7 +815,7 @@
       2,
       4
     ],
-    "explication": "Un acide de pKa > 7,5 est un acide très faible (c) dont l'absorption est indépendante du pH (e). L'absorption limitée concerne les acides forts (pKa < 2,5) (a, b fausses) ; l'absorption dépendante du pH les acides faibles (2,5 < pKa < 7,5) (d fausse).",
+    "explication": "Un acide de pKa > 7,5 est **un acide très faible** dont **l'absorption est indépendante du pH** : justes. L'absorption limitée concerne les acides forts (pKa < 2,5) : **absorption limitée** et **acide fort** sont fausses. L'absorption dépendante du pH concerne les acides faibles (2,5 < pKa < 7,5) : **acide faible à absorption dépendante du pH** est fausse.",
     "source": {
       "page": 18,
       "extrait": "Acide très faibles pKa>7.5 Abs indépendante du pH"
@@ -844,7 +844,7 @@
       3,
       4
     ],
-    "explication": "Un acide faible s'ionise plus en milieu alcalin, ce qui limite son passage (c juste, b fausse). Peu ionisé en milieu acide, il diffuse d'autant mieux que le pH est faible (d), car la forme non ionisée y est élevée (e) : le cours cite l'estomac (a).",
+    "explication": "Un acide faible **s'ionise plus en milieu alcalin, ce qui limite son passage transmembranaire** : juste ; **il s'ionise plus en milieu acide** est faux. **Peu ionisé en milieu acide, il diffuse d'autant mieux que le pH est faible**, car **en milieu acide la concentration de sa forme non ionisée est élevée** : justes. Le cours cite **l'estomac comme site favorable à son passage** : juste.",
     "source": {
       "page": 19,
       "extrait": "Un acide faible peu ionisé en milieu acide, diffusera d'autant mieux que le pH est faible."
@@ -873,7 +873,7 @@
       2,
       4
     ],
-    "explication": "Une base faible s'ionise plus en milieu acide, ce qui limite son passage (a). Peu ionisée en milieu alcalin, elle diffuse d'autant mieux que le pH est élevé (b juste, d fausse), car sa forme non ionisée y est élevée (c) : le cours cite l'intestin (e).",
+    "explication": "Une base faible **s'ionise plus en milieu acide, ce qui limite son passage** : juste. **Peu ionisée en milieu alcalin, elle diffuse d'autant mieux que le pH est élevé** : juste, donc **elle diffuse d'autant mieux que le pH est faible** est fausse. **En milieu alcalin, la concentration de sa forme non ionisée est élevée** : juste. Le cours cite **l'intestin comme site favorable à son passage** : juste.",
     "source": {
       "page": 19,
       "extrait": "Une base faible peu ionisée en milieu alcalin diffuse d'autant mieux que le pH est élevé"
@@ -902,7 +902,7 @@
       3,
       4
     ],
-    "explication": "L'estomac est constitué d'une membrane épaisse (c) avec une petite surface d'absorption de 1 m² (a) ; la vidange gastrique étant normalement rapide (e), son rôle dans l'absorption est modeste (d). Sa vascularisation est faible avec un débit de 0,2 l/min ; 1 l/min est le débit de l'intestin grêle (b fausse).",
+    "explication": "L'estomac est constitué d'**une membrane épaisse**, avec **une petite surface d'absorption d'environ 1 m²** ; **la vidange gastrique étant normalement rapide**, **son rôle dans l'absorption est modeste** : ces quatre propositions sont justes. Sa vascularisation est faible avec un débit de 0,2 l/min ; **1 l/min** est le débit de l'intestin grêle : la proposition sur le débit de 1 l/min est fausse.",
     "source": {
       "page": 20,
       "extrait": "Constitué d'une membrane épaisse avec une petite surface d'absorption (1 m²)"
@@ -931,7 +931,7 @@
       3,
       4
     ],
-    "explication": "Le duodénum a une surface d'échange importante (a) ; la bile y favorise la dissolution des PA et donc leur résorption (e, d). Son pH est de 4 à 5 (b) et sa vascularisation est importante (c fausse).",
+    "explication": "Le duodénum présente **une surface d'échange importante** ; **la bile y favorise la dissolution des PA** et donc **leur résorption** : justes. **Son pH est d'environ 4 à 5** : juste. **Sa vascularisation est faible** est fausse : elle est importante.",
     "source": {
       "page": 20,
       "extrait": "Présence de la bile favorisant la dissolution des principes actifs favorise leur résorption dans le duodénum"
@@ -960,7 +960,7 @@
       3,
       4
     ],
-    "explication": "L'intestin grêle a une membrane fine (a), une très grande surface absorbante de 200 m² grâce aux microvillosités (d) ; c'est donc le site le plus important pour l'absorption (b). Sa vascularisation est très importante (1 l/min) (e). Son pH est de 5 à 8 ; le pH 1–3 est celui de l'estomac (c fausse).",
+    "explication": "L'intestin grêle a **une membrane fine** et **une très grande surface absorbante d'environ 200 m² grâce aux microvillosités** ; c'est donc **le site le plus important pour l'absorption**. Sa vascularisation est très importante : **son débit sanguin est d'environ 1 l/min** (juste). **Son pH est compris entre 1 et 3** est faux : son pH est de 5 à 8 ; le pH 1–3 est celui de l'estomac.",
     "source": {
       "page": 20,
       "extrait": "L'intestin grêle est donc le site le plus important pour l'absorption du médicament"
@@ -1013,7 +1013,7 @@
       2,
       3
     ],
-    "explication": "L'estomac a une petite surface (1 m²), une faible vascularisation (0,2 l/min) et une membrane épaisse, alors que l'intestin grêle a une membrane fine, 200 m² et 1 l/min (c, d, a justes). Le pH gastrique (1–3 / 1,5–3,5) est plus faible que le pH intestinal (5–8) (e fausse) et l'intestin grêle est le site principal (b fausse).",
+    "explication": "L'estomac a une petite surface (1 m²), une faible vascularisation (0,2 l/min) et une membrane épaisse, alors que l'intestin grêle a une membrane fine, 200 m² et 1 l/min : **la muqueuse gastrique est plus épaisse**, **la surface d'absorption de l'estomac est très inférieure** et **le débit sanguin gastrique est inférieur au débit intestinal** sont justes. **Le pH gastrique plus élevé que le pH intestinal** est faux : le pH gastrique (1–3 / 1,5–3,5) est plus faible que le pH intestinal (5–8). **L'estomac site principal d'absorption** est faux : c'est l'intestin grêle.",
     "source": {
       "page": 20,
       "extrait": "Faible (débit sanguin = 0,2 l/min)"
@@ -1043,7 +1043,7 @@
       2,
       4
     ],
-    "explication": "L'augmentation de la surface de contact augmente l'absorption, par exemple au niveau de la muqueuse intestinale (c, e). L'épaisseur de la membrane est presque constante (b), mais une éventuelle diminution entraîne une augmentation de l'absorption (a juste, d fausse).",
+    "explication": "**L'augmentation de la surface de contact augmente l'absorption**, par exemple **au niveau de la muqueuse intestinale** : justes. **L'épaisseur de la membrane est presque constante**, mais **une éventuelle diminution entraîne une augmentation de l'absorption** (juste) ; **une diminution de l'épaisseur diminue l'absorption** est donc fausse.",
     "source": {
       "page": 21,
       "extrait": "Elle est presque constante, mais une éventuelle diminution introduit une augmentation de l'absorption."
@@ -1071,7 +1071,7 @@
       3,
       4
     ],
-    "explication": "L'EPP est une perte de médicament par métabolisme (e), avant son arrivée dans la circulation générale (b), dès son premier contact avec l'organe de biotransformation (d). Il peut être intestinal (EPPI), hépatique (EPPH) ou pulmonaire (EPPP) (a), donc il n'est pas exclusivement hépatique (c fausse).",
+    "explication": "L'EPP est **une perte de médicament par métabolisme**, **avant son arrivée dans la circulation générale**, **dès son premier contact avec l'organe de biotransformation** : justes. Il **peut être intestinal (EPPI), hépatique (EPPH) ou pulmonaire (EPPP)** : juste. Il n'est donc **pas exclusivement hépatique** : la proposition affirmant le contraire est fausse.",
     "source": {
       "page": 26,
       "extrait": "L'EPP: consiste en une perte de médicament par métabolisme, avant son arrivée dans la circulation générale"
@@ -1125,7 +1125,7 @@
       3,
       4
     ],
-    "explication": "Selon le tableau EPP et voies d'administration, la voie orale expose aux effets de premier passage intestinal, hépatique et pulmonaire (c, d, e). Il est donc faux de dire qu'il n'y en a aucun ou qu'il est uniquement pulmonaire (b, a).",
+    "explication": "Selon le tableau EPP et voies d'administration, la voie orale expose aux effets de premier passage **intestinal**, **hépatique** et **pulmonaire** : justes. Il est donc faux de dire qu'il n'y a **aucun effet de premier passage** ou qu'il est **uniquement pulmonaire**.",
     "source": {
       "page": 27,
       "extrait": "Orale intestinal, hépatique, pulmonaire."
@@ -1152,7 +1152,7 @@
       3,
       4
     ],
-    "explication": "Selon le cours, les veines hémorroïdales inférieures et moyennes conduisent à un EPP pulmonaire (d juste, a fausse), et les veines hémorroïdales supérieures à un EPP hépatique et pulmonaire (e juste, c fausse). Le premier passage hépatique est donc seulement réduit et non supprimé (b fausse).",
+    "explication": "Selon le cours, **les veines hémorroïdales inférieures et moyennes conduisent à un EPP pulmonaire** (juste ; **à un EPP hépatique** est faux), et **les veines hémorroïdales supérieures à un EPP hépatique et pulmonaire** (juste ; **à aucun EPP** est faux). Le premier passage hépatique est donc seulement réduit : **la voie rectale supprime totalement tout effet de premier passage** est fausse.",
     "source": {
       "page": 27,
       "extrait": "Les veines hémorroïdales supérieures => hépatique et pulmonaire."
@@ -1181,7 +1181,7 @@
       2,
       4
     ],
-    "explication": "Dans le tableau du cours, les voies I.V, I.M, S/C et sublinguale ne sont soumises qu'à un EPP pulmonaire (e, a, b, c). La voie orale expose aux EPP intestinal, hépatique et pulmonaire (d fausse).",
+    "explication": "Dans le tableau du cours, **les voies IV, IM, S/C et sublinguale** ne sont soumises qu'à un EPP pulmonaire : justes. **La voie orale** expose aux EPP intestinal, hépatique et pulmonaire : fausse.",
     "source": {
       "page": 27,
       "extrait": "I.V – I.M - S/C Sublinguale pulmonaire."
@@ -1208,7 +1208,7 @@
       0,
       1
     ],
-    "explication": "D'après le cours, les voies locale et intra-artérielle (I.A) sont caractérisées par une absence d'EPP (b, a). Les voies IV et sublinguale exposent à un EPP pulmonaire, et la voie rectale à un EPP pulmonaire et/ou hépatique (d, e, c fausses).",
+    "explication": "D'après le cours, **les voies locale et intra-artérielle (I.A)** sont caractérisées par une absence d'EPP : justes. **Les voies IV et sublinguale** exposent à un EPP pulmonaire, et **la voie rectale** à un EPP pulmonaire et/ou hépatique : fausses.",
     "source": {
       "page": 27,
       "extrait": "Locale - I.A Absence."
@@ -1234,7 +1234,7 @@
     "correctes": [
       2
     ],
-    "explication": "Selon le tableau du cours, les voies I.V, I.M, S/C et sublinguale exposent à un EPP pulmonaire (c). L'absence d'EPP est réservée aux voies locale et intra-artérielle (d fausse) ; les EPP intestinal et hépatique concernent la voie orale (b, a fausses).",
+    "explication": "Selon le tableau du cours, les voies I.V, I.M, S/C et sublinguale exposent à un EPP pulmonaire : **la voie IV expose à un effet de premier passage pulmonaire** est juste. L'absence d'EPP est réservée aux voies locale et intra-artérielle : **la voie IV n'expose à aucun effet de premier passage** est fausse. Les EPP intestinal et hépatique concernent la voie orale : **la voie IV expose à un effet de premier passage hépatique ou intestinal** est faux.",
     "source": {
       "page": 27,
       "extrait": "I.V – I.M - S/C Sublinguale pulmonaire."
@@ -1260,7 +1260,7 @@
     "correctes": [
       4
     ],
-    "explication": "La biodisponibilité est le pourcentage de la dose administrée qui atteint la circulation générale et la vitesse avec laquelle elle l'atteint (c, d) ; elle est caractéristique d'un médicament donné (a) et résulte de la conjonction de la résorption, des effets de premier passage et de la glycoprotéine P (b). Toutes les propositions sont donc correctes (e).",
+    "explication": "La biodisponibilité est **le pourcentage de la dose administrée qui atteint la circulation générale** et tient compte de **la vitesse avec laquelle elle l'atteint** ; elle est **caractéristique d'un médicament donné** et **résulte de la conjonction de la résorption, des effets de premier passage et de la glycoprotéine P**. Toutes les propositions précédentes sont justes : **toutes les propositions sont correctes** est juste.",
     "source": {
       "page": 28,
       "extrait": "Pourcentage de la dose administrée qui atteint la circulation générale et la vitesse avec laquelle elle l'atteint."
@@ -1286,7 +1286,7 @@
       2,
       4
     ],
-    "explication": "Selon l'exemple du cours, une biodisponibilité de 60 % signifie que 60 % de la dose administrée est présente dans la circulation générale (c) ; les 40 % restants ne l'atteignent pas (e). b et d sont contradictoires avec cette définition ; la biodisponibilité tient compte de la quantité et de la vitesse (a fausse).",
+    "explication": "Selon l'exemple du cours, une biodisponibilité de 60 % signifie que **60 % de la dose administrée est présente dans la circulation générale** et que **40 % de la dose n'atteint pas la circulation générale** : justes. **60 % de la dose est éliminée avant d'atteindre la circulation générale** et **100 % de la dose atteint la circulation générale** sont contradictoires avec cette définition : fausses. **La biodisponibilité ne dépend que de la vitesse d'absorption** est fausse : elle tient compte de la quantité et de la vitesse.",
     "source": {
       "page": 28,
       "extrait": "biodisponibilité = 60% ; 60% de la dose administrée est présente dans la circulation générale."
@@ -1314,7 +1314,7 @@
       1,
       3
     ],
-    "explication": "Le cours précise que la biodisponibilité résulte de la conjonction de la résorption, des effets de premier passage et de la glycoprotéine P (b, a, d). La filtration glomérulaire n'est pas citée dans ce cours (c fausse).",
+    "explication": "Le cours précise que la biodisponibilité résulte de la conjonction de **la résorption**, **des effets de premier passage** et **de la glycoprotéine P** : justes. **La filtration glomérulaire** n'est pas citée dans ce cours : fausse.",
     "source": {
       "page": 28,
       "extrait": "Conjonction de plusieurs phénomènes: - Résorption. - Effets de 1er passage. - Glycoprotéine P."
@@ -1342,7 +1342,7 @@
       3,
       4
     ],
-    "explication": "La P-gp est une pompe membranaire (b) qui expulse hors de la cellule divers substrats dont des médicaments (d) : c'est le phénomène d'efflux (c). Elle est abondante dans les intestins (e). L'équipement en P-gp varie d'une personne à une autre (a fausse).",
+    "explication": "La P-gp est **une pompe présente dans les membranes de certaines cellules** qui **expulse hors de la cellule toutes sortes de substrats, dont des médicaments** : c'est **le phénomène d'efflux**. Elle est **présente en grande quantité dans les intestins**. Ces quatre propositions sont justes. **Son équipement identique chez tous les individus** est faux : il varie d'une personne à une autre.",
     "source": {
       "page": 30,
       "extrait": "L'équipement en glycoprotéine P varie d'une personne à une autre."
@@ -1394,7 +1394,7 @@
       0,
       3
     ],
-    "explication": "La P-gp expulse les substrats hors de la cellule (a juste, c fausse) et fait partie des phénomènes déterminant la biodisponibilité (d). Son équipement varie d'une personne à une autre (e fausse) et ses substrats incluent des médicaments (b fausse).",
+    "explication": "La P-gp **expulse les substrats hors de la cellule** (juste ; **elle fait entrer activement les médicaments dans la cellule** est fausse) et **intervient dans la biodisponibilité** (juste). **Son équipement identique d'un individu à l'autre** est faux : il varie d'une personne à une autre. **Il ne concerne jamais les médicaments** est faux : ses substrats incluent des médicaments.",
     "source": {
       "page": 30,
       "extrait": "expulse hors de la cellule toutes sortes de substrats, dont des médicaments."
@@ -1424,7 +1424,7 @@
       3,
       4
     ],
-    "explication": "Au niveau de la bouche, l'absorption se fait par diffusion passive à travers la muqueuse buccale (d), sur une surface faible (a), avec un temps de contact souvent court (b) : les quantités absorbées sont donc limitées (e juste, c fausse).",
+    "explication": "Au niveau de la bouche, l'absorption se fait **par diffusion passive à travers la muqueuse buccale**, sur **une surface faible**, avec **un temps de contact souvent court** : les **quantités absorbées sont donc limitées**. Ces quatre propositions sont justes. **Les quantités absorbées sont importantes grâce à une grande surface** est fausse.",
     "source": {
       "page": 34,
       "extrait": "Diffusion passive la muqueuse buccale; Surface faible; Temps de contact souvent court; Quantités absorbées sont limitées."
@@ -1450,7 +1450,7 @@
     "correctes": [
       0
     ],
-    "explication": "Le cours attribue à l'œsophage le seul rôle d'assurer le transit vers l'estomac (a). Le site principal d'absorption est l'intestin grêle (d fausse) ; les autres propositions ne sont pas mentionnées pour l'œsophage.",
+    "explication": "Le cours attribue à l'œsophage le seul rôle d'**assurer le transit vers l'estomac** : juste. Le site principal d'absorption est l'intestin grêle : **être le site principal d'absorption** est faux. Les autres propositions (**effet de premier passage hépatique**, **absorption des acides faibles par transport actif**, **absorption des bases faibles**) ne sont pas mentionnées pour l'œsophage.",
     "source": {
       "page": 34,
       "extrait": "Au niveau de l'oesophage: Assurer le transit vers l'estomac."
@@ -1508,7 +1508,7 @@
       3,
       4
     ],
-    "explication": "L'estomac est favorable pour les acides faibles (forme non ionisée liposoluble) (a), pour certaines bases faibles grâce à une meilleure dissolution (d) et pour la transformation de certains PA (e). Les bases faibles y sont ionisées : c'est l'intestin qui favorise leur forme non ionisée (b fausse). La péni G est dégradée dans l'estomac (c fausse).",
+    "explication": "L'estomac est favorable **aux acides faibles (forme non ionisée liposoluble)**, **à certaines bases faibles grâce à une meilleure dissolution** et **à la transformation de certains PA** : justes. Les bases faibles y sont ionisées : c'est l'intestin qui favorise leur forme non ionisée, donc **pour les bases faibles, présentes sous forme non ionisée liposoluble** est faux. **La pénicilline G, protégée par l'acidité** est faux : la péni G est dégradée dans l'estomac.",
     "source": {
       "page": 35,
       "extrait": "Pour certains médicaments bases faibles (meilleure dissolution). - Pour la transformation de certains principes actifs."
@@ -1535,7 +1535,7 @@
       0,
       2
     ],
-    "explication": "Une base faible s'ionise plus en milieu acide (a), ce qui limite son passage ; l'estomac peut toutefois être favorable à certaines bases faibles grâce à une meilleure dissolution (c). La forme non ionisée liposoluble majoritaire est le cas des acides faibles dans l'estomac (d fausse). Une base faible diffuse d'autant mieux que le pH est élevé (b fausse).",
+    "explication": "Une base faible s'ionise plus en milieu acide : **elle est majoritairement sous forme ionisée** dans l'estomac (juste), ce qui limite son passage ; l'estomac peut toutefois être favorable à certaines bases faibles grâce à **une meilleure dissolution** (juste). **La forme non ionisée liposoluble majoritaire** est le cas des acides faibles dans l'estomac : fausse pour la base. **Elle diffuse d'autant mieux que le pH est faible** est faux : elle diffuse d'autant mieux que le pH est élevé. **Toutes les propositions sont correctes** est donc fausse.",
     "source": {
       "page": 35,
       "extrait": "Pour certains médicaments bases faibles (meilleure dissolution)."
@@ -1619,7 +1619,7 @@
       3,
       4
     ],
-    "explication": "L'intestin grêle est favorable aux bases faibles (forme non ionisée liposoluble +++) et aux acides faibles (c, d) ; sa longueur est de 4 à 5 m (e). La bile et les surfactants accroissent la solubilisation des PA (b fausse) et des transporteurs actifs y sont présents (a fausse).",
+    "explication": "L'intestin grêle est favorable **aux bases faibles (forme non ionisée liposoluble +++)** et **aux acides faibles** ; **sa longueur est de 4 à 5 m** : justes. **La bile diminue la solubilisation des PA** est faux : la bile et les surfactants l'accroissent. **Il n'existe aucun transporteur actif** est faux : des transporteurs actifs y sont présents.",
     "source": {
       "page": 36,
       "extrait": "Pour les médicaments bases faibles (forme non ionisée liposoluble +++) et acides faibles."
@@ -1647,7 +1647,7 @@
       2,
       4
     ],
-    "explication": "Le côlon présente une faible surface d'échange (a) car il n'a pas de villosités (e) ; l'absorption y est plus lente (c). d et b sont donc fausses.",
+    "explication": "Le côlon présente **une faible surface d'échange** car **il n'y a pas de villosités** ; **l'absorption y est plus lente** : justes. **La surface d'échange supérieure à celle de l'intestin grêle** et **l'absorption plus rapide que dans l'intestin grêle** sont donc fausses.",
     "source": {
       "page": 37,
       "extrait": "Faible surface d'échange (pas de villosités); Absorption plus lente!"
@@ -1706,7 +1706,7 @@
       3,
       4
     ],
-    "explication": "Les caractéristiques de l'individu citées sont : pH digestif, vitesse de vidange gastrique et transit, prise d'aliments, prise concomitante de médicaments, débit sanguin et états pathologiques du tube digestif (a, e, b, d). Le poids moléculaire est une caractéristique du médicament (c fausse).",
+    "explication": "Les caractéristiques de l'individu citées sont : **le pH digestif**, **la vitesse de vidange gastrique et le transit**, **la prise d'aliments**, **la prise concomitante de médicaments**, le débit sanguin et les états pathologiques du tube digestif. **Le poids moléculaire du principe actif** est une caractéristique du médicament : faux.",
     "source": {
       "page": 38,
       "extrait": "pH digestif, Vitesse de vidange gastrique, transit, Prise d'aliments, Prise concomitante de médicaments,"
@@ -1761,7 +1761,7 @@
       3,
       4
     ],
-    "explication": "La voie perlinguale associe un pH faiblement acide et une riche vascularisation (e, b), une absorption par diffusion passive (d) et rapide (a). La surface est limitée, d'où une quantité réduite (c fausse).",
+    "explication": "La voie perlinguale associe **un pH faiblement acide** et **une muqueuse riche en vascularisation**, une absorption **par diffusion passive** et **rapide** : justes. La surface est limitée, d'où une quantité réduite : **la surface est grande, permettant d'absorber de grandes quantités** est faux.",
     "source": {
       "page": 39,
       "extrait": "pH faiblement acide + Riche en vascularisation, Absorption par diffusion passive, Surface limitée quantité réduite, Absorption rapide."
@@ -1812,7 +1812,7 @@
     "correctes": [
       3
     ],
-    "explication": "Le cours explique que les veines jugulaires externes qui drainent la bouche se jettent dans la veine cave supérieure, court-circuitant le foie (d). Le sang ne passe pas par la veine porte (a fausse) ; la muqueuse est au contraire riche en vascularisation (b fausse) et l'absorption se fait par diffusion passive (c fausse).",
+    "explication": "Le cours explique que **les veines jugulaires externes qui drainent la bouche se jettent dans la veine cave supérieure**, court-circuitant le foie : juste. **Le sang de la bouche rejoint directement la veine porte** est faux. **La muqueuse buccale dépourvue de vaisseaux** est faux : elle est riche en vascularisation. **L'absorption par transport actif** est faux : l'absorption se fait par diffusion passive.",
     "source": {
       "page": 39,
       "extrait": "les veines jugulaires externes qui drainent la bouche se jettent dans la veine cave supérieure"
@@ -1841,7 +1841,7 @@
       2,
       3
     ],
-    "explication": "La voie rectale se caractérise par une absorption par diffusion passive (c), irrégulière (a), sans altération par les enzymes digestives (b), avec un premier passage hépatique réduit (d). Il n'est pas supprimé, car les veines hémorroïdales supérieures conduisent au foie (e fausse).",
+    "explication": "La voie rectale se caractérise par une absorption **par diffusion passive**, **irrégulière**, **sans altération par les enzymes digestives**, avec **un premier passage hépatique réduit** : justes. Il n'est pas supprimé, car les veines hémorroïdales supérieures conduisent au foie : **le premier passage hépatique est totalement supprimé** est faux.",
     "source": {
       "page": 40,
       "extrait": "Phénomène de premier passage hépatique est réduit."
@@ -1867,7 +1867,7 @@
       1,
       2
     ],
-    "explication": "D'après le tableau EPP, les veines hémorroïdales supérieures exposent aux EPP hépatique et pulmonaire (b), alors que les veines inférieures et moyennes n'exposent qu'à l'EPP pulmonaire, évitant le foie (c). L'absorption rectale est irrégulière (a fausse), par diffusion passive (d fausse), sans altération par les enzymes digestives (e fausse).",
+    "explication": "D'après le tableau EPP, **les veines hémorroïdales supérieures** exposent aux EPP hépatique et pulmonaire (elles rejoignent le système porte), alors que **les veines inférieures et moyennes** n'exposent qu'à l'EPP pulmonaire, évitant le foie : justes. **L'absorption régulière et prévisible** est faux : elle est irrégulière. **L'absorption par transport actif** est faux : elle se fait par diffusion passive. **Les enzymes digestives dégradent fortement les médicaments** est faux : il n'y a pas d'altération par les enzymes digestives.",
     "source": {
       "page": 40,
       "extrait": "Absorption irrégulière, Pas d'altération des médicaments par les enzymes digestives,"
@@ -1896,7 +1896,7 @@
       3,
       4
     ],
-    "explication": "Le cours cite la grande surface d'échange alvéolaire (e), le débit sanguin intense (b), l'épaisseur réduite de l'épithélium (c) et le fait d'éviter le foie (d). L'épithélium est réduit et non épais (a fausse).",
+    "explication": "Le cours cite **la grande surface d'échange alvéolaire**, **le débit sanguin intense**, **l'épaisseur réduite de l'épithélium** et **le fait d'éviter le foie** : justes. **Une épaisseur importante de l'épithélium** est faux : l'épithélium est réduit et non épais.",
     "source": {
       "page": 41,
       "extrait": "Grande surface d'échange alvéolaire, Le débit sanguin intense, Épaisseur réduite de l'épithélium , Evite le foie,"
@@ -1923,7 +1923,7 @@
       3,
       4
     ],
-    "explication": "L'absorption pulmonaire dépend de la taille des particules (a fausse) : entre 0,2 et 2 µm, elles atteignent les alvéoles et passent dans le sang (d) ; les aérosols > 3 µm ne passent pas et ont une action locale (e, b justes, c fausse).",
+    "explication": "L'absorption pulmonaire dépend de la taille des particules : **elle est indépendante de la taille** est faux. Entre 0,2 et 2 µm, **les particules atteignent les alvéoles et passent dans le sang** (juste) ; **les aérosols > 3 µm ne passent pas dans le sang** et **exercent une action locale** (justes). **Les aérosols > 3 µm atteignent les alvéoles et passent dans le sang** est faux.",
     "source": {
       "page": 41,
       "extrait": "taille des particules entre 0.2 et 2µm alvéoles passe dans sang. Aérosols >3µm ne passe pas action locale."
@@ -1950,7 +1950,7 @@
       0,
       3
     ],
-    "explication": "Selon le cours, les aérosols > 3 µm ne passent pas dans le sang et exercent une action locale (d, a) ; seules les particules entre 0,2 et 2 µm passent dans le sang (b fausse). La voie pulmonaire évite le foie (c fausse).",
+    "explication": "Selon le cours, les aérosols > 3 µm **ne passent pas dans le sang** et **exercent une action locale** : justes. **Il atteint les alvéoles et passe dans le sang** est faux : seules les particules entre 0,2 et 2 µm passent dans le sang. **Il subit un effet de premier passage hépatique** est faux : la voie pulmonaire évite le foie.",
     "source": {
       "page": 41,
       "extrait": "Aérosols >3µm ne passe pas action locale."
@@ -1978,7 +1978,7 @@
       3,
       4
     ],
-    "explication": "La peau est moins perméable, d'où souvent un effet local superficiel (e). La résorption se fait par diffusion passive à travers les couches cellulaires (d juste, c fausse). La vitesse d'absorption est fonction du site d'application : épaisseur, vascularisation, état de la peau (b juste, a fausse).",
+    "explication": "**La peau est moins perméable, avec souvent un effet local superficiel** : juste. **La résorption se fait par diffusion passive à travers les couches cellulaires** : juste ; **par transport actif** est faux. **La vitesse d'absorption dépend du site d'application** (épaisseur, vascularisation, état de la peau) : juste ; **elle est identique quel que soit le site** est faux.",
     "source": {
       "page": 42,
       "extrait": "La peau est moins perméable souvent un effet local superficiel ."
@@ -2005,7 +2005,7 @@
       1,
       3
     ],
-    "explication": "La vitesse d'absorption percutanée est fonction du site d'application : épaisseur, vascularisation et état de la peau (d, a, b). La taille des particules (0,2–2 µm) concerne la voie pulmonaire (c fausse).",
+    "explication": "La vitesse d'absorption percutanée est fonction du site d'application : **l'épaisseur**, **la vascularisation** et **l'état de la peau** : justes. **La taille des particules entre 0,2 et 2 µm** concerne la voie pulmonaire : fausse.",
     "source": {
       "page": 42,
       "extrait": "La vitesse d'absorption est fonction du site d'application: - Épaisseur. - Vascularisation. - État de la peau."
@@ -2031,7 +2031,7 @@
       0,
       2
     ],
-    "explication": "Le cours cite comme facteurs augmentant l'absorption percutanée l'hydratation de la peau et les lésions cutanées (a, c). Une peau sèche et intacte ou plus épaisse ne fait pas partie de ces facteurs (b, d fausses), donc e est fausse.",
+    "explication": "Le cours cite comme facteurs augmentant l'absorption percutanée **l'hydratation de la peau** et **les lésions cutanées** : justes. **Une peau sèche et intacte** et **l'augmentation de l'épaisseur de la peau** ne font pas partie de ces facteurs : fausses, donc **toutes les propositions sont correctes** est fausse.",
     "source": {
       "page": 42,
       "extrait": "Les facteurs susceptibles d'augmenter l'absorption: - Hydratation de la peau - Les lésions cutanées"
@@ -2059,7 +2059,7 @@
       3,
       4
     ],
-    "explication": "Par voie S/C, la résorption est irrégulière (d) et plus lente que l'IM (a juste, c fausse). Une solution aqueuse diffuse passivement (e) tandis que les solutions huileuses sont absorbées par pinocytose (b).",
+    "explication": "Par voie S/C, **la résorption est irrégulière** et **plus lente que par voie IM** : justes ; **plus rapide que par voie IM** est faux. **Une solution aqueuse diffuse passivement** tandis que **les solutions huileuses sont absorbées par pinocytose** : justes.",
     "source": {
       "page": 43,
       "extrait": "Résorption: irrégulière et (+lente que l'IM): Solution aqueuse diffuse passivement; Solutions huileuses =>l'absorption par pinocytose."
@@ -2111,7 +2111,7 @@
       0,
       2
     ],
-    "explication": "Pour les voies S/C et IM, la vitesse d'absorption peut être augmentée par vasodilatation chimique (vasodilatateurs) ou mécanique (friction) (a, c). Une forme retard ralentit au contraire l'absorption IM (d fausse) ; la vasoconstriction n'est pas citée et va dans le sens opposé (b fausse).",
+    "explication": "Pour les voies S/C et IM, la vitesse d'absorption peut être augmentée par **une vasodilatation chimique (vasodilatateurs)** ou **mécanique (friction)** : justes. **L'utilisation d'une forme retard** ralentit au contraire l'absorption IM : fausse. **Une vasoconstriction** n'est pas citée et va dans le sens opposé : fausse.",
     "source": {
       "page": 43,
       "extrait": "La vitesse d'absorption peut être augmentée: Par vasodilatation chimique (vasodilatateurs); ou mécanique (friction)."
@@ -2140,7 +2140,7 @@
       3,
       4
     ],
-    "explication": "Par voie IM, la résorption se fait par diffusion passive (d), rapide en raison de la forte vascularisation (b), et peut être ralentie par une forme retard (e). L'injection se fait au sein de la masse musculaire de la fesse, plus rarement du deltoïde (vaccins) (c juste, a fausse).",
+    "explication": "Par voie IM, **la résorption se fait par diffusion passive**, **rapide en raison de la forte vascularisation**, et **peut être ralentie par une forme retard** : justes. L'injection se fait au sein de la masse musculaire de la fesse, **le deltoïde étant utilisé plus rarement, notamment pour les vaccins** (juste) ; **l'injection se fait le plus souvent dans le deltoïde** est faux.",
     "source": {
       "page": 43,
       "extrait": "L'injection se fait au sein de la masse musculaire de la fesse, plus rarement du deltoïde (vaccins)."
@@ -2165,7 +2165,7 @@
     "correctes": [
       4
     ],
-    "explication": "La résorption S/C est irrégulière et plus lente que l'IM (c, b) ; la résorption IM est rapide grâce à la forte vascularisation (a) ; pour les deux voies, la vitesse peut être augmentée par vasodilatation chimique ou mécanique (friction) (d). Toutes les propositions sont donc correctes.",
+    "explication": "**La résorption S/C est irrégulière** et **plus lente que la résorption IM** ; **la résorption IM est rapide grâce à la forte vascularisation musculaire** ; pour les deux voies, **la vitesse peut être augmentée par friction** (vasodilatation mécanique, comme par vasodilatation chimique). Toutes ces propositions sont justes : **toutes les propositions sont correctes** est juste.",
     "source": {
       "page": 43,
       "extrait": "Résorption par diffusion passive rapide => en raison de la forte vascularisation, ralentie (forme retard),"
@@ -2193,7 +2193,7 @@
       0,
       1
     ],
-    "explication": "La muqueuse vaginale est utilisée à visée locale (b) et la résorption y est rare et faible (a). d et c sont donc fausses.",
+    "explication": "La muqueuse vaginale est utilisée **à visée locale** et **la résorption y est rare et faible** : justes. **La résorption rapide et importante** et **la voie de référence pour les effets généraux** sont donc fausses.",
     "source": {
       "page": 44,
       "extrait": "Muqueuse vaginale: A visée locale, Résorption: rare et faible."
@@ -2221,7 +2221,7 @@
       1,
       4
     ],
-    "explication": "Pour la muqueuse nasale, l'action locale est la plus recherchée (b), mais des effets généraux sont possibles (a juste, d fausse) car l'absorption à travers la muqueuse est rapide (e). La résorption rare et faible caractérise la muqueuse vaginale (c fausse).",
+    "explication": "Pour la muqueuse nasale, **l'action locale est la plus recherchée**, mais **des effets généraux sont possibles** car **l'absorption à travers la muqueuse est rapide** : justes ; **aucun effet général n'est possible** est faux. **L'absorption rare et faible** caractérise la muqueuse vaginale : fausse pour la muqueuse nasale.",
     "source": {
       "page": 44,
       "extrait": "Muqueuse nasale: Action locale: La plus recherchée Possibilité d'effets généraux : Absorption rapide à travers la muqueuse."
@@ -2249,7 +2249,7 @@
       2,
       3
     ],
-    "explication": "Pour la muqueuse oculaire, l'action locale (cornée, conjonctive, paupière) est la plus recherchée (a), mais des effets généraux sont possibles (c juste, e fausse). La voie auriculaire est à visée locale (d juste, b fausse).",
+    "explication": "Pour la muqueuse oculaire, **l'action locale (cornée, conjonctive, paupière) est la plus recherchée**, mais **des effets généraux sont possibles** : justes ; **la voie oculaire exclut toute possibilité d'effet général** est faux. **La voie auriculaire est à visée locale** : juste ; **utilisée pour obtenir des effets généraux** est faux.",
     "source": {
       "page": 44,
       "extrait": "Muqueuse oculaire: Action locale: La plus recherchée (cornée, conjonctive ,paupière), Possibilité d'effets généraux."
@@ -2275,7 +2275,7 @@
     "correctes": [
       2
     ],
-    "explication": "Le cours indique que la vitesse de résorption par voie intrapéritonéale est équivalente à celle de l'IV (c). Les autres propositions ne correspondent pas à ce qui est décrit pour la voie IP.",
+    "explication": "Le cours indique que la vitesse de résorption par voie intrapéritonéale est **équivalente à celle de la voie IV** : juste. Les autres propositions (**très inférieure à celle de la voie S/C**, **résorption rare et faible**, **visée exclusivement locale**) ne correspondent pas à ce qui est décrit pour la voie IP.",
     "source": {
       "page": 44,
       "extrait": "Voie Intra-péritonéale (IP): Vitesse de résorption équivalente à l'IV."
@@ -2300,7 +2300,7 @@
     "correctes": [
       4
     ],
-    "explication": "La conclusion du cours rappelle que l'absorption est la 1re étape de l'ADME (d), détermine la quantité passant dans le sang, c'est-à-dire la biodisponibilité (b), peut être modifiée par plusieurs facteurs (a), et qu'un bon choix de la voie d'administration en tenant compte de l'absorption assure l'effet pharmacologique optimal (c). Toutes les propositions sont correctes.",
+    "explication": "La conclusion du cours rappelle que l'absorption **est la première étape de l'ADME**, **détermine la quantité de médicament qui passe dans le sang (biodisponibilité)**, **peut être modifiée par plusieurs facteurs**, et qu'un bon choix de la voie d'administration en tenant compte de l'absorption assure l'effet pharmacologique optimal. Toutes ces propositions sont justes : **toutes les propositions sont correctes** est juste.",
     "source": {
       "page": 45,
       "extrait": "Détermine la quantité du médicament qui passe dans le sang (Biodisponibilité)"
@@ -2326,7 +2326,7 @@
     "correctes": [
       4
     ],
-    "explication": "La diffusion passive ne nécessite pas d'énergie (c fausse) ; la diffusion facilitée se fait dans le sens du gradient (d fausse) ; le transport actif nécessite un transporteur spécifique et présente une spécificité (b fausse) ; la filtration concerne l'eau et les petites molécules (a fausse). Toutes les propositions sont donc fausses.",
+    "explication": "**La diffusion passive nécessitant l'hydrolyse de l'ATP** est faux : elle ne nécessite pas d'énergie. **La diffusion facilitée contre le gradient de concentration** est faux : elle se fait dans le sens du gradient. **Le transport actif sans aucune spécificité** est faux : il nécessite un transporteur spécifique et présente une spécificité. **La filtration concernant les grosses molécules** est faux : elle concerne l'eau et les petites molécules. **Toutes les propositions sont fausses** est donc juste.",
     "source": {
       "page": 10,
       "extrait": "Nécessite un transporteur spécifique,"
@@ -2355,7 +2355,7 @@
       3,
       4
     ],
-    "explication": "Un acide faible est peu ionisé en milieu acide (e juste, a fausse), d'où une absorption possible dans l'estomac, lieu favorable aux acides faibles (b). Il s'ionise plus en milieu alcalin (c). L'intestin grêle reste favorable aux bases faibles et aux acides faibles (d).",
+    "explication": "Un acide faible est peu ionisé en milieu acide : **il est peu ionisé dans l'estomac** (juste), donc **majoritairement ionisé dans l'estomac** est faux. D'où une absorption possible dans l'estomac, lieu favorable aux acides faibles : **il peut être absorbé au niveau gastrique** (juste). **Il s'ionise davantage lorsque le pH augmente** : juste (il s'ionise plus en milieu alcalin). **Il peut aussi être absorbé au niveau de l'intestin grêle** : juste, car l'intestin grêle reste favorable aux bases faibles et aux acides faibles.",
     "source": {
       "page": 35,
       "extrait": "Pour les médicaments acides faibles (forme non ionisée liposoluble +++)"
@@ -2384,7 +2384,7 @@
       1,
       3
     ],
-    "explication": "La diffusion passive concerne la fraction liposoluble et non ionisée (a, b ; c fausse). L'état d'ionisation dépend du pH du milieu et du pKa (d). L'absorption n'est indépendante du pH que pour certaines classes (acides très faibles, bases très faibles), pas pour tous les médicaments (e fausse).",
+    "explication": "La diffusion passive concerne **la fraction non ionisée** et **la fraction liposoluble** : justes ; **la fraction ionisée** est fausse. **Cette fraction dépend du pH du milieu et du pKa du médicament** : juste. L'absorption n'est indépendante du pH que pour certaines classes (acides très faibles, bases très faibles) : **indépendante du pH pour tous les médicaments** est faux.",
     "source": {
       "page": 8,
       "extrait": "Concerne la fraction liposoluble et non ionisée"
@@ -2413,7 +2413,7 @@
       3,
       4
     ],
-    "explication": "La voie perlinguale évite le premier passage hépatique (b). Les voies IV et IM n'exposent qu'à un EPP pulmonaire (d, e) et la voie pulmonaire évite le foie (c). La voie orale expose aux EPP intestinal, hépatique et pulmonaire (a fausse).",
+    "explication": "**La voie perlinguale** évite le premier passage hépatique. **Les voies IV et IM** n'exposent qu'à un EPP pulmonaire et **la voie pulmonaire** évite le foie : justes. **La voie orale** expose aux EPP intestinal, hépatique et pulmonaire : fausse.",
     "source": {
       "page": 27,
       "extrait": "I.V – I.M - S/C Sublinguale pulmonaire."
@@ -2440,7 +2440,7 @@
       1,
       2
     ],
-    "explication": "Seuls les mécanismes faisant intervenir un transporteur sont saturables : diffusion facilitée et transport actif (c, b). La diffusion passive, sans transporteur, n'est pas saturable (a fausse). La filtration se fait à travers les pores selon la pression osmotique, sans saturation décrite (d fausse).",
+    "explication": "Seuls les mécanismes faisant intervenir un transporteur sont saturables : **la diffusion facilitée** et **le transport actif** : justes. **La diffusion passive**, sans transporteur, n'est pas saturable : fausse. **La filtration** se fait à travers les pores selon la pression osmotique, sans saturation décrite : fausse.",
     "source": {
       "page": 9,
       "extrait": "Phénomène de saturation ;spécificité et compétition."
@@ -2468,7 +2468,7 @@
       2,
       3
     ],
-    "explication": "Le schéma montre la veine porte drainant le tube digestif vers le foie (b), la veine hémorroïdale supérieure rejoignant le foie (d, EPP hépatique et pulmonaire) et les veines hémorroïdales inférieure et moyenne rejoignant le système cave (c, EPP pulmonaire seul). La voie sublinguale rejoint la veine cave supérieure via les jugulaires externes (a fausse).",
+    "explication": "Le schéma montre **la veine porte drainant le tube digestif vers le foie**, **la veine hémorroïdale supérieure rejoignant le foie** (EPP hépatique et pulmonaire) et **les veines hémorroïdales inférieure et moyenne rejoignant le système cave** (EPP pulmonaire seul) : justes. **Le sang issu de la voie sublinguale rejoignant la veine porte** est faux : il rejoint la veine cave supérieure via les jugulaires externes.",
     "source": {
       "page": 31,
       "extrait": "v. porte foie système cave"
@@ -2496,7 +2496,7 @@
       3,
       4
     ],
-    "explication": "Une base de pKa compris entre 5 et 11 est une base faible à absorption dépendante du pH (e juste, c fausse). Elle s'ionise plus en milieu acide, donc davantage dans l'estomac (a), et diffuse d'autant mieux que le pH est élevé (b fausse), d'où une absorption préférentielle dans l'intestin grêle (d).",
+    "explication": "Une base de pKa compris entre 5 et 11 est une base faible à absorption dépendante du pH : **son absorption dépend du pH** est juste, **c'est une base forte à absorption limitée** est faux. Elle s'ionise plus en milieu acide, donc **elle est plus ionisée dans l'estomac que dans l'intestin grêle** (juste), et **diffuse d'autant mieux que le pH est élevé** : **elle diffuse d'autant mieux que le pH est faible** est faux. D'où **une absorption préférentielle dans l'intestin grêle** (juste).",
     "source": {
       "page": 19,
       "extrait": "Base faible s'ionise plus en milieu acide ce qui limite son passage transmembranaire."
@@ -2525,7 +2525,7 @@
       1,
       3
     ],
-    "explication": "Pour un acide : log([I]/[NI]) = pH − pKa = 7 − 4 = 3, donc [I]/[NI] = 10³ = 1000 (b juste, e fausse). Il est donc majoritairement ionisé (d juste, c fausse) ; la forme non ionisée vaut 1/1001 ≈ 0,1 % (a).",
+    "explication": "Pour un acide : log([I]/[NI]) = pH − pKa = 7 − 4 = 3, donc [I]/[NI] = 10³ : **le rapport vaut 1000** est juste, **le rapport vaut 1/1000** est faux. Il est donc **majoritairement ionisé** (juste), et **majoritairement non ionisé** est faux ; **la forme non ionisée représente environ 0,1 %** (1/1001) : juste.",
     "source": {
       "page": 16,
       "extrait": "PH= pKa + log [forme ionisée] [forme non ionisée]"
@@ -2554,7 +2554,7 @@
       1,
       3
     ],
-    "explication": "Si pH = pKa, le terme log du rapport vaut 0, donc le rapport vaut 1 : 50 % de forme ionisée et 50 % de forme non ionisée (a, d, b). Ce résultat découle de l'équation pour les acides comme pour les bases (e fausse) ; le médicament n'est pas totalement ionisé (c fausse).",
+    "explication": "Si pH = pKa, le terme log du rapport vaut 0, donc **le rapport forme ionisée / forme non ionisée vaut 1** : **50 % du médicament est sous forme ionisée** et **50 % sous forme non ionisée** (justes). Ce résultat découle de l'équation pour les acides comme pour les bases : **ceci n'est vrai que pour les bases** est faux. **Le médicament totalement ionisé** est faux.",
     "source": {
       "page": 16,
       "extrait": "PH= pKa + log [forme ionisée] [forme non ionisée]"
@@ -2608,7 +2608,7 @@
       3,
       4
     ],
-    "explication": "Selon le cours, l'estomac a une vascularisation faible (0,2 l/min) (c ; b et a fausses), le duodénum une vascularisation importante (d) et l'intestin grêle une vascularisation très importante (1 l/min) (e).",
+    "explication": "Selon le cours, l'estomac a une vascularisation faible : **le débit sanguin gastrique est de 0,2 l/min** (juste) ; **la vascularisation gastrique très importante** et **le débit gastrique supérieur au débit intestinal** sont faux. **La vascularisation du duodénum est importante** et **le débit sanguin de l'intestin grêle est de 1 l/min** (vascularisation très importante) : justes.",
     "source": {
       "page": 20,
       "extrait": "Très Importante 5-8 (débit sanguin = 1 l/min)"
@@ -2637,7 +2637,7 @@
       2,
       3
     ],
-    "explication": "Le pH gastrique est acide, de 1,5 à 3,5 (a ; e fausse) ; le pH duodénal est de 4 à 5 (d) et celui de l'intestin grêle de 5 à 8 (c), ce qui favorise la forme non ionisée (b).",
+    "explication": "**Le pH gastrique est acide, de 1,5 à 3,5** (juste ; **le pH gastrique est neutre** est faux) ; **le pH duodénal est d'environ 4 à 5** et **celui de l'intestin grêle de 5 à 8**, ce qui **favorise la forme non ionisée** : justes.",
     "source": {
       "page": 36,
       "extrait": "pH 5 à 8 : favorise la forme non ionisée."
@@ -2666,7 +2666,7 @@
       3,
       4
     ],
-    "explication": "Le cours cite la résorption duodénale des ions Ca++ pour la diffusion facilitée (d), la méthyldopa et la vitamine B12 pour le transport actif (e, a), la péni G comme composé dégradé dans l'estomac (c). Les topiques intestinaux montrent au contraire que l'absorption n'est pas nécessaire à l'effet (b fausse).",
+    "explication": "Le cours cite **la résorption duodénale des ions Ca++** pour la diffusion facilitée, **la méthyldopa** et **la vitamine B12** pour le transport actif, **la péni G** comme composé dégradé dans l'estomac : ces associations sont justes. **Les topiques intestinaux** montrent au contraire que l'absorption n'est pas nécessaire à l'effet : l'association avec une absorption indispensable est fausse.",
     "source": {
       "page": 10,
       "extrait": "Exp: la méthyldopa, vitamine B12."
@@ -2695,7 +2695,7 @@
       3,
       4
     ],
-    "explication": "Les muqueuses vaginale et auriculaire sont à visée locale (c, a), l'action locale est la plus recherchée pour la muqueuse nasale (e), et la peau, moins perméable, donne souvent un effet local superficiel (d). Pour la muqueuse oculaire, des effets généraux restent possibles (b fausse).",
+    "explication": "**Les muqueuses vaginale et auriculaire** sont à visée locale, **l'action locale est la plus recherchée pour la muqueuse nasale**, et **la peau**, moins perméable, donne souvent un effet local superficiel : justes. **Pour la muqueuse oculaire, aucun effet général n'est possible** est faux : des effets généraux restent possibles.",
     "source": {
       "page": 44,
       "extrait": "Voie auriculaire : A visée locale."
@@ -2724,7 +2724,7 @@
       3,
       4
     ],
-    "explication": "Le cours donne 200 m² et 4–5 m pour l'intestin grêle (d, e), 1 m² pour l'estomac (b) et indique que les particules de 0,2 à 2 µm atteignent les alvéoles et passent dans le sang (c), alors que les aérosols > 3 µm ne passent pas (a fausse).",
+    "explication": "Le cours donne **200 m²** et **4–5 m** pour l'intestin grêle, **1 m²** pour l'estomac, et indique que **les particules inhalées de 0,2 à 2 µm** atteignent les alvéoles et passent dans le sang : justes. **Les aérosols > 3 µm passent dans le sang** est faux : ils ne passent pas.",
     "source": {
       "page": 41,
       "extrait": "taille des particules entre 0.2 et 2µm alvéoles passe dans sang."

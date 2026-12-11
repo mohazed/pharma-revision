@@ -245,7 +245,7 @@
     "correctes": [
       1
     ],
-    "explication": "Le raffiné QA1 du premier étage est extrait par du solvant pur : QA1 = QA2 + QB2. La forme c (avec QB3) est celle du contre-courant.",
+    "explication": "Le raffiné QA1 du premier étage est extrait par du solvant pur : QA1 = QA2 + QB2. La forme avec QB3 est celle du contre-courant.",
     "source": {
       "page": 3,
       "extrait": "Pour le deuxième étage : QA1 = QA2 + QB2"
@@ -270,7 +270,7 @@
     "correctes": [
       1
     ],
-    "explication": "Par récurrence : QA1 = QA0/(1+α1), QA2 = QA0/[(1+α1)(1+α2)], …, QAn = QA0/Π(1+αi). La forme d est celle du contre-courant.",
+    "explication": "Par récurrence : QA1 = QA0/(1+α1), QA2 = QA0/[(1+α1)(1+α2)], …, QAn = QA0/Π(1+αi). La forme QA0·(α − 1)/(αⁿ⁺¹ − 1) est celle du contre-courant.",
     "source": {
       "page": 5,
       "extrait": "Un raisonnement par récurrence permet de conclure"
@@ -603,7 +603,7 @@
       1,
       2
     ],
-    "explication": "Avec VB = n·vB, α = λvB/VA = λVB/(nVA) et ρ = 1 − 1/(1 + λVB/(nVA))ⁿ. La forme d correspond à un volume VB utilisé à chaque étage (volume non limité).",
+    "explication": "Avec VB = n·vB, α = λvB/VA = λVB/(nVA) et ρ = 1 − 1/(1 + λVB/(nVA))ⁿ. La forme ρ = 1 − 1/(1 + λ·VB/VA)ⁿ correspond à un volume VB utilisé à chaque étage (volume non limité).",
     "source": {
       "page": 7,
       "extrait": "L'étude du rendement est réalisée dans le cas le plus fréquent où le volume total est fractionné en n volumes élémentaires égaux"

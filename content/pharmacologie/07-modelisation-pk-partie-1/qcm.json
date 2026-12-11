@@ -15,7 +15,7 @@
       2,
       3
     ],
-    "explication": "La pharmacocinétique est l'étude du devenir du médicament dans l'organisme en fonction du temps, c'est-à-dire l'action de l'organisme sur le médicament (système ADME). L'action du médicament sur l'organisme relève de la pharmacodynamie (b faux).",
+    "explication": "La pharmacocinétique est l'étude du devenir du médicament dans l'organisme en fonction du temps, c'est-à-dire l'action de l'organisme sur le médicament (système ADME). **Elle étudie l'action du médicament sur l'organisme** est fausse : cela relève de la pharmacodynamie.",
     "source": {
       "page": 2,
       "extrait": "Etude de devenir d'un médicament dans l'organisme en fonction du temps. Action de l'organisme sur le médicament."
@@ -94,7 +94,7 @@
     "correctes": [
       1
     ],
-    "explication": "Le modèle est une représentation mathématique du comportement d'un médicament dans l'organisme. La proposition d correspond à la définition d'un compartiment.",
+    "explication": "Le modèle est une représentation mathématique du comportement d'un médicament dans l'organisme. **Un ensemble de molécules ayant la même probabilité d'être affectées par le même événement** correspond à la définition d'un compartiment.",
     "source": {
       "page": 8,
       "extrait": "Représentation mathématique du comportement d'un médicament dans l'organisme."
@@ -121,7 +121,7 @@
       1,
       3
     ],
-    "explication": "Deux approches : compartimentale (corps humain = compartiments) et non compartimentale (corps humain ≠ compartiments). Cette dernière déduit les paramètres de points expérimentaux (Cmax, Tmax) et de formules simples sans l'aide de modèles (c et e faux).",
+    "explication": "Deux approches : compartimentale (corps humain = compartiments) et non compartimentale (corps humain ≠ compartiments). Cette dernière déduit les paramètres de points expérimentaux (Cmax, Tmax) et de formules simples sans l'aide de modèles. **Dans l'approche non compartimentale, le corps humain est assimilé à un seul compartiment** et **l'approche non compartimentale nécessite obligatoirement l'aide de modèles** sont donc fausses.",
     "source": {
       "page": 10,
       "extrait": "Déduction des paramètres pharmacocinétiques à partir de points expérimentaux (Cmax, Tmax) et de formules simples sans l'aide de modèles."
@@ -174,7 +174,7 @@
     "correctes": [
       1
     ],
-    "explication": "Le compartiment est défini comme un ensemble de molécules ayant la même probabilité d'être affectées au même moment par le même événement. La proposition d est la définition du volume apparent de distribution.",
+    "explication": "Le compartiment est défini comme un ensemble de molécules ayant la même probabilité d'être affectées au même moment par le même événement. **Un volume fictif égal au rapport de la quantité de médicament sur la concentration plasmatique** est la définition du volume apparent de distribution.",
     "source": {
       "page": 12,
       "extrait": "ensemble de molécules ayant la même probabilité d'être affectées au même moment par le même événement."
@@ -364,7 +364,7 @@
       2,
       3
     ],
-    "explication": "Ka (1/h) : constante de vitesse du processus total de transfert du médicament de l'extérieur vers l'intérieur de l'organisme, à travers toute membrane biologique. La proposition e définit Kd.",
+    "explication": "Ka (1/h) : constante de vitesse du processus total de transfert du médicament de l'extérieur vers l'intérieur de l'organisme, à travers toute membrane biologique. **La constante de vitesse du passage du compartiment central vers les autres compartiments** définit Kd.",
     "source": {
       "page": 18,
       "extrait": "Constante de vitesse du processus total de transfert du médicament, de l'extérieur vers l'intérieur de l'organisme"
@@ -499,7 +499,7 @@
       1,
       4
     ],
-    "explication": "Kd (1/h) est un paramètre de la phase de distribution : constante de vitesse du passage du médicament du compartiment central vers les autres compartiments. La proposition d définit Ka.",
+    "explication": "Kd (1/h) est un paramètre de la phase de distribution : constante de vitesse du passage du médicament du compartiment central vers les autres compartiments. **La constante du passage de l'extérieur vers l'intérieur de l'organisme** définit Ka.",
     "source": {
       "page": 19,
       "extrait": "Constante de vitesse du passage du médicament du compartiment central de l'organisme vers les autres compartiments"
@@ -687,7 +687,7 @@
       3,
       4
     ],
-    "explication": "6 < T1/2 ≤ 12 h correspond à une T1/2 intermédiaire (c faux). Les autres classes sont correctes.",
+    "explication": "**6 < T1/2 ≤ 12 h : médicament à T1/2 longue** est fausse : cette classe correspond à une T1/2 intermédiaire. Les autres classes sont correctes.",
     "source": {
       "page": 22,
       "extrait": "6 < T1/2 ≤ 12 Médicament à T1/2 intermédiaire"
@@ -795,7 +795,7 @@
       2,
       4
     ],
-    "explication": "Le cours distingue dose unique (modèles mono- et bicompartimental, voie orale ou IV), doses répétées (administration répétée) et administration continue (perfusion). La voie orale est également modélisée (d faux).",
+    "explication": "Le cours distingue dose unique (modèles mono- et bicompartimental, voie orale ou IV), doses répétées (administration répétée) et administration continue (perfusion). **Uniquement après administration intraveineuse** est fausse : la voie orale est également modélisée.",
     "source": {
       "page": 23,
       "extrait": "après administration à dose unique ; après administration à doses répétés ; après administration continue"
@@ -822,7 +822,7 @@
       2,
       3
     ],
-    "explication": "Après injection IV, pas d'absorption : le médicament est directement dans le compartiment central et la décroissance est exponentielle, C = C0·e^(−ke·t). L'équation e est celle de la voie orale.",
+    "explication": "Après injection IV, pas d'absorption : le médicament est directement dans le compartiment central et la décroissance est exponentielle, C = C0·e^(−ke·t). L'équation **Cp = E·e^(−ke·t) − A·e^(−ka·t)** est celle de la voie orale.",
     "source": {
       "page": 26,
       "extrait": "C=C0 e–ke t"
@@ -877,7 +877,7 @@
       3,
       4
     ],
-    "explication": "ln C = ln C0 − ke·t ; comme ln X = 2,303 log X, log C = log C0 − (ke/2,303)·t : droite de pente a = −ke/2,303. La proposition c est fausse (on divise par 2,303).",
+    "explication": "ln C = ln C0 − ke·t ; comme ln X = 2,303 log X, log C = log C0 − (ke/2,303)·t : droite de pente −ke/2,303. **log C = log C0 − 2,303·ke·t** est fausse : on divise par 2,303 au lieu de multiplier.",
     "source": {
       "page": 28,
       "extrait": "Puisque lnX=2,303logX, on obtient: logC = logC0 − (ke/2,303).t"
@@ -1254,7 +1254,7 @@
       2,
       4
     ],
-    "explication": "Voie orale : absorption puis élimination à partir d'un compartiment unique ; Cp = E·e^(−ke·t) − A·e^(−ka·t), courbe croissante puis décroissante. L'équation d est celle du modèle bicompartimental IV.",
+    "explication": "Voie orale : absorption puis élimination à partir d'un compartiment unique ; Cp = E·e^(−ke·t) − A·e^(−ka·t), courbe croissante puis décroissante. L'équation **Cp = D·e^(−kd·t) + E·e^(−ke·t)** est celle du modèle bicompartimental IV.",
     "source": {
       "page": 37,
       "extrait": "Cp = E . e-Ke.t – A . e-Ka.t"
@@ -1446,7 +1446,7 @@
       2,
       4
     ],
-    "explication": "D'après F = f(1 − E) : F diminue quand E augmente, augmente avec f ; E = 0 → F = f ; E = 1 → F = 0 (d faux) ; f = 1 et E = 0 → F = 1.",
+    "explication": "D'après F = f(1 − E) : F diminue quand E augmente, augmente avec f ; E = 0 donne F = f ; f = 1 et E = 0 donnent F = 1. **Si E = 1 alors F = f** est fausse : E = 1 donne F = 0.",
     "source": {
       "page": 41,
       "extrait": "F = f(1 − E)"
@@ -1854,7 +1854,7 @@
       1,
       4
     ],
-    "explication": "Fausses : a (un compartiment est un ensemble de molécules de même probabilité, pas un organe), b (corps humain ≠ compartiments dans l'approche non compartimentale), e (l'os est un compartiment profond).",
+    "explication": "Sont fausses : **le compartiment correspond toujours à un organe anatomique** (un compartiment est un ensemble de molécules de même probabilité, pas un organe), **l'approche non compartimentale assimile le corps humain à des compartiments** (dans cette approche, corps humain ≠ compartiments) et **l'os est un compartiment périphérique superficiel** (l'os est un compartiment profond).",
     "source": {
       "page": 12,
       "extrait": "Superficiels (muscle). Profonds (os)."
@@ -1935,7 +1935,7 @@
       1,
       2
     ],
-    "explication": "Pente = −ke/2,303 ; une ke plus grande donne une pente plus forte, et t1/2 = ln2/ke plus courte. La pente dépend donc de la t1/2 (d faux).",
+    "explication": "Pente = −ke/2,303 ; une ke plus grande donne une pente plus forte, et t1/2 = ln2/ke plus courte. **La pente est indépendante de la t1/2** est donc fausse : la pente dépend de la t1/2.",
     "source": {
       "page": 28,
       "extrait": "logC = logC0 − (ke/2,303).t"

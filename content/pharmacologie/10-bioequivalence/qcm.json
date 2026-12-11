@@ -126,7 +126,7 @@
     "correctes": [
       0
     ],
-    "explication": "Équivalents chimiques : quantité identique du même PA sous la même forme chimique. La proposition b correspond aux équivalents pharmaceutiques.",
+    "explication": "Équivalents chimiques : quantité identique du même PA sous la même forme chimique. **La même quantité molaire du même PA dans la même forme pharmaceutique** correspond aux équivalents pharmaceutiques.",
     "source": {
       "page": 1,
       "extrait": "Deux produits sont des équivalents chimiques, s'ils renferment une quantité identique du même PA sous la même forme chimique."
@@ -1845,7 +1845,7 @@
       1,
       2
     ],
-    "explication": "Faux : wash-out ≥ 5 demi-vies (a) ; forte variabilité intra-individuelle → plan répliqué (b) ; paramètres primaires = AUC(0–t) et Cmax (c).",
+    "explication": "Faux : wash-out ≥ 5 demi-vies (**au moins 3 demi-vies**) ; forte variabilité intra-individuelle → plan répliqué (**plan parallèle**) ; paramètres primaires = AUC(0–t) et Cmax (**Tmax**).",
     "source": {
       "page": 6,
       "extrait": "il doit être suffisamment long, d'au moins cinq demi-vies d'élimination."

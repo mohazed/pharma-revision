@@ -145,6 +145,14 @@ describe("contenu réel", () => {
     }
   });
 
+  it("garde plus de 95 % des questions hors annales mélangeables (règle n°7 de SCHEMA.md)", () => {
+    const horsAnnales = questions.filter((q) => q.origine !== "annale");
+    const part = horsAnnales.filter(estMelangeable).length / horsAnnales.length;
+    // Si ce test échoue : du contenu récent cite des lettres de propositions (« la proposition c… »).
+    // Réécrire l'explication en désignant les propositions par leur contenu.
+    expect(part).toBeGreaterThan(0.95);
+  });
+
   it("rééquilibre les lettres justes (plus de 'toujours a, b, c')", () => {
     const parLettre = [0, 0, 0, 0, 0];
     let total = 0;
