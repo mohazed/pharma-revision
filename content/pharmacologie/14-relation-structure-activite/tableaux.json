@@ -1,0 +1,192 @@
+[
+  {
+    "id": "pharmacologie/14-relation-structure-activite/tab-001",
+    "titre": "Exemples de modifications structurales et conséquences",
+    "colonnes": [
+      "Molécule de départ",
+      "Modification",
+      "Molécule obtenue",
+      "Conséquence (cours)"
+    ],
+    "lignes": [
+      [
+        "Adrénaline",
+        "Suppression du méthyle sur N",
+        "Noradrénaline",
+        "Plus sélective sur les récepteurs α (vasoconstricteur)"
+      ],
+      [
+        "Adrénaline",
+        "Ajout d'un isopropyle sur N",
+        "Isoprénaline",
+        "Activité β-adrénergique accrue (bronchodilatation)"
+      ],
+      [
+        "Adrénaline",
+        "Suppression de l'OH sur le carbone β",
+        "Dopamine",
+        "Traverse mal la barrière hémato-encéphalique"
+      ],
+      [
+        "Acide salicylique",
+        "Groupement acétyle",
+        "Acide acétylsalicylique",
+        "Activité antiagrégante, irritation gastrique"
+      ],
+      [
+        "Sulfanilamide",
+        "Ajout d'un cycle isoxazole",
+        "Sulfaméthoxazole",
+        "Meilleure affinité pour la dihydroptéroate synthétase"
+      ],
+      [
+        "Sulfanilamide",
+        "Substitution par un noyau pyrimidine",
+        "Sulfadiazine",
+        "Meilleure diffusion dans le LCR"
+      ],
+      [
+        "Carbutamide",
+        "Amino remplacé par méthyle",
+        "Tolbutamide",
+        "Antidiabétique sans effet antibiotique"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/tab-002",
+    "titre": "Benzodiazépines : structure et activité",
+    "colonnes": [
+      "Élément structural",
+      "Activité associée",
+      "Exemple"
+    ],
+    "lignes": [
+      [
+        "NO₂",
+        "Hypnotique",
+        "Nitrazépam"
+      ],
+      [
+        "Composés lipophiles",
+        "Anesthésiologie",
+        "Midazolam"
+      ],
+      [
+        "Cl en position 7",
+        "Anxiolytique",
+        "—"
+      ],
+      [
+        "Aryl en 5 → cétone + méthyle en 4",
+        "Antagoniste des benzodiazépines",
+        "—"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/tab-003",
+    "titre": "Optimisation à partir de composés tête de série",
+    "colonnes": [
+      "Exemple",
+      "Objectif",
+      "Comparaison"
+    ],
+    "lignes": [
+      [
+        "Pénicilline G / V",
+        "Absorption",
+        "G : benzyle donneur, instable en milieu acide, non orale ; V : phénoxyméthyle attracteur, stable, orale"
+      ],
+      [
+        "Nifédipine / amlodipine",
+        "Demi-vie (métabolisme)",
+        "T1/2 = 3 h / T1/2 = 30 h"
+      ],
+      [
+        "Morphine / codéine",
+        "Pharmacodynamie",
+        "Codéine : sans dépendance psychique, analgésie plus faible, antitussif plus marqué, effet indésirable moins marqué"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/tab-004",
+    "titre": "Trois approches d'optimisation",
+    "colonnes": [
+      "Approche",
+      "Principe"
+    ],
+    "lignes": [
+      [
+        "Composés « tête de série »",
+        "Modifier une structure pour optimiser les phases pharmacocinétique et pharmacodynamique (pharmaco-modulation)"
+      ],
+      [
+        "Sur la base de la cible (docking)",
+        "Modélisation informatique prévoyant les ligands intéressants (« clé et serrure »)"
+      ],
+      [
+        "Criblage à haut débit (HTS)",
+        "Test rapide d'un grand nombre de molécules sur une cible biologique"
+      ]
+    ]
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/carte-001",
+    "type": "carte",
+    "titre": "Relation structure-activité",
+    "racine": {
+      "label": "RSA",
+      "enfants": [
+        {
+          "label": "Pharmacophore",
+          "enfants": [
+            {
+              "label": "β-lactame"
+            },
+            {
+              "label": "–SO₂–NH–CO–"
+            }
+          ]
+        },
+        {
+          "label": "Modifications",
+          "enfants": [
+            {
+              "label": "Substituants, chaîne, cycles"
+            },
+            {
+              "label": "Groupes fonctionnels"
+            },
+            {
+              "label": "Analogie structurale"
+            }
+          ]
+        },
+        {
+          "label": "Optimisation",
+          "enfants": [
+            {
+              "label": "Tête de série"
+            },
+            {
+              "label": "Docking"
+            },
+            {
+              "label": "Criblage à haut débit"
+            }
+          ]
+        },
+        {
+          "label": "Objectif",
+          "enfants": [
+            {
+              "label": "Activité ↑, effets secondaires ↓"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

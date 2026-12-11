@@ -1,0 +1,315 @@
+[
+  {
+    "id": "semiologie/12-semiologie-dermatologique/tableau-001",
+    "titre": "Lésions élémentaires primaires",
+    "colonnes": [
+      "Lésion",
+      "Définition",
+      "Taille / contenu",
+      "Exemples"
+    ],
+    "lignes": [
+      [
+        "Macule",
+        "Modification de couleur, plane, sans relief",
+        "Quelques mm à plusieurs cm",
+        "Érythème, éphélides, vitiligo, pétéchies"
+      ],
+      [
+        "Papule",
+        "Élévation solide et palpable",
+        "< 1 cm",
+        "Verrues, lichen plan"
+      ],
+      [
+        "Nodule",
+        "Lésion solide profonde",
+        "> 1 cm",
+        "Kyste épidermique, lipome, érythème noueux"
+      ],
+      [
+        "Vésicule",
+        "Élévation de l'épiderme à liquide clair",
+        "< 1 cm",
+        "Herpès, zona, varicelle"
+      ],
+      [
+        "Bulle (phlyctène)",
+        "Grande collection liquidienne",
+        "> 1 cm",
+        "Pemphigus, pemphigoïde bulleuse"
+      ],
+      [
+        "Pustule",
+        "Lésion contenant du pus",
+        "Quelques mm à 1 cm",
+        "Acné, impétigo, folliculite"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/tableau-002",
+    "titre": "Macules selon la couleur",
+    "colonnes": [
+      "Type",
+      "Couleur et mécanisme",
+      "Vitropression",
+      "Exemples"
+    ],
+    "lignes": [
+      [
+        "Érythémateuse",
+        "Rouge, vasodilatation capillaire",
+        "S'efface",
+        "Érythème, angiome plan, roséole"
+      ],
+      [
+        "Pigmentaire",
+        "Brune ou noire, excès de mélanine",
+        "—",
+        "Éphélides, lentigos, mélasma"
+      ],
+      [
+        "Achromique",
+        "Blanche, diminution ou absence de pigmentation",
+        "—",
+        "Vitiligo, hypopigmentation post-inflammatoire"
+      ],
+      [
+        "Purpurique",
+        "Rouge-violacée, extravasation sanguine",
+        "Ne s'efface pas",
+        "Pétéchies, purpura"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/tableau-003",
+    "titre": "Érosion et ulcération",
+    "colonnes": [
+      "Caractère",
+      "Érosion",
+      "Ulcération"
+    ],
+    "lignes": [
+      [
+        "Profondeur",
+        "Épiderme, ne dépasse pas la membrane basale",
+        "Derme, voire hypoderme et au-delà"
+      ],
+      [
+        "Aspect",
+        "Rouge, humide, suintante",
+        "Fond propre, fibrineux ou nécrotique"
+      ],
+      [
+        "Cicatrisation",
+        "Sans cicatrice définitive",
+        "Lente, cicatrice définitive"
+      ],
+      [
+        "Causes citées",
+        "Rupture de vésicules ou bulles, grattage, intertrigo",
+        "Vasculaires, infectieuses, de pression, tumorales"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/tableau-004",
+    "titre": "Manœuvres sémiologiques",
+    "colonnes": [
+      "Manœuvre",
+      "Technique",
+      "Positive dans"
+    ],
+    "lignes": [
+      [
+        "Vitropression",
+        "Lame de verre appuyée sur la lésion",
+        "Érythème (s'efface) ; purpura (ne s'efface pas)"
+      ],
+      [
+        "Signe de Nikolsky",
+        "Frottement doux de la peau saine périlésionnelle",
+        "Pemphigus, Stevens-Johnson, nécrolyse épidermique toxique"
+      ],
+      [
+        "Dermographisme",
+        "Frottement cutané ferme",
+        "Urticaire physique, dermatoses prurigineuses"
+      ],
+      [
+        "Signe de la bougie",
+        "Grattage méthodique d'une plaque",
+        "Psoriasis (squames nacrées, puis rosée sanglante d'Auspitz)"
+      ],
+      [
+        "Signe de Darier",
+        "Frottement d'une lésion",
+        "Mastocytose cutanée, urticaire pigmentaire"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/tableau-005",
+    "titre": "Urgences dermatologiques",
+    "colonnes": [
+      "Urgence",
+      "Signes",
+      "Conduite citée"
+    ],
+    "lignes": [
+      [
+        "Purpura fébrile (fulminans)",
+        "Purpura nécrotique extensif et fièvre (méningococcémie)",
+        "Hospitalisation immédiate, antibiothérapie urgente avant tout examen"
+      ],
+      [
+        "Stevens-Johnson / Lyell",
+        "Décollement cutané étendu, atteinte muqueuse sévère, contexte médicamenteux, Nikolsky positif",
+        "Soins intensifs"
+      ],
+      [
+        "Érysipèle / cellulite nécrosante",
+        "Érythème fébrile extensif, douloureux, signes généraux",
+        "Fasciite nécrosante : urgence chirurgicale"
+      ],
+      [
+        "DRESS",
+        "Éruption fébrile, adénopathies, atteinte viscérale",
+        "Arrêt immédiat du médicament, corticothérapie"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/carte-001",
+    "type": "carte",
+    "titre": "Examen dermatologique",
+    "racine": {
+      "label": "Sémiologie dermatologique",
+      "enfants": [
+        {
+          "label": "Lésions primaires",
+          "enfants": [
+            {
+              "label": "Macule",
+              "enfants": []
+            },
+            {
+              "label": "Papule",
+              "enfants": []
+            },
+            {
+              "label": "Nodule",
+              "enfants": []
+            },
+            {
+              "label": "Vésicule",
+              "enfants": []
+            },
+            {
+              "label": "Bulle",
+              "enfants": []
+            },
+            {
+              "label": "Pustule",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Autres lésions",
+          "enfants": [
+            {
+              "label": "Plaque",
+              "enfants": []
+            },
+            {
+              "label": "Squame",
+              "enfants": []
+            },
+            {
+              "label": "Érosion",
+              "enfants": []
+            },
+            {
+              "label": "Ulcération",
+              "enfants": []
+            },
+            {
+              "label": "Atrophie",
+              "enfants": []
+            },
+            {
+              "label": "Lésion kératosique",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Trois dimensions",
+          "enfants": [
+            {
+              "label": "Morphologie",
+              "enfants": []
+            },
+            {
+              "label": "Topographie",
+              "enfants": []
+            },
+            {
+              "label": "Évolution",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Manœuvres",
+          "enfants": [
+            {
+              "label": "Vitropression",
+              "enfants": []
+            },
+            {
+              "label": "Nikolsky",
+              "enfants": []
+            },
+            {
+              "label": "Dermographisme",
+              "enfants": []
+            },
+            {
+              "label": "Signe de la bougie",
+              "enfants": []
+            },
+            {
+              "label": "Darier",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Urgences",
+          "enfants": [
+            {
+              "label": "Purpura fulminans",
+              "enfants": []
+            },
+            {
+              "label": "Stevens-Johnson / Lyell",
+              "enfants": []
+            },
+            {
+              "label": "Érysipèle / cellulite nécrosante",
+              "enfants": []
+            },
+            {
+              "label": "DRESS",
+              "enfants": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

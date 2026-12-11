@@ -1,0 +1,68 @@
+{
+  "id": "pharmacologie/14-relation-structure-activite/fiche-001",
+  "titre": "Relation structure-activité — fiche de synthèse",
+  "sections": [
+    {
+      "titre": "Définition et intérêt",
+      "points": [
+        "L'effet dépend de l'interaction avec le site d'action (le plus souvent un **récepteur spécifique**), **sélective et réversible** : elle détermine nature, intensité et durée de la réponse.",
+        "La **RSA** étudie la relation entre **structure chimique** et **activité** : influence de chaque modification moléculaire sur la liaison à la cible et l'efficacité.",
+        "Intérêts : comprendre le mécanisme d'action, améliorer le profil pharmacologique, découvrir de nouvelles molécules, apprécier indirectement la structure des récepteurs, définir la conformation des groupements actifs."
+      ]
+    },
+    {
+      "titre": "Pharmacophore",
+      "points": [
+        "Ensemble des groupements fonctionnels arrangés dans l'espace de façon optimale pour interagir avec la cible ; **squelette minimal** nécessaire à la fixation et à l'effet.",
+        "Caractérise la **nature et l'intensité** de la liaison ; module la **sélectivité**.",
+        "Fragments physico-chimiques (atteindre le site) ≠ fragments porteurs de l'activité (pharmacophore).",
+        "**β-lactamines** : noyau β-lactame (cycle à 4 chaînons + amide), mime D-Ala-D-Ala, se lie aux PBP.",
+        "**Sulfonylurées** : –SO₂–NH–CO–, canaux K-ATP des cellules β pancréatiques → sécrétion d'insuline."
+      ]
+    },
+    {
+      "titre": "Modifications structurales et analogie structurale",
+      "points": [
+        "Modification de substituants, extension, extension/contraction de chaîne, agrandissement/contraction de cycles, modification de cycles, ajout ou masque de groupes fonctionnels, simplification.",
+        "**Analogie structurale** : superposition partielle, au niveau du pharmacophore, avec une molécule d'activité connue → produit agoniste ou antagoniste.",
+        "In vitro : ↑ affinité. In vivo : absorption, liaison aux protéines sériques, métabolisme.",
+        "Conséquences : ↑ activité, ↓ ou perte d'activité, changement de sélectivité, de pharmacocinétique ou de toxicité."
+      ]
+    },
+    {
+      "titre": "Exemples du cours",
+      "points": [
+        "Adrénaline → **noradrénaline** (−CH₃ sur N : sélective α) ; → **isoprénaline** (isopropyle sur N : β, bronchodilatation) ; → **dopamine** (−OH sur Cβ : traverse mal la BHE).",
+        "Acide salicylique → **acide acétylsalicylique** (acétyle : antiagrégant, irritation gastrique) ; **ibuprofène** : inhibition réversible de la COX, meilleure tolérance.",
+        "Sulfanilamide → **sulfaméthoxazole** (isoxazole : affinité DHPS) ; **sulfadiazine** (pyrimidine : diffusion LCR).",
+        "Carbutamide (amino) → **tolbutamide** (méthyle) : antidiabétique sans effet antibiotique.",
+        "**Benzodiazépines** : NO₂ hypnotique (nitrazépam) ; lipophiles = anesthésiologie (midazolam) ; Cl en 7 anxiolytique ; aryl en 5 → cétone + méthyle en 4 = antagoniste.",
+        "**Morphine** : clivage du pont O C4–C5 → ↓ analgésie ; modification sur N → antagoniste pur."
+      ]
+    },
+    {
+      "titre": "Optimisation de la structure",
+      "points": [
+        "Trois approches : **tête de série**, **sur la base de la cible** (docking), **criblage à haut débit**.",
+        "Tête de série = **pharmaco-modulation** (phases pharmacocinétique et pharmacodynamique).",
+        "**Pénicilline G** (benzyle donneur, instable en milieu acide, non orale) vs **pénicilline V** (phénoxyméthyle attracteur, stable, orale).",
+        "**Nifédipine** T1/2 3 h → **amlodipine** T1/2 30 h (protection des sites sensibles).",
+        "**Morphine → codéine** : dépendance psychique absente, analgésie plus faible, antitussif plus marqué, effets indésirables moins marqués.",
+        "**Docking** : modélisation informatique « clé/serrure » ; **HTS** : test rapide d'un grand nombre de molécules sur une cible."
+      ]
+    }
+  ],
+  "aRetenir": [
+    "Pharmacophore = squelette minimal porteur de l'activité (nature, intensité de la liaison, sélectivité).",
+    "Une modification structurale peut changer affinité, efficacité, sélectivité, pharmacocinétique et toxicité.",
+    "Pénicilline V stable en milieu acide (orale) ; pénicilline G instable.",
+    "Nifédipine 3 h / amlodipine 30 h.",
+    "But de la RSA : dérivés plus actifs, moins d'effets secondaires, faciles à synthétiser, administrables."
+  ],
+  "pieges": [
+    "Ne pas confondre noradrénaline (suppression du méthyle sur N) et isoprénaline (ajout d'un isopropyle sur N).",
+    "Pénicilline G : radical benzyle donneur ; pénicilline V : phénoxyméthyle attracteur.",
+    "Carbutamide (groupe amino, antibiotique) ≠ tolbutamide (groupe méthyle, sans effet antibiotique).",
+    "Docking (sur la base de la cible, informatique) ≠ criblage à haut débit (test rapide de nombreuses molécules)."
+  ]
+}

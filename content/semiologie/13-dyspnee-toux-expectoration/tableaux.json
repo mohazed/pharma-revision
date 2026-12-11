@@ -1,0 +1,232 @@
+[
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/tableau-001",
+    "titre": "Classification fonctionnelle NYHA",
+    "colonnes": [
+      "Stade",
+      "Dyspnée",
+      "Exemple"
+    ],
+    "lignes": [
+      [
+        "I",
+        "Absente pour les efforts habituels",
+        "Aucune gêne courante"
+      ],
+      [
+        "II",
+        "Efforts importants habituels",
+        "Marche rapide, 2 étages ou plus"
+      ],
+      [
+        "III",
+        "Efforts peu intenses",
+        "Terrain plat, moins de 2 étages"
+      ],
+      [
+        "IV",
+        "Repos ou efforts minimes",
+        "Habillage"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/tableau-002",
+    "titre": "Orientation selon l'auscultation",
+    "colonnes": [
+      "Auscultation",
+      "Principales orientations"
+    ],
+    "lignes": [
+      [
+        "Râles sibilants",
+        "Asthme, BPCO en décompensation"
+      ],
+      [
+        "Râles crépitants",
+        "Insuffisance cardiaque gauche (OAP), pneumopathie infectieuse, fibrose"
+      ],
+      [
+        "Ronchus",
+        "Bronchite chronique, dilatation des bronches"
+      ],
+      [
+        "Asymétrie auscultatoire",
+        "Pneumothorax, pleurésie, atélectasie aiguë"
+      ],
+      [
+        "Auscultation normale",
+        "Embolie pulmonaire, acidose métabolique, anémie aiguë"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/tableau-003",
+    "titre": "Types d'expectoration",
+    "colonnes": [
+      "Type",
+      "Aspect",
+      "Orientation"
+    ],
+    "lignes": [
+      [
+        "Muqueuse",
+        "Transparente, visqueuse, filante (crachats perlés)",
+        "Crise d'asthme, bronchite chronique non surinfectée"
+      ],
+      [
+        "Purulente",
+        "Pus franc jaune, inodore ou putride",
+        "Suppuration pulmonaire (abcès du poumon)"
+      ],
+      [
+        "Muco-purulente",
+        "Muqueuse + pus ; bronchorrhée si > 150–200 mL/j",
+        "DDB, bronchite chronique"
+      ],
+      [
+        "Séreuse",
+        "Fluide, mousseuse, rose-saumon",
+        "Œdème aigu du poumon"
+      ],
+      [
+        "Hémoptoïque",
+        "Teintée de sang",
+        "Tuberculose, DDB, cancer bronchopulmonaire"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/tableau-004",
+    "titre": "Étiologies de la toux",
+    "colonnes": [
+      "Aiguë (< 3 semaines)",
+      "Chronique (> 8 semaines)"
+    ],
+    "lignes": [
+      [
+        "Infections respiratoires hautes (rhinopharyngite, sinusite)",
+        "STOVAS"
+      ],
+      [
+        "Infections basses (bronchite aiguë, pneumonie)",
+        "Asthme, BPCO, DDB"
+      ],
+      [
+        "Exacerbation d'asthme ou de BPCO",
+        "RGO"
+      ],
+      [
+        "RGO ; plus rarement : ICG, embolie pulmonaire, pneumothorax",
+        "IEC, gliptines"
+      ],
+      [
+        "Inhalation de corps étranger",
+        "Cancer bronchique, PID, ICG, SAOS, toux psychogène"
+      ]
+    ]
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/carte-001",
+    "type": "carte",
+    "titre": "Dyspnée, toux et expectoration",
+    "racine": {
+      "label": "Symptômes respiratoires",
+      "enfants": [
+        {
+          "label": "Dyspnée",
+          "enfants": [
+            {
+              "label": "Interrogatoire et NYHA",
+              "enfants": []
+            },
+            {
+              "label": "Examen ventilatoire",
+              "enfants": []
+            },
+            {
+              "label": "Signes de gravité",
+              "enfants": []
+            },
+            {
+              "label": "Auscultation et examens",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Toux",
+          "enfants": [
+            {
+              "label": "Aiguë, subaiguë, chronique",
+              "enfants": []
+            },
+            {
+              "label": "Sèche ou grasse",
+              "enfants": []
+            },
+            {
+              "label": "Signes d'alerte",
+              "enfants": []
+            },
+            {
+              "label": "Traitement étiologique",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Expectoration",
+          "enfants": [
+            {
+              "label": "Muqueuse, purulente, muco-purulente",
+              "enfants": []
+            },
+            {
+              "label": "Séreuse (OAP)",
+              "enfants": []
+            },
+            {
+              "label": "Hémoptoïque",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Vomique",
+          "enfants": [
+            {
+              "label": "Purulente",
+              "enfants": []
+            },
+            {
+              "label": "« Eau de roche » (kyste hydatique)",
+              "enfants": []
+            }
+          ]
+        },
+        {
+          "label": "Pharmacien",
+          "enfants": [
+            {
+              "label": "Urgence",
+              "enfants": []
+            },
+            {
+              "label": "Iatrogénie",
+              "enfants": []
+            },
+            {
+              "label": "Délivrance",
+              "enfants": []
+            },
+            {
+              "label": "Chronicité",
+              "enfants": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

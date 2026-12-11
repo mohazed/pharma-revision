@@ -1,0 +1,2629 @@
+[
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-001",
+    "type": "multiple",
+    "enonce": "Concernant la sémiologie dermatologique, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "La peau est l'organe le plus visible et accessible du corps humain",
+      "Elle représente la première étape essentielle de tout examen clinique dermatologique",
+      "Elle permet d'orienter rapidement le diagnostic",
+      "Elle permet de guider les examens complémentaires si nécessaires",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le cours cite les quatre affirmations : visibilité et accessibilité de la peau, première étape de l'examen dermatologique, orientation rapide du diagnostic et guidage des examens complémentaires.",
+    "source": {
+      "page": 3,
+      "extrait": "La peau est l'organe le plus visible et accessible du corps humain."
+    },
+    "difficulte": 1,
+    "tags": [
+      "introduction"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-002",
+    "type": "multiple",
+    "enonce": "Les trois dimensions de l'examen dermatologique sont :",
+    "options": [
+      "L'aspect morphologique",
+      "La distribution topographique",
+      "L'évolution temporelle",
+      "Le bilan biologique systématique",
+      "La biopsie cutanée systématique"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les trois dimensions sont la morphologie, la topographie et l'évolution temporelle. Le bilan sanguin et la biopsie sont des examens complémentaires réservés à certaines situations.",
+    "source": {
+      "page": 3,
+      "extrait": "Aspect morphologique : forme, taille, relief, couleur et texture"
+    },
+    "difficulte": 1,
+    "tags": [
+      "introduction"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-003",
+    "type": "multiple",
+    "enonce": "L'analyse de l'aspect morphologique d'une lésion porte sur :",
+    "options": [
+      "La forme",
+      "La taille",
+      "Le relief",
+      "Le mode d'apparition",
+      "La localisation précise"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La morphologie regroupe la forme, la taille, le relief, la couleur et la texture. Le mode d'apparition relève de l'évolution temporelle et la localisation de la distribution topographique.",
+    "source": {
+      "page": 3,
+      "extrait": "forme, taille, relief, couleur et texture"
+    },
+    "difficulte": 2,
+    "tags": [
+      "introduction"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-004",
+    "type": "unique",
+    "enonce": "Dans l'approche systématique de l'examen cutané en cinq étapes, la première étape est :",
+    "options": [
+      "L'inspection visuelle méthodique",
+      "L'interrogatoire complet",
+      "La palpation délicate",
+      "La description standardisée",
+      "La synthèse diagnostique"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "L'ordre est : interrogatoire, inspection, palpation, description standardisée puis synthèse diagnostique.",
+    "source": {
+      "page": 4,
+      "extrait": "Interrogatoire complet"
+    },
+    "difficulte": 1,
+    "tags": [
+      "démarche"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-005",
+    "type": "multiple",
+    "enonce": "Concernant les étapes de l'examen cutané, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "L'interrogatoire recueille les antécédents, la chronologie d'apparition et les symptômes associés",
+      "L'inspection observe l'ensemble de la surface cutanée dans de bonnes conditions d'éclairage",
+      "La palpation apprécie la consistance, la température et la mobilité des lésions",
+      "La synthèse diagnostique précède la description standardisée",
+      "La description standardisée utilise un vocabulaire sémiologique précis"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explication": "La description standardisée (étape 4) précède la synthèse diagnostique (étape 5), qui intègre tous les éléments pour proposer des hypothèses.",
+    "source": {
+      "page": 4,
+      "extrait": "Apprécier la consistance, la température et la mobilité des lésions"
+    },
+    "difficulte": 1,
+    "tags": [
+      "démarche"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-006",
+    "type": "multiple",
+    "enonce": "Selon le cours, les lésions élémentaires primaires :",
+    "options": [
+      "Apparaissent directement sur une peau saine",
+      "Sont précédées d'autres modifications cutanées",
+      "Constituent le point de départ de l'analyse sémiologique",
+      "Permettent une description objective et reproductible lorsqu'elles sont rigoureusement classées",
+      "Facilitent l'établissement de diagnostics différentiels"
+    ],
+    "correctes": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explication": "Les lésions primaires apparaissent sur une peau saine sans être précédées d'autres modifications ; la proposition b affirme le contraire.",
+    "source": {
+      "page": 5,
+      "extrait": "apparaissent directement sur une peau saine, sans être précédées d'autres modifications cutanées"
+    },
+    "difficulte": 2,
+    "tags": [
+      "lésions élémentaires"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-007",
+    "type": "unique",
+    "enonce": "La macule se définit comme :",
+    "options": [
+      "Une élévation solide inférieure à 1 cm",
+      "Une modification localisée de la coloration cutanée sans relief palpable",
+      "Une collection liquidienne superficielle",
+      "Une perte de substance limitée à l'épiderme",
+      "Un amincissement localisé de la peau"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La macule est une modification de coloration, plane, sans relief ni changement de texture. Les autres définitions correspondent à la papule, la vésicule, l'érosion et l'atrophie.",
+    "source": {
+      "page": 6,
+      "extrait": "modification localisée de la coloration cutanée sans aucun relief palpable ni changement de texture"
+    },
+    "difficulte": 1,
+    "tags": [
+      "macule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-008",
+    "type": "multiple",
+    "enonce": "Concernant la macule, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Elle est strictement plane",
+      "Elle s'accompagne d'une infiltration tissulaire",
+      "Sa délimitation peut être nette ou progressive",
+      "Sa taille va de quelques millimètres à plusieurs centimètres",
+      "Elle est palpable au toucher"
+    ],
+    "correctes": [
+      0,
+      2,
+      3
+    ],
+    "explication": "La macule est plane, non palpable et sans infiltration. Sa délimitation est nette ou progressive et sa taille variable.",
+    "source": {
+      "page": 6,
+      "extrait": "strictement plan, bien délimité, et l'absence totale d'infiltration tissulaire"
+    },
+    "difficulte": 2,
+    "tags": [
+      "macule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-009",
+    "type": "multiple",
+    "enonce": "Les macules érythémateuses :",
+    "options": [
+      "Sont rouges",
+      "Sont dues à une vasodilatation capillaire",
+      "S'effacent à la vitropression",
+      "Sont liées à une extravasation sanguine",
+      "Sont liées à un excès de mélanine"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les macules érythémateuses sont rouges, par vasodilatation capillaire, et s'effacent à la vitropression. L'extravasation définit les macules purpuriques et l'excès de mélanine les macules pigmentaires.",
+    "source": {
+      "page": 7,
+      "extrait": "Rouges, dues à une vasodilatation capillaire. Elles s'effacent à la vitropression."
+    },
+    "difficulte": 1,
+    "tags": [
+      "macule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-010",
+    "type": "multiple",
+    "enonce": "Parmi les exemples suivants, lesquels sont des macules pigmentaires ?",
+    "options": [
+      "Éphélides (taches de rousseur)",
+      "Lentigos",
+      "Mélasma",
+      "Vitiligo",
+      "Pétéchies"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Éphélides, lentigos et mélasma sont des macules pigmentaires. Le vitiligo est une macule achromique et les pétéchies sont des macules purpuriques.",
+    "source": {
+      "page": 7,
+      "extrait": "Brunes ou noires, liées à un excès de mélanine."
+    },
+    "difficulte": 1,
+    "tags": [
+      "macule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-011",
+    "type": "multiple",
+    "enonce": "Les macules achromiques :",
+    "options": [
+      "Sont blanches",
+      "Résultent d'une diminution ou d'une absence de pigmentation",
+      "Peuvent correspondre à un vitiligo",
+      "Peuvent correspondre à une hypopigmentation post-inflammatoire",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Toutes les propositions reprennent la description et les exemples des macules achromiques.",
+    "source": {
+      "page": 7,
+      "extrait": "Blanches, causées par une diminution ou absence de pigmentation."
+    },
+    "difficulte": 1,
+    "tags": [
+      "macule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-012",
+    "type": "multiple",
+    "enonce": "Les macules purpuriques :",
+    "options": [
+      "Sont rouges-violacées",
+      "S'effacent à la vitropression",
+      "Sont dues à une extravasation sanguine",
+      "Comprennent les pétéchies et le purpura",
+      "Sont dues à une vasodilatation capillaire"
+    ],
+    "correctes": [
+      0,
+      2,
+      3
+    ],
+    "explication": "Le purpura est dû à une extravasation de sang : il ne s'efface pas à la vitropression, contrairement à l'érythème par vasodilatation.",
+    "source": {
+      "page": 7,
+      "extrait": "Rouges-violacées, ne s'effaçant pas à la vitropression. Dues à une extravasation sanguine."
+    },
+    "difficulte": 2,
+    "tags": [
+      "macule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-013",
+    "type": "multiple",
+    "enonce": "Concernant la papule, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "C'est une lésion surélevée",
+      "C'est une lésion solide et palpable",
+      "Son diamètre est généralement inférieur à 1 cm",
+      "Elle contient un liquide clair",
+      "Sa consistance est ferme au toucher"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explication": "La papule est une élévation solide et ferme, généralement inférieure à 1 cm. Le contenu liquidien clair caractérise la vésicule ou la bulle.",
+    "source": {
+      "page": 8,
+      "extrait": "La papule est une lésion surélevée, solide et palpable, de petite taille"
+    },
+    "difficulte": 1,
+    "tags": [
+      "papule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-014",
+    "type": "multiple",
+    "enonce": "Concernant les papules, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Elles peuvent confluer pour former des plaques",
+      "Elles sont rouges dans l'inflammation",
+      "Elles sont de couleur chair dans les verrues",
+      "Elles sont violacées dans le lichen plan",
+      "Leur surface peut être lisse, squameuse ou rugueuse"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Les cinq propositions figurent dans la description de la papule : confluence en plaques, couleur selon la cause et surface variable.",
+    "source": {
+      "page": 8,
+      "extrait": "violacée dans le lichen plan"
+    },
+    "difficulte": 2,
+    "tags": [
+      "papule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-015",
+    "type": "multiple",
+    "enonce": "Le nodule se distingue de la papule par :",
+    "options": [
+      "Un diamètre supérieur à 1 cm",
+      "Une extension en profondeur dans le derme et parfois l'hypoderme",
+      "Un contenu purulent",
+      "L'absence de relief",
+      "Une sensation de masse sous-cutanée"
+    ],
+    "correctes": [
+      0,
+      1,
+      4
+    ],
+    "explication": "Le nodule est une lésion solide de plus de 1 cm qui s'étend en profondeur et donne une sensation de masse sous-cutanée.",
+    "source": {
+      "page": 9,
+      "extrait": "de diamètre supérieur à 1 centimètre. Contrairement à la papule, il s'étend en profondeur"
+    },
+    "difficulte": 1,
+    "tags": [
+      "nodule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-016",
+    "type": "multiple",
+    "enonce": "Parmi les exemples pathologiques de nodules cités dans le cours, on trouve :",
+    "options": [
+      "Le kyste épidermique",
+      "Le lipome",
+      "L'érythème noueux",
+      "Les nodules rhumatoïdes",
+      "Les éphélides"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Kyste épidermique, lipome, érythème noueux et nodules rhumatoïdes sont des exemples de nodules. Les éphélides sont des macules pigmentaires.",
+    "source": {
+      "page": 9,
+      "extrait": "Kyste épidermique, lipome, érythème noueux, nodules rhumatoïdes"
+    },
+    "difficulte": 2,
+    "tags": [
+      "nodule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-017",
+    "type": "multiple",
+    "enonce": "Devant un nodule, l'examen doit préciser :",
+    "options": [
+      "La mobilité",
+      "La sensibilité",
+      "L'adhérence aux plans profonds",
+      "Uniquement la couleur",
+      "Uniquement la température"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Il faut préciser mobilité, sensibilité et adhérence aux plans profonds. La consistance, ferme ou molle selon la nature, fait aussi partie des caractéristiques cliniques.",
+    "source": {
+      "page": 9,
+      "extrait": "L'examen doit préciser la mobilité, la sensibilité et l'adhérence aux plans profonds."
+    },
+    "difficulte": 2,
+    "tags": [
+      "nodule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-018",
+    "type": "multiple",
+    "enonce": "La vésicule :",
+    "options": [
+      "Est une petite élévation circonscrite de l'épiderme",
+      "Contient un liquide clair (sérosité)",
+      "A un diamètre inférieur à 1 cm",
+      "Possède une paroi fine et translucide",
+      "Peut laisser une érosion après rupture"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Les cinq propositions décrivent la vésicule telle qu'elle est définie dans le cours.",
+    "source": {
+      "page": 10,
+      "extrait": "remplie d'un liquide clair (sérosité), de diamètre inférieur à 1 centimètre"
+    },
+    "difficulte": 1,
+    "tags": [
+      "vésicule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-019",
+    "type": "unique",
+    "enonce": "Des vésicules regroupées en bouquet évoquent avant tout :",
+    "options": [
+      "Une infection herpétique",
+      "Un psoriasis",
+      "Un lipome",
+      "Un vitiligo",
+      "Un mélasma"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le regroupement des vésicules en bouquet est évocateur d'une infection herpétique.",
+    "source": {
+      "page": 10,
+      "extrait": "Le regroupement en bouquet est évocateur d'une infection herpétique."
+    },
+    "difficulte": 1,
+    "tags": [
+      "vésicule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-020",
+    "type": "multiple",
+    "enonce": "Parmi les pathologies vésiculeuses citées dans le cours, on trouve :",
+    "options": [
+      "L'herpès simplex et le zona",
+      "La varicelle",
+      "L'eczéma de contact aigu",
+      "La dyshidrose palmo-plantaire",
+      "La kératose actinique"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La kératose actinique est une lésion kératosique ; les quatre autres sont des pathologies vésiculeuses typiques.",
+    "source": {
+      "page": 10,
+      "extrait": "Herpès simplex et zona, varicelle, eczéma de contact aigu, dyshidrose palmo-"
+    },
+    "difficulte": 2,
+    "tags": [
+      "vésicule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-021",
+    "type": "multiple",
+    "enonce": "Concernant la bulle, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Elle est également appelée phlyctène",
+      "Son diamètre dépasse 1 cm",
+      "Son contenu peut être clair, citrin ou hémorragique",
+      "Elle sépare les couches de l'épiderme ou la jonction dermo-épidermique",
+      "Elle contient toujours du pus"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La bulle est une collection liquidienne de plus de 1 cm, au contenu séreux ou parfois hémorragique. Le pus définit la pustule.",
+    "source": {
+      "page": 11,
+      "extrait": "également appelée phlyctène"
+    },
+    "difficulte": 1,
+    "tags": [
+      "bulle"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-022",
+    "type": "unique",
+    "enonce": "Dans le pemphigus, les bulles sont :",
+    "options": [
+      "Flasques et intra-épidermiques",
+      "Tendues et sous-épidermiques",
+      "Flasques et hypodermiques",
+      "Tendues et intra-épidermiques",
+      "Purulentes et folliculaires"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le pemphigus donne des bulles flasques intra-épidermiques, alors que la pemphigoïde bulleuse donne des bulles tendues sous-épidermiques.",
+    "source": {
+      "page": 11,
+      "extrait": "Pemphigus (bulles flasques intra-"
+    },
+    "difficulte": 2,
+    "tags": [
+      "bulle"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-023",
+    "type": "multiple",
+    "enonce": "Concernant les dermatoses bulleuses, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "La pemphigoïde bulleuse donne des bulles tendues sous-épidermiques",
+      "La paroi de la bulle est tendue ou flasque selon le niveau de clivage",
+      "Les brûlures du 2e degré peuvent être bulleuses",
+      "Le pemphigus donne des bulles tendues sous-épidermiques",
+      "L'épidermolyse bulleuse fait partie des principales dermatoses bulleuses"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explication": "Le pemphigus est caractérisé par des bulles flasques intra-épidermiques ; les bulles tendues sous-épidermiques sont celles de la pemphigoïde bulleuse.",
+    "source": {
+      "page": 11,
+      "extrait": "pemphigoïde bulleuse"
+    },
+    "difficulte": 3,
+    "tags": [
+      "bulle"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-024",
+    "type": "multiple",
+    "enonce": "Le pus d'une pustule est composé :",
+    "options": [
+      "De polynucléaires neutrophiles altérés",
+      "De débris cellulaires",
+      "Parfois de germes",
+      "Uniquement de sérosité claire",
+      "De lames cornées détachées"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le pus est un liquide trouble, jaunâtre ou verdâtre, fait de neutrophiles altérés, de débris cellulaires et parfois de germes.",
+    "source": {
+      "page": 12,
+      "extrait": "composé de polynucléaires neutrophiles altérés"
+    },
+    "difficulte": 2,
+    "tags": [
+      "pustule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-025",
+    "type": "multiple",
+    "enonce": "Concernant la pustule, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Son contenu est opaque et jaunâtre",
+      "Elle peut être folliculaire ou non folliculaire",
+      "Elle est toujours entourée d'un halo inflammatoire",
+      "Elle évolue vers la rupture avec formation de croûtes",
+      "Elle mesure de quelques millimètres à 1 cm"
+    ],
+    "correctes": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explication": "Le halo inflammatoire est inconstant : la pustule peut être entourée ou non d'un halo.",
+    "source": {
+      "page": 12,
+      "extrait": "Peut être folliculaire ou non folliculaire"
+    },
+    "difficulte": 2,
+    "tags": [
+      "pustule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-026",
+    "type": "multiple",
+    "enonce": "Parmi les étiologies fréquentes de pustules citées dans le cours, on trouve :",
+    "options": [
+      "L'acné",
+      "La folliculite bactérienne",
+      "L'impétigo",
+      "La candidose",
+      "Le vitiligo"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Acné, folliculite, impétigo, pustulose, candidose et psoriasis pustuleux sont cités. Le vitiligo est une macule achromique.",
+    "source": {
+      "page": 12,
+      "extrait": "Acné, folliculite bactérienne, impétigo, pustulose, candidose, psoriasis"
+    },
+    "difficulte": 2,
+    "tags": [
+      "pustule"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-027",
+    "type": "multiple",
+    "enonce": "La plaque :",
+    "options": [
+      "Est une lésion surélevée étendue en surface",
+      "A un diamètre généralement supérieur à 1 cm",
+      "Résulte souvent de la confluence de plusieurs papules",
+      "Peut résulter d'une infiltration dermique diffuse",
+      "Est une perte de substance"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La plaque est une lésion surélevée, plane et étendue ; ce n'est pas une perte de substance.",
+    "source": {
+      "page": 13,
+      "extrait": "avec un diamètre généralement supérieur à 1 centimètre"
+    },
+    "difficulte": 1,
+    "tags": [
+      "plaque"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-028",
+    "type": "multiple",
+    "enonce": "Parmi les affections suivantes, lesquelles sont citées comme donnant des plaques à surface infiltrée ?",
+    "options": [
+      "Les lymphomes cutanés",
+      "La sarcoïdose",
+      "Le granulome annulaire",
+      "La morphée (sclérodermie localisée)",
+      "Le psoriasis en plaques"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La surface infiltrée est citée pour les lymphomes cutanés, la sarcoïdose, le granulome annulaire et la morphée. Le psoriasis en plaques est classé parmi les surfaces squameuses.",
+    "source": {
+      "page": 13,
+      "extrait": "Lymphomes cutanés, sarcoïdose, granulome annulaire, morphée"
+    },
+    "difficulte": 3,
+    "tags": [
+      "plaque"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-029",
+    "type": "multiple",
+    "enonce": "Parmi les plaques à surface squameuse, le cours cite :",
+    "options": [
+      "Le psoriasis en plaques",
+      "L'eczéma chronique",
+      "Le pityriasis rosé de Gibert",
+      "Les dermatophyties",
+      "L'urticaire géante"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Psoriasis, eczéma chronique, pityriasis rosé de Gibert et dermatophyties donnent des plaques squameuses ; l'urticaire géante est citée parmi les plaques à surface lisse.",
+    "source": {
+      "page": 13,
+      "extrait": "Psoriasis en plaques (squames"
+    },
+    "difficulte": 2,
+    "tags": [
+      "plaque"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-030",
+    "type": "unique",
+    "enonce": "La squame correspond à :",
+    "options": [
+      "Une accumulation anormale de couches cornées qui se détachent en lamelles",
+      "Une perte de substance atteignant le derme",
+      "Une collection purulente",
+      "Un amincissement de la peau",
+      "Une extravasation sanguine"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La squame est une accumulation de couches cornées détachées en lamelles ; elle témoigne d'un trouble de la kératinisation ou d'une inflammation.",
+    "source": {
+      "page": 14,
+      "extrait": "accumulation anormale de couches cornées de l'épiderme qui se détachent sous forme de lamelles visibles"
+    },
+    "difficulte": 1,
+    "tags": [
+      "squame"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-031",
+    "type": "multiple",
+    "enonce": "Les squames fines sont citées dans :",
+    "options": [
+      "Le pityriasis versicolor",
+      "La dermite séborrhéique",
+      "Le psoriasis",
+      "L'ichtyose",
+      "L'impétigo"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Les squames fines concernent le pityriasis versicolor et la dermite séborrhéique ; psoriasis et ichtyose donnent des squames épaisses, l'impétigo des squames-croûtes.",
+    "source": {
+      "page": 14,
+      "extrait": "Squames fines : pityriasis versicolor, dermite séborrhéique"
+    },
+    "difficulte": 2,
+    "tags": [
+      "squame"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-032",
+    "type": "multiple",
+    "enonce": "Concernant les types de squames, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Le psoriasis et l'ichtyose donnent des squames épaisses",
+      "Les squames nacrées sont caractéristiques du psoriasis",
+      "Les squames farineuses se voient dans le pityriasis et l'eczéma",
+      "Les squames-croûtes se voient dans l'impétigo et l'eczéma surinfecté",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Les quatre associations sont exactement celles du cours.",
+    "source": {
+      "page": 14,
+      "extrait": "Squames épaisses : psoriasis, ichtyose"
+    },
+    "difficulte": 2,
+    "tags": [
+      "squame"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-033",
+    "type": "multiple",
+    "enonce": "L'érosion :",
+    "options": [
+      "Est une perte de substance limitée à l'épiderme",
+      "Ne dépasse pas la membrane basale",
+      "Est rouge, humide et suintante",
+      "Cicatrise sans laisser de cicatrice définitive",
+      "Est souvent douloureuse"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "L'érosion est une perte épidermique superficielle, suintante, souvent douloureuse, qui cicatrise sans séquelle.",
+    "source": {
+      "page": 15,
+      "extrait": "perte de substance limitée à l'épiderme, ne dépassant pas la membrane basale"
+    },
+    "difficulte": 1,
+    "tags": [
+      "érosion"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-034",
+    "type": "multiple",
+    "enonce": "Parmi les causes d'érosion citées dans le cours, on trouve :",
+    "options": [
+      "La rupture de vésicules ou de bulles",
+      "Le traumatisme superficiel",
+      "L'intertrigo",
+      "Le grattage",
+      "Le lipome"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Les érosions suivent la rupture de vésicules ou bulles, un traumatisme superficiel, un eczéma surinfecté, un intertrigo ou le grattage.",
+    "source": {
+      "page": 15,
+      "extrait": "Rupture de vésicules ou bulles (herpès,"
+    },
+    "difficulte": 2,
+    "tags": [
+      "érosion"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-035",
+    "type": "multiple",
+    "enonce": "Contrairement à l'érosion, l'ulcération :",
+    "options": [
+      "Dépasse l'épiderme et atteint le derme",
+      "Peut atteindre l'hypoderme et les structures sous-jacentes",
+      "Laisse une cicatrice définitive",
+      "Cicatrise sans aucune séquelle",
+      "Cicatrise rapidement"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'ulcération est une perte de substance profonde, à cicatrisation lente avec séquelle cicatricielle.",
+    "source": {
+      "page": 16,
+      "extrait": "dépassant l'épiderme et atteignant le derme, voire l'hypoderme et les structures sous-jacentes"
+    },
+    "difficulte": 1,
+    "tags": [
+      "ulcération"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-036",
+    "type": "multiple",
+    "enonce": "Concernant la classification étiologique des ulcérations, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Les ulcères vasculaires sont veineux, artériels ou mixtes",
+      "La tuberculose et les mycobactéries atypiques donnent des ulcères infectieux",
+      "Les escarres par décubitus sont des ulcères de pression",
+      "Les carcinomes et lymphomes cutanés donnent des ulcères tumoraux",
+      "Les escarres sont des ulcères tumoraux"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Le cours distingue les ulcères vasculaires, infectieux, de pression (escarres) et tumoraux.",
+    "source": {
+      "page": 16,
+      "extrait": "Veineux, artériels, mixtes"
+    },
+    "difficulte": 2,
+    "tags": [
+      "ulcération"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-037",
+    "type": "multiple",
+    "enonce": "Caractéristiques sémiologiques de l'ulcération :",
+    "options": [
+      "Les bords sont nets ou décollés selon l'étiologie",
+      "Le fond peut être propre, fibrineux ou nécrotique",
+      "La cicatrisation est lente",
+      "Elle peut être douloureuse ou indolore",
+      "Elle est toujours douloureuse"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La douleur est inconstante : l'ulcération peut être douloureuse ou indolore.",
+    "source": {
+      "page": 16,
+      "extrait": "Fond variable : propre, fibrineux, nécrotique"
+    },
+    "difficulte": 2,
+    "tags": [
+      "ulcération"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-038",
+    "type": "multiple",
+    "enonce": "Dans l'atrophie cutanée, la peau devient :",
+    "options": [
+      "Fine",
+      "Fragile",
+      "Translucide",
+      "Épaisse et rugueuse",
+      "Purulente"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'atrophie est une diminution localisée de l'épaisseur de la peau. L'épaississement rugueux caractérise les lésions kératosiques.",
+    "source": {
+      "page": 17,
+      "extrait": "diminution localisée de l'épaisseur de la peau, qui devient fine, fragile et translucide"
+    },
+    "difficulte": 1,
+    "tags": [
+      "atrophie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-039",
+    "type": "multiple",
+    "enonce": "L'atrophie dermique se manifeste par :",
+    "options": [
+      "Une perte d'élasticité",
+      "Une visibilité vasculaire accrue",
+      "Un aspect parchemin traduisant une atteinte isolée du derme",
+      "Des bouchons folliculaires",
+      "Des squames nacrées"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "L'atrophie dermique associe perte d'élasticité et visibilité vasculaire accrue. La peau fine d'aspect parchemin correspond à l'atrophie épidermique.",
+    "source": {
+      "page": 17,
+      "extrait": "Atrophie dermique : perte"
+    },
+    "difficulte": 3,
+    "tags": [
+      "atrophie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-040",
+    "type": "multiple",
+    "enonce": "Parmi les causes d'atrophie cutanée citées dans le cours, on trouve :",
+    "options": [
+      "Le vieillissement cutané",
+      "La corticothérapie prolongée locale ou générale",
+      "Le lichen scléro-atrophique",
+      "Les connectivites (lupus, sclérodermie)",
+      "Les vergetures"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Toutes ces causes sont citées ; le cours précise que l'atrophie est généralement irréversible.",
+    "source": {
+      "page": 17,
+      "extrait": "Vieillissement cutané, corticothérapie"
+    },
+    "difficulte": 2,
+    "tags": [
+      "atrophie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-041",
+    "type": "multiple",
+    "enonce": "Les lésions kératosiques :",
+    "options": [
+      "Correspondent à un épaississement anormal de la couche cornée",
+      "Témoignent d'une prolifération excessive de kératinocytes",
+      "Donnent un aspect rugueux, verruqueux ou squameux",
+      "Sont une perte de substance dermique",
+      "Sont des collections liquidiennes"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les lésions kératosiques sont une hyperkératose anormale ; ce ne sont ni des pertes de substance ni des collections.",
+    "source": {
+      "page": 18,
+      "extrait": "épaississement anormal de la couche cornée de l'épiderme"
+    },
+    "difficulte": 1,
+    "tags": [
+      "kératose"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-042",
+    "type": "multiple",
+    "enonce": "Concernant les formes cliniques de kératose, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "La kératose verruqueuse a un relief irrégulier et une surface rugueuse",
+      "La kératose squameuse comporte des squames épaisses adhérentes",
+      "L'hyperkératose est un épaississement massif de la couche cornée",
+      "La kératose folliculaire comporte des bouchons kératosiques des follicules",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Les quatre formes sont définies exactement ainsi dans le cours.",
+    "source": {
+      "page": 18,
+      "extrait": "Kératose folliculaire : bouchons kératosiques des follicules"
+    },
+    "difficulte": 2,
+    "tags": [
+      "kératose"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-043",
+    "type": "multiple",
+    "enonce": "Parmi les associations suivantes entre lésion primaire et définition, lesquelles sont exactes ?",
+    "options": [
+      "Macule : lésion plane, sans relief",
+      "Papule : petite élévation solide de moins de 1 cm",
+      "Nodule : masse profonde de plus de 1 cm",
+      "Vésicule : collection de pus",
+      "Bulle : collection liquidienne de moins de 1 cm"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La vésicule contient un liquide clair et mesure moins de 1 cm, la pustule contient du pus et la bulle dépasse 1 cm.",
+    "source": {
+      "page": 19,
+      "extrait": "Masse profonde et volumineuse,"
+    },
+    "difficulte": 2,
+    "tags": [
+      "récapitulatif"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-044",
+    "type": "multiple",
+    "enonce": "Quelles lésions élémentaires ont un contenu liquidien (y compris purulent) ?",
+    "options": [
+      "La vésicule",
+      "La bulle",
+      "La pustule",
+      "La papule",
+      "Le nodule"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Vésicule, bulle (liquide clair) et pustule (pus) sont des collections ; papule et nodule sont des lésions solides.",
+    "source": {
+      "page": 19,
+      "extrait": "Grande collection liquidienne, plus"
+    },
+    "difficulte": 1,
+    "tags": [
+      "récapitulatif"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-045",
+    "type": "multiple",
+    "enonce": "Parmi les termes suivants, lesquels décrivent la forme générale d'une lésion ?",
+    "options": [
+      "Annulaire",
+      "Arciforme",
+      "Serpigineuse",
+      "Géographique",
+      "Crénelée"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Annulaire, arciforme, serpigineuse et géographique sont des formes générales. « Crénelé » décrit les contours.",
+    "source": {
+      "page": 20,
+      "extrait": "Ronde, ovalaire, polygonale, linéaire, arciforme, annulaire,"
+    },
+    "difficulte": 2,
+    "tags": [
+      "morphologie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-046",
+    "type": "multiple",
+    "enonce": "Parmi les qualificatifs suivants, lesquels s'appliquent aux contours d'une lésion ?",
+    "options": [
+      "Festonnés",
+      "Polycycliques",
+      "Crénelés",
+      "Émiettés",
+      "Mates"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Festonnés, polycycliques, crénelés et émiettés décrivent les contours. « Mate » décrit la surface.",
+    "source": {
+      "page": 20,
+      "extrait": "Nets ou flous, réguliers ou irréguliers, festonnés, polycycliques,"
+    },
+    "difficulte": 2,
+    "tags": [
+      "morphologie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-047",
+    "type": "multiple",
+    "enonce": "L'analyse morphologique d'une lésion comporte l'étude :",
+    "options": [
+      "De la forme générale",
+      "Des contours",
+      "De la taille",
+      "De la surface",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le cours décrit quatre critères : forme générale, contours, taille (en mm ou cm, évolution, confluence) et surface.",
+    "source": {
+      "page": 20,
+      "extrait": "Lisse, rugueuse, squameuse, croûteuse, kératosique, érosive,"
+    },
+    "difficulte": 2,
+    "tags": [
+      "morphologie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-048",
+    "type": "multiple",
+    "enonce": "Concernant la disposition des lésions, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "La disposition en bouquet est illustrée par l'herpès",
+      "La disposition linéaire se voit dans le contact et le zona",
+      "La disposition annulaire correspond à un cercle ou un arc de cercle",
+      "La disposition serpigineuse correspond à un tracé sinueux et rampant",
+      "La disposition isolée désigne une répartition généralisée"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La disposition isolée désigne une lésion unique et solitaire ; la répartition généralisée est la disposition diffuse.",
+    "source": {
+      "page": 21,
+      "extrait": "En bouquet (herpès), en placard"
+    },
+    "difficulte": 1,
+    "tags": [
+      "disposition"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-049",
+    "type": "multiple",
+    "enonce": "Des lésions symétriques sont évocatrices :",
+    "options": [
+      "De causes endogènes",
+      "De dermatoses inflammatoires comme le psoriasis ou l'eczéma atopique",
+      "De maladies systémiques",
+      "De toxidermies et réactions médicamenteuses",
+      "D'un traumatisme local"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La symétrie oriente vers une cause endogène ; le traumatisme est cité parmi les causes d'atteintes asymétriques.",
+    "source": {
+      "page": 22,
+      "extrait": "Évocatrices de causes endogènes"
+    },
+    "difficulte": 2,
+    "tags": [
+      "symétrie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-050",
+    "type": "multiple",
+    "enonce": "Les atteintes asymétriques sont plutôt en faveur :",
+    "options": [
+      "D'infections comme l'herpès ou le zona",
+      "De dermatoses de contact",
+      "De traumatismes",
+      "De tumeurs cutanées",
+      "De dermatoses constitutionnelles"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Les dermatoses constitutionnelles sont particulièrement caractérisées par la symétrie bilatérale.",
+    "source": {
+      "page": 22,
+      "extrait": "Plutôt en faveur de causes exogènes"
+    },
+    "difficulte": 2,
+    "tags": [
+      "symétrie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-051",
+    "type": "multiple",
+    "enonce": "Concernant les couleurs des lésions, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Le rouge érythémateux s'efface à la vitropression",
+      "Le violacé purpurique s'efface à la vitropression",
+      "Le brun traduit une augmentation de la mélanine",
+      "Le blanc traduit une diminution ou une absence de pigmentation",
+      "Le jaune traduit un dépôt de lipides ou de carotène"
+    ],
+    "correctes": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "explication": "Le purpura résulte d'une extravasation sanguine et ne s'efface pas à la vitropression.",
+    "source": {
+      "page": 23,
+      "extrait": "Vasodilatation capillaire, inflammation. S'efface à la vitropression."
+    },
+    "difficulte": 1,
+    "tags": [
+      "couleur"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-052",
+    "type": "multiple",
+    "enonce": "Une lésion jaune peut correspondre à :",
+    "options": [
+      "Un xanthome",
+      "Un xanthélasma",
+      "Une caroténodermie",
+      "Un vitiligo",
+      "Une pétéchie"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Xanthomes, xanthélasma et caroténodermie sont les exemples de lésions jaunes. Le vitiligo est blanc et la pétéchie violacée.",
+    "source": {
+      "page": 23,
+      "extrait": "Dépôts de lipides ou carotène. Exemples : xanthomes, xanthélasma,"
+    },
+    "difficulte": 2,
+    "tags": [
+      "couleur"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-053",
+    "type": "multiple",
+    "enonce": "La couleur noire d'une lésion :",
+    "options": [
+      "Peut traduire une mélanine concentrée",
+      "Peut traduire une nécrose",
+      "Peut se voir dans le mélanome",
+      "Peut se voir dans la kératose séborrhéique",
+      "Est l'exemple type du xanthélasma"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Le noir correspond à une mélanine concentrée ou à une nécrose ; le xanthélasma est jaune.",
+    "source": {
+      "page": 23,
+      "extrait": "Mélanine concentrée ou nécrose."
+    },
+    "difficulte": 2,
+    "tags": [
+      "couleur"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-054",
+    "type": "multiple",
+    "enonce": "La vitropression (diascopie) :",
+    "options": [
+      "Consiste à appuyer une lame de verre transparente sur la lésion",
+      "Chasse le sang pour observer la réaction à la pression",
+      "Permet de différencier les lésions érythémateuses des lésions purpuriques",
+      "Nécessite un prélèvement de peau",
+      "Consiste à gratter méthodiquement la lésion"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La vitropression est une manœuvre simple et non invasive à la lame de verre. Le grattage méthodique correspond au signe de la bougie.",
+    "source": {
+      "page": 24,
+      "extrait": "consiste à appuyer une lame de verre transparente sur une lésion cutanée pour en chasser le sang"
+    },
+    "difficulte": 1,
+    "tags": [
+      "vitropression"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-055",
+    "type": "unique",
+    "enonce": "À la vitropression, un aspect en « gelée de pomme » évoque :",
+    "options": [
+      "Un lupus ou une sarcoïdose (granulomes)",
+      "Un purpura par extravasation",
+      "Un angiome plan",
+      "Un psoriasis",
+      "Une mastocytose"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "L'aspect en gelée de pomme traduit des granulomes et évoque un lupus ou une sarcoïdose.",
+    "source": {
+      "page": 24,
+      "extrait": "Aspect en gelée de pomme : évocateur de lupus ou sarcoïdose (granulomes)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "vitropression"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-056",
+    "type": "multiple",
+    "enonce": "Concernant l'interprétation de la vitropression, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Un effacement complet traduit une lésion vasculaire par vasodilatation",
+      "L'angiome plan s'efface à la vitropression",
+      "L'absence d'effacement peut traduire une lésion purpurique",
+      "L'absence d'effacement peut traduire une lésion pigmentaire",
+      "Un purpura s'efface complètement"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Le purpura, dû à une extravasation sanguine, ne s'efface pas.",
+    "source": {
+      "page": 24,
+      "extrait": "Effacement complet : lésion vasculaire par vasodilatation"
+    },
+    "difficulte": 2,
+    "tags": [
+      "vitropression"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-057",
+    "type": "multiple",
+    "enonce": "Les zones photo-exposées comprennent :",
+    "options": [
+      "Le visage",
+      "Le décolleté",
+      "Le dos des mains",
+      "Les avant-bras",
+      "Le sacrum"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Visage, décolleté, dos des mains et avant-bras sont photo-exposés ; le sacrum est une zone de pression.",
+    "source": {
+      "page": 25,
+      "extrait": "Visage, décolleté, dos des mains, avant-bras."
+    },
+    "difficulte": 1,
+    "tags": [
+      "topographie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-058",
+    "type": "multiple",
+    "enonce": "Parmi les dermatoses suivantes, lesquelles sont citées pour les zones de plis ?",
+    "options": [
+      "Les intertrigos",
+      "Le psoriasis inversé",
+      "Les candidoses",
+      "La dermatite séborrhéique",
+      "Les lucites"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Les lucites siègent sur les zones photo-exposées.",
+    "source": {
+      "page": 25,
+      "extrait": "Intertrigos, psoriasis inversé, candidoses,"
+    },
+    "difficulte": 2,
+    "tags": [
+      "topographie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-059",
+    "type": "multiple",
+    "enonce": "Concernant les localisations préférentielles, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Les zones de pression comprennent les coudes, les genoux et le sacrum",
+      "Les zones séborrhéiques comprennent le cuir chevelu, le visage et le haut du dos",
+      "La rosacée est citée parmi les dermatoses des zones séborrhéiques",
+      "La syphilis secondaire est citée pour les paumes et les plantes",
+      "Les escarres sont citées parmi les dermatoses des zones photo-exposées"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Les escarres sont citées pour les zones de pression, pas pour les zones photo-exposées.",
+    "source": {
+      "page": 25,
+      "extrait": "Coudes, genoux, sacrum."
+    },
+    "difficulte": 2,
+    "tags": [
+      "topographie"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-060",
+    "type": "unique",
+    "enonce": "L'érythème en vespertilio du visage est évocateur :",
+    "options": [
+      "D'un lupus érythémateux",
+      "D'un psoriasis",
+      "D'un zona",
+      "D'un pityriasis rosé de Gibert",
+      "D'une teigne"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours associe l'érythème en vespertilio au lupus érythémateux.",
+    "source": {
+      "page": 26,
+      "extrait": "lupus érythémateux (érythème en vespertilio)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "localisations"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-061",
+    "type": "multiple",
+    "enonce": "Parmi les atteintes unguéales citées dans le cours, on trouve :",
+    "options": [
+      "Le psoriasis unguéal",
+      "Le lichen plan",
+      "Les onychomycoses",
+      "Le mélanome sous-unguéal",
+      "La rosacée"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La rosacée est une localisation du visage et non une atteinte des ongles.",
+    "source": {
+      "page": 26,
+      "extrait": "mélanome sous-unguéal, ongles en verre de montre (hypoxie)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "localisations"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-062",
+    "type": "multiple",
+    "enonce": "Parmi les affections suivantes, lesquelles sont citées au niveau des muqueuses ?",
+    "options": [
+      "Le pemphigus",
+      "Les aphtes",
+      "La leucoplasie",
+      "Le syndrome de Behçet",
+      "Le lichen plan"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Toutes ces affections figurent dans les localisations muqueuses, avec la candidose, le carcinome épidermoïde et l'herpès.",
+    "source": {
+      "page": 26,
+      "extrait": "leucoplasie, carcinome épidermoïde, herpès, syndrome de Behçet"
+    },
+    "difficulte": 2,
+    "tags": [
+      "localisations"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-063",
+    "type": "multiple",
+    "enonce": "Au niveau du tronc, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Le pityriasis rosé de Gibert est associé à l'aspect en « arbrisseaux de Noël »",
+      "Le zona a une distribution dermatomale",
+      "L'eczéma nummulaire peut y siéger",
+      "Le psoriasis peut y siéger",
+      "Le zona est associé à l'aspect en « arbrisseaux de Noël »"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "L'aspect en arbrisseaux de Noël concerne le pityriasis rosé de Gibert ; le zona est dermatomal.",
+    "source": {
+      "page": 26,
+      "extrait": "Pityriasis rosé de Gibert (arbrisseaux de Noël), zona (dermatomal)"
+    },
+    "difficulte": 3,
+    "tags": [
+      "localisations"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-064",
+    "type": "multiple",
+    "enonce": "Parmi les affections suivantes, lesquelles sont citées comme d'apparition brutale (minutes à heures) ?",
+    "options": [
+      "L'urticaire",
+      "L'angiœdème",
+      "Les réactions allergiques",
+      "L'érythème polymorphe",
+      "Le psoriasis"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Le psoriasis est une dermatose chronique d'installation progressive.",
+    "source": {
+      "page": 27,
+      "extrait": "Minutes à heures : urticaire, angiœdème, réactions"
+    },
+    "difficulte": 2,
+    "tags": [
+      "évolution"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-065",
+    "type": "multiple",
+    "enonce": "Les affections à apparition rapide, en quelques jours, comprennent :",
+    "options": [
+      "L'érysipèle",
+      "La cellulite",
+      "Les toxidermies",
+      "Le zona",
+      "Les naevus"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Les naevus relèvent d'une évolution chronique, sur des années.",
+    "source": {
+      "page": 27,
+      "extrait": "Jours : infections aiguës (érysipèle, cellulite), toxidermies, zona"
+    },
+    "difficulte": 2,
+    "tags": [
+      "évolution"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-066",
+    "type": "multiple",
+    "enonce": "Une évolution par poussées est caractéristique :",
+    "options": [
+      "Du psoriasis",
+      "De l'eczéma atopique",
+      "De l'urticaire chronique",
+      "Du lupus érythémateux",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Les quatre affections évoluent par poussées entrecoupées de rémissions ; il faut rechercher les facteurs déclenchants.",
+    "source": {
+      "page": 28,
+      "extrait": "Alternance de phases d'exacerbation et de rémission."
+    },
+    "difficulte": 1,
+    "tags": [
+      "évolution"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-067",
+    "type": "multiple",
+    "enonce": "Parmi les affections à évolution régressive spontanée, on trouve :",
+    "options": [
+      "Le pityriasis rosé de Gibert",
+      "L'érythème polymorphe",
+      "Certaines viroses éruptives",
+      "L'urticaire aiguë",
+      "L'urticaire chronique"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "L'urticaire chronique est citée parmi les évolutions par poussées ; l'urticaire aiguë guérit spontanément.",
+    "source": {
+      "page": 28,
+      "extrait": "pityriasis rosé de Gibert (6-8 semaines)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "évolution"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-068",
+    "type": "multiple",
+    "enonce": "Une évolution cicatricielle, avec séquelles définitives, est citée pour :",
+    "options": [
+      "Les ulcérations profondes",
+      "Le lupus discoïde",
+      "Le zona avec surinfection",
+      "L'urticaire aiguë",
+      "Le pityriasis rosé de Gibert"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Urticaire aiguë et pityriasis rosé de Gibert régressent spontanément ; les trois autres peuvent laisser des cicatrices.",
+    "source": {
+      "page": 28,
+      "extrait": "Laisse des séquelles définitives"
+    },
+    "difficulte": 3,
+    "tags": [
+      "évolution"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-069",
+    "type": "multiple",
+    "enonce": "Parmi les symptômes associés à rechercher à l'interrogatoire, on trouve :",
+    "options": [
+      "Le prurit",
+      "La douleur et les brûlures",
+      "Les paresthésies",
+      "Le saignement et la suppuration",
+      "La fièvre"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Tous ces symptômes sont cités, avec la sensation de chaleur et les autres signes généraux.",
+    "source": {
+      "page": 29,
+      "extrait": "Prurit (démangeaisons), douleur, brûlures, sensation de chaleur,"
+    },
+    "difficulte": 1,
+    "tags": [
+      "interrogatoire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-070",
+    "type": "multiple",
+    "enonce": "Les facteurs déclenchants ou aggravants à rechercher comprennent :",
+    "options": [
+      "L'exposition solaire",
+      "Le contact avec des substances",
+      "Le stress",
+      "La prise médicamenteuse",
+      "Les variations saisonnières"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "S'y ajoutent les infections récentes et l'alimentation : tous les facteurs proposés sont cités.",
+    "source": {
+      "page": 29,
+      "extrait": "Exposition solaire, contact avec des substances, stress,"
+    },
+    "difficulte": 2,
+    "tags": [
+      "interrogatoire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-071",
+    "type": "multiple",
+    "enonce": "Parmi les questions clés et leur objectif, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "« Depuis quand ? » établit la chronologie",
+      "« Prenez-vous de nouveaux médicaments ? » recherche une toxidermie",
+      "« D'autres personnes de votre entourage sont-elles atteintes ? » recherche une contagiosité",
+      "« Avez-vous déjà eu ce type de lésions ? » recherche des récidives",
+      "« Avez-vous eu un contact avec quelque chose de nouveau ? » recherche une contagiosité"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La question sur un contact nouveau vise à identifier des allergènes potentiels ; la contagiosité est recherchée par l'atteinte de l'entourage.",
+    "source": {
+      "page": 30,
+      "extrait": "D'autres personnes de votre entourage sont-elles atteintes"
+    },
+    "difficulte": 2,
+    "tags": [
+      "interrogatoire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-072",
+    "type": "multiple",
+    "enonce": "Les conditions optimales de l'examen dermatologique sont :",
+    "options": [
+      "Un éclairage naturel ou une lumière blanche",
+      "Un patient déshabillé selon les zones à examiner",
+      "Le respect de la pudeur et de l'intimité",
+      "Une lumière tamisée et colorée",
+      "Un examen limité à la zone signalée par le patient"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'examen doit être complet, sous un bon éclairage, en respectant la pudeur du patient.",
+    "source": {
+      "page": 31,
+      "extrait": "Éclairage naturel ou lumière blanche, patient déshabillé selon les zones à examiner"
+    },
+    "difficulte": 1,
+    "tags": [
+      "examen clinique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-073",
+    "type": "multiple",
+    "enonce": "Parmi les manœuvres sémiologiques dermatologiques citées, on trouve :",
+    "options": [
+      "La vitropression",
+      "Le dermographisme",
+      "Le signe de Darier",
+      "Le signe de Nikolsky",
+      "La biopsie cutanée"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La biopsie est un examen complémentaire et non une manœuvre sémiologique.",
+    "source": {
+      "page": 31,
+      "extrait": "Vitropression, dermographisme, signe de Darier, signe de Nikolsky"
+    },
+    "difficulte": 1,
+    "tags": [
+      "examen clinique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-074",
+    "type": "unique",
+    "enonce": "Selon l'ordre recommandé, l'inspection systématique de la peau commence par :",
+    "options": [
+      "Le cuir chevelu et les cheveux",
+      "Les ongles des mains et des pieds",
+      "Les muqueuses",
+      "Les plis",
+      "Les membres inférieurs"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "L'ordre débute par le cuir chevelu et les cheveux, puis le visage et le cou, et se termine par les ongles et les muqueuses.",
+    "source": {
+      "page": 32,
+      "extrait": "1. Cuir chevelu et cheveux"
+    },
+    "difficulte": 2,
+    "tags": [
+      "inspection"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-075",
+    "type": "multiple",
+    "enonce": "Les zones cachées à ne pas négliger lors de l'inspection sont :",
+    "options": [
+      "Les plis",
+      "Les espaces interdigitaux",
+      "Les plantes des pieds",
+      "Le cuir chevelu",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Plis, zones couvertes, espaces interdigitaux, plantes et cuir chevelu sont tous cités.",
+    "source": {
+      "page": 32,
+      "extrait": "plis, zones"
+    },
+    "difficulte": 1,
+    "tags": [
+      "inspection"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-076",
+    "type": "multiple",
+    "enonce": "La palpation d'une lésion apprécie :",
+    "options": [
+      "La consistance (molle, ferme, dure, fluctuante)",
+      "La température",
+      "La mobilité par rapport aux plans profonds",
+      "La sensibilité au toucher",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Consistance, température, mobilité et sensibilité font toutes partie de la palpation douce.",
+    "source": {
+      "page": 33,
+      "extrait": "Consistance (molle, ferme, dure, fluctuante)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "palpation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-077",
+    "type": "multiple",
+    "enonce": "Concernant la recherche de chaleur locale, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Elle se fait par comparaison avec la peau controlatérale",
+      "La chaleur évoque une inflammation active",
+      "La chaleur peut évoquer une infection",
+      "La chaleur peut évoquer un érysipèle ou une cellulite",
+      "La chaleur évoque une achromie"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La chaleur locale, comparée au côté opposé, évoque une inflammation ou une infection, sans lien avec la pigmentation.",
+    "source": {
+      "page": 33,
+      "extrait": "Comparaison avec la peau controlatérale"
+    },
+    "difficulte": 2,
+    "tags": [
+      "palpation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-078",
+    "type": "multiple",
+    "enonce": "Le signe de Nikolsky :",
+    "options": [
+      "Est un décollement cutané au frottement doux sur peau saine périlésionnelle",
+      "Est positif dans le pemphigus",
+      "Est positif dans le syndrome de Stevens-Johnson",
+      "Est positif dans la nécrolyse épidermique toxique",
+      "Est un signe de gravité"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Les cinq propositions correspondent à la description du signe de Nikolsky.",
+    "source": {
+      "page": 34,
+      "extrait": "Décollement cutané au frottement doux sur peau saine périlésionnelle."
+    },
+    "difficulte": 2,
+    "tags": [
+      "manœuvres"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-079",
+    "type": "multiple",
+    "enonce": "Le dermographisme :",
+    "options": [
+      "Est l'apparition d'un érythème ou d'une urticaire après frottement cutané ferme",
+      "Est positif dans l'urticaire physique",
+      "Est un test simple de réactivité cutanée",
+      "Révèle des squames nacrées successives",
+      "Consiste en un décollement de la peau saine"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les squames nacrées relèvent du signe de la bougie et le décollement cutané du signe de Nikolsky.",
+    "source": {
+      "page": 34,
+      "extrait": "Apparition d'un érythème ou urticaire après frottement cutané ferme."
+    },
+    "difficulte": 2,
+    "tags": [
+      "manœuvres"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-080",
+    "type": "unique",
+    "enonce": "Au grattage méthodique d'une plaque psoriasique, on observe successivement :",
+    "options": [
+      "Des squames nacrées successives, une pellicule brillante puis une rosée sanglante",
+      "Une rosée sanglante, des squames nacrées puis une pellicule brillante",
+      "Une urticaire localisée puis un décollement cutané",
+      "Une pellicule brillante puis un aspect en gelée de pomme",
+      "Un érythème puis des bulles"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La séquence est : squames nacrées successives, dernière pellicule brillante, puis rosée sanglante (signe d'Auspitz).",
+    "source": {
+      "page": 34,
+      "extrait": "puis une dernière pellicule brillante, puis rosée sanglante (signe d'Auspitz)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "manœuvres"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-081",
+    "type": "multiple",
+    "enonce": "Le signe de Darier est positif dans :",
+    "options": [
+      "La mastocytose cutanée",
+      "L'urticaire pigmentaire",
+      "Le psoriasis",
+      "Le pemphigus",
+      "La nécrolyse épidermique toxique"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le frottement d'une lésion de mastocytose entraîne une urticaire localisée. Le psoriasis relève du signe de la bougie ; pemphigus et nécrolyse du signe de Nikolsky.",
+    "source": {
+      "page": 34,
+      "extrait": "Frottement d'une lésion de mastocytose"
+    },
+    "difficulte": 2,
+    "tags": [
+      "manœuvres"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-082",
+    "type": "multiple",
+    "enonce": "Parmi les anomalies unguéales suivantes, cochez les associations exactes :",
+    "options": [
+      "Dépressions punctiformes : psoriasis",
+      "Onycholyse : psoriasis, mycoses",
+      "Hyperkératose sous-unguéale : psoriasis, mycoses",
+      "Ongles en verre de montre : hypoxie chronique",
+      "Leuconychie : mélanome à éliminer"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La leuconychie désigne des taches blanches ; c'est la tache noire longitudinale qui impose d'éliminer un mélanome.",
+    "source": {
+      "page": 35,
+      "extrait": "Dépressions punctiformes : psoriasis"
+    },
+    "difficulte": 2,
+    "tags": [
+      "ongles"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-083",
+    "type": "unique",
+    "enonce": "Devant une tache noire longitudinale d'un ongle, il faut éliminer :",
+    "options": [
+      "Un mélanome",
+      "Un psoriasis",
+      "Une mycose",
+      "Une hypoxie chronique",
+      "Un vitiligo"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Une tache noire longitudinale impose d'éliminer un mélanome.",
+    "source": {
+      "page": 35,
+      "extrait": "Tache noire longitudinale : mélanome à éliminer"
+    },
+    "difficulte": 1,
+    "tags": [
+      "ongles"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-084",
+    "type": "multiple",
+    "enonce": "L'examen des cheveux et du cuir chevelu comporte :",
+    "options": [
+      "La recherche de squames, d'érythème et de pustules",
+      "La recherche de zones d'alopécie",
+      "L'examen de la texture et de la densité capillaires",
+      "Un test de traction pour évaluer la solidité des cheveux",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Toutes ces étapes sont citées dans l'examen du cuir chevelu.",
+    "source": {
+      "page": 35,
+      "extrait": "Test de traction pour"
+    },
+    "difficulte": 2,
+    "tags": [
+      "cuir chevelu"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-085",
+    "type": "multiple",
+    "enonce": "Une atteinte de la muqueuse conjonctivale est citée dans :",
+    "options": [
+      "Le syndrome de Stevens-Johnson",
+      "La pemphigoïde",
+      "La maladie de Behçet",
+      "Le lipome",
+      "La kératose actinique"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'atteinte conjonctivale (rougeur, sécrétions, ulcérations) se voit dans le syndrome de Stevens-Johnson, la pemphigoïde et le Behçet.",
+    "source": {
+      "page": 36,
+      "extrait": "Rougeur, sécrétions, ulcérations."
+    },
+    "difficulte": 3,
+    "tags": [
+      "muqueuses"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-086",
+    "type": "multiple",
+    "enonce": "Concernant l'examen des muqueuses, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Il complète l'examen cutané",
+      "Les manifestations muqueuses peuvent orienter le diagnostic",
+      "Les manifestations muqueuses peuvent témoigner de la sévérité de l'atteinte",
+      "L'examen de la muqueuse génitale se fait si cliniquement indiqué",
+      "La muqueuse buccale comprend les lèvres, la langue, les joues, le palais et les gencives"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Toutes les propositions reprennent la description de l'examen muqueux.",
+    "source": {
+      "page": 36,
+      "extrait": "L'examen muqueux complète l'examen cutané."
+    },
+    "difficulte": 2,
+    "tags": [
+      "muqueuses"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-087",
+    "type": "multiple",
+    "enonce": "La description structurée d'une lésion cutanée doit préciser :",
+    "options": [
+      "Le type élémentaire",
+      "La taille et la forme",
+      "La couleur et son effacement ou non à la vitropression",
+      "La surface et les contours",
+      "La disposition et la localisation"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Le compte rendu comporte six rubriques : type élémentaire, taille et forme, couleur, surface et contours, disposition, localisation.",
+    "source": {
+      "page": 37,
+      "extrait": "Type élémentaire"
+    },
+    "difficulte": 2,
+    "tags": [
+      "description"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-088",
+    "type": "unique",
+    "enonce": "Un patient présente des plaques érythémato-squameuses bien limitées, à squames nacrées épaisses, symétriques sur les coudes, les genoux et la région lombosacrée, avec ongles piquetés. Ce tableau évoque :",
+    "options": [
+      "Un psoriasis vulgaire en plaques",
+      "Un pemphigus",
+      "Une pemphigoïde bulleuse",
+      "Un vitiligo",
+      "Une mastocytose cutanée"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "C'est l'exemple de description complète du cours : psoriasis vulgaire en plaques avec atteinte unguéale.",
+    "source": {
+      "page": 38,
+      "extrait": "faces d'extension des coudes et des genoux, ainsi que sur la région lombosacrée"
+    },
+    "difficulte": 2,
+    "tags": [
+      "description"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-089",
+    "type": "multiple",
+    "enonce": "La biopsie cutanée est indispensable en cas de :",
+    "options": [
+      "Suspicion de tumeur maligne",
+      "Dermatose bulleuse auto-immune",
+      "Vascularite",
+      "Lymphome cutané",
+      "Dermatose atypique ou résistante au traitement"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Toutes ces indications sont citées pour la biopsie cutanée.",
+    "source": {
+      "page": 39,
+      "extrait": "Indispensable en cas de suspicion de tumeur maligne"
+    },
+    "difficulte": 2,
+    "tags": [
+      "examens complémentaires"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-090",
+    "type": "multiple",
+    "enonce": "Concernant les examens complémentaires, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "Les patch-tests explorent l'eczéma de contact",
+      "Les prick-tests explorent l'urticaire allergique",
+      "Le grattage avec culture confirme une dermatophytie ou une candidose",
+      "Un bilan d'hémostase est demandé devant un purpura",
+      "Les patch-tests confirment une onychomycose"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "L'onychomycose se confirme par un prélèvement unguéal mycologique (examen direct et culture).",
+    "source": {
+      "page": 39,
+      "extrait": "Patch- tests pour eczéma de contact"
+    },
+    "difficulte": 2,
+    "tags": [
+      "examens complémentaires"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-091",
+    "type": "multiple",
+    "enonce": "Les prélèvements bactériologiques comprennent :",
+    "options": [
+      "L'écouvillonnage de pustules suspectes d'infection",
+      "L'écouvillonnage d'érosions suspectes d'infection",
+      "Les hémocultures en cas de signes généraux",
+      "La recherche de SARM dans une folliculite récidivante",
+      "Les patch-tests"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Les patch-tests sont des tests allergologiques.",
+    "source": {
+      "page": 39,
+      "extrait": "Écouvillonnage de pustules ou érosions suspectes d'infection"
+    },
+    "difficulte": 3,
+    "tags": [
+      "examens complémentaires"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-092",
+    "type": "multiple",
+    "enonce": "Devant un purpura nécrotique extensif fébrile (purpura fulminans), la conduite est :",
+    "options": [
+      "Une hospitalisation immédiate",
+      "Une antibiothérapie urgente avant tout examen",
+      "Une biopsie cutanée avant tout traitement",
+      "Des patch-tests",
+      "Une simple surveillance à domicile"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le purpura fulminans est une urgence absolue : hospitalisation immédiate et antibiothérapie avant tout examen.",
+    "source": {
+      "page": 40,
+      "extrait": "purpura nécrotique extensif + fièvre = purpura fulminans"
+    },
+    "difficulte": 2,
+    "tags": [
+      "urgences"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-093",
+    "type": "multiple",
+    "enonce": "Le syndrome de Stevens-Johnson / Lyell associe :",
+    "options": [
+      "Un décollement cutané étendu",
+      "Une atteinte muqueuse sévère",
+      "Un contexte médicamenteux récent",
+      "Un signe de Nikolsky positif",
+      "Un signe de Darier positif"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "C'est une urgence vitale nécessitant des soins intensifs ; le signe de Darier concerne la mastocytose.",
+    "source": {
+      "page": 40,
+      "extrait": "Décollement cutané étendu, atteinte muqueuse sévère, contexte"
+    },
+    "difficulte": 2,
+    "tags": [
+      "urgences"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-094",
+    "type": "multiple",
+    "enonce": "Le syndrome d'hypersensibilité médicamenteuse (DRESS) comporte :",
+    "options": [
+      "Une éruption fébrile",
+      "Des adénopathies",
+      "Une atteinte viscérale (hépatique, rénale)",
+      "La nécessité d'arrêter immédiatement le médicament suspect",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le DRESS associe éruption fébrile, adénopathies et atteinte viscérale ; il impose l'arrêt du médicament suspect et une corticothérapie.",
+    "source": {
+      "page": 40,
+      "extrait": "Éruption fébrile + adénopathies + atteinte viscérale"
+    },
+    "difficulte": 2,
+    "tags": [
+      "urgences"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-095",
+    "type": "unique",
+    "enonce": "La fasciite nécrosante est :",
+    "options": [
+      "Une urgence chirurgicale avec pronostic vital engagé",
+      "Une affection d'évolution régressive spontanée",
+      "Une macule achromique",
+      "Une indication de patch-tests",
+      "Une dermatose constitutionnelle bénigne"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La fasciite nécrosante est une urgence chirurgicale mettant en jeu le pronostic vital.",
+    "source": {
+      "page": 40,
+      "extrait": "La fasciite nécrosante est une urgence chirurgicale"
+    },
+    "difficulte": 1,
+    "tags": [
+      "urgences"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-096",
+    "type": "multiple",
+    "enonce": "Pour s'entraîner à observer une lésion, le cours conseille de se poser systématiquement les questions portant sur :",
+    "options": [
+      "Le type élémentaire",
+      "La couleur",
+      "La topographie",
+      "La disposition",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le cours conseille d'interroger à chaque consultation le type élémentaire, la couleur, la topographie et la disposition.",
+    "source": {
+      "page": 41,
+      "extrait": "type élémentaire ? couleur ? topographie ?"
+    },
+    "difficulte": 1,
+    "tags": [
+      "apprentissage"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/qcm-097",
+    "type": "unique",
+    "enonce": "La manœuvre qualifiée d'incontournable, qui différencie l'érythème du purpura, est :",
+    "options": [
+      "La vitropression",
+      "Le dermographisme",
+      "Le signe de Darier",
+      "Le signe de Nikolsky",
+      "Le signe de la bougie"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La vitropression efface l'érythème alors que le purpura persiste.",
+    "source": {
+      "page": 43,
+      "extrait": "La vitropression différencie érythème (s'efface)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "vitropression"
+    ],
+    "origine": "genere"
+  }
+]

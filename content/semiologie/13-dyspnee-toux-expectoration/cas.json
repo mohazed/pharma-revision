@@ -1,0 +1,210 @@
+[
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/cas-001",
+    "titre": "Dyspnée nocturne en position couchée",
+    "enonce": "M. B., 70 ans, se présente à l'officine : depuis quelques heures, il ne supporte plus d'être allongé et se sent mieux assis. Il tousse et rejette un liquide fluide, mousseux, teinté rose-saumon. Vous comptez 34 cycles respiratoires par minute et la SpO2 est à 86 %.",
+    "questions": [
+      {
+        "id": "semiologie/13-dyspnee-toux-expectoration/cas-001-q1",
+        "type": "unique",
+        "enonce": "La dyspnée aggravée en position couchée est :",
+        "options": [
+          "Une orthopnée",
+          "Une platypnée",
+          "Une hypopnée",
+          "Une bradypnée",
+          "Une vomique"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "L'orthopnée est la dyspnée aggravée en position couchée ; elle oriente vers une origine cardiaque.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/13-dyspnee-toux-expectoration/cas-001-q2",
+        "type": "unique",
+        "enonce": "L'aspect du liquide rejeté oriente vers :",
+        "options": [
+          "Une crise d'asthme",
+          "Un œdème aigu du poumon",
+          "Un abcès amibien",
+          "Une pneumonie",
+          "Un kyste hydatique rompu"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "L'expectoration séreuse, mousseuse, rose-saumon est pathognomonique de l'OAP.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/13-dyspnee-toux-expectoration/cas-001-q3",
+        "type": "multiple",
+        "enonce": "Chez ce patient, les signes de gravité sont :",
+        "options": [
+          "La fréquence respiratoire à 34 par minute",
+          "La SpO2 à 86 %",
+          "L'âge de 70 ans à lui seul",
+          "La toux à elle seule",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Une FR supérieure à 30 par minute et une SpO2 inférieure à 90 % imposent une prise en charge urgente.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/13-dyspnee-toux-expectoration/cas-001-q4",
+        "type": "multiple",
+        "enonce": "La conduite du pharmacien est de :",
+        "options": [
+          "Orienter en urgence",
+          "Délivrer un antitussif et revoir le patient dans une semaine",
+          "Ne pas délivrer d'antitussif",
+          "Conseiller simplement de dormir à plat",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          2
+        ],
+        "explication": "Les signes de gravité imposent l'orientation en urgence ; la toux productive chez un sujet âgé contre-indique les antitussifs.",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/cas-002",
+    "titre": "Toux sèche persistante chez un patient traité",
+    "enonce": "Mme S., 55 ans, hypertendue et diabétique, tousse depuis 10 semaines. La toux est sèche et la gêne beaucoup la nuit. Elle prend un inhibiteur de l'enzyme de conversion et une gliptine. Elle ne fume pas, n'a ni fièvre, ni hémoptysie, ni altération de l'état général. Elle demande un sirop antitussif.",
+    "questions": [
+      {
+        "id": "semiologie/13-dyspnee-toux-expectoration/cas-002-q1",
+        "type": "unique",
+        "enonce": "Selon sa durée, cette toux est :",
+        "options": [
+          "Aiguë",
+          "Subaiguë",
+          "Chronique",
+          "Impossible à classer",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          2
+        ],
+        "explication": "Une toux de plus de 8 semaines est chronique.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/13-dyspnee-toux-expectoration/cas-002-q2",
+        "type": "multiple",
+        "enonce": "La iatrogénie à rechercher en priorité concerne :",
+        "options": [
+          "L'inhibiteur de l'enzyme de conversion",
+          "La gliptine",
+          "Un mucomodificateur",
+          "Aucun des traitements de la patiente",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "IEC et gliptines sont les médicaments cités comme cause de toux chronique.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/13-dyspnee-toux-expectoration/cas-002-q3",
+        "type": "multiple",
+        "enonce": "La conduite adaptée comprend :",
+        "options": [
+          "Adresser la patiente vers un avis médical",
+          "Signaler le rôle possible de ses traitements",
+          "Traiter la cause avant tout",
+          "Considérer qu'une toux de 10 semaines est banale",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Toute toux de plus de 8 semaines justifie un avis médical, et le traitement étiologique (dont l'arrêt des traitements inducteurs) passe avant tout.",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/cas-003",
+    "titre": "Rejet brutal de liquide clair et salé",
+    "enonce": "M. K., 40 ans, rapporte un rejet brutal et abondant par la bouche, lors d'un effort de toux, d'un liquide clair, limpide, de saveur salée.",
+    "questions": [
+      {
+        "id": "semiologie/13-dyspnee-toux-expectoration/cas-003-q1",
+        "type": "unique",
+        "enonce": "Ce tableau correspond à :",
+        "options": [
+          "Une vomique « eau de roche »",
+          "Une vomique purulente",
+          "Une expectoration muqueuse",
+          "Un hemmage",
+          "Une hémoptysie"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Le liquide clair, limpide et salé rejeté brutalement définit la vomique « eau de roche ».",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/13-dyspnee-toux-expectoration/cas-003-q2",
+        "type": "unique",
+        "enonce": "L'étiologie à évoquer est :",
+        "options": [
+          "Un abcès sous-phrénique",
+          "La rupture d'un kyste hydatique pulmonaire dans les bronches",
+          "Une pleurésie purulente",
+          "Un abcès du poumon",
+          "Un abcès amibien"
+        ],
+        "correctes": [
+          1
+        ],
+        "explication": "La vomique « eau de roche » traduit la rupture d'un kyste hydatique pulmonaire dans les bronches.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/13-dyspnee-toux-expectoration/cas-003-q3",
+        "type": "multiple",
+        "enonce": "Concernant la vomique en général :",
+        "options": [
+          "Le rejet est brutal et souvent massif",
+          "Il s'agit de pus ou de liquide entré par effraction dans les bronches",
+          "Elle est toujours pathologique",
+          "Elle constitue un phénomène physiologique",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "La vomique est toujours pathologique et correspond à une effraction de pus ou de liquide dans les bronches.",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  }
+]

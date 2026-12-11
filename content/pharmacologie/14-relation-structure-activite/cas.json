@@ -1,0 +1,173 @@
+[
+  {
+    "id": "pharmacologie/14-relation-structure-activite/cas-001",
+    "titre": "Choix d'une pénicilline par voie orale",
+    "enonce": "Un étudiant compare la pénicilline G et la pénicilline V pour une administration par voie orale.",
+    "questions": [
+      {
+        "id": "pharmacologie/14-relation-structure-activite/cas-001-q1",
+        "type": "multiple",
+        "enonce": "Concernant ce choix :",
+        "options": [
+          "La pénicilline V est stable en milieu acide",
+          "La pénicilline G est instable en milieu acide",
+          "Le radical phénoxyméthyle est attracteur d'électrons",
+          "La pénicilline V est utilisée par voie orale",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Pénicilline V : phénoxyméthyle attracteur, stable en milieu acide, orale ; pénicilline G : benzyle donneur, instable, non orale. Toutes les propositions sont correctes.",
+        "source": {
+          "extrait": "Voir diapositives du cours"
+        },
+        "difficulte": 1,
+        "tags": [
+          "RSA"
+        ],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacologie/14-relation-structure-activite/cas-001-q2",
+        "type": "multiple",
+        "enonce": "L'instabilité de la pénicilline G s'explique par :",
+        "options": [
+          "Un radical benzyle donneur d'électrons",
+          "Une attaque électrophile favorisée",
+          "Un radical attracteur d'électrons",
+          "Un noyau pyrimidine",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Le benzyle donneur d'électrons favorise l'attaque électrophile, d'où l'instabilité en milieu acide.",
+        "source": {
+          "extrait": "Voir diapositives du cours"
+        },
+        "difficulte": 2,
+        "tags": [
+          "RSA"
+        ],
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/cas-002",
+    "titre": "Prolonger la demi-vie d'un dihydropyridine",
+    "enonce": "On compare la nifédipine (T1/2 = 3 h) et l'amlodipine (T1/2 = 30 h).",
+    "questions": [
+      {
+        "id": "pharmacologie/14-relation-structure-activite/cas-002-q1",
+        "type": "multiple",
+        "enonce": "Selon le cours, le passage de la nifédipine à l'amlodipine illustre :",
+        "options": [
+          "La protection des sites sensibles au métabolisme",
+          "La prolongation de la demi-vie",
+          "Une optimisation à partir d'un composé tête de série",
+          "Le docking moléculaire",
+          "Le criblage à haut débit"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "C'est un exemple de pharmaco-modulation de tête de série visant à prolonger la demi-vie par protection des sites sensibles.",
+        "source": {
+          "extrait": "Voir diapositives du cours"
+        },
+        "difficulte": 2,
+        "tags": [
+          "RSA"
+        ],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacologie/14-relation-structure-activite/cas-002-q2",
+        "type": "multiple",
+        "enonce": "Dans le schéma de l'amlodipine :",
+        "options": [
+          "Le chlore augmente la stabilité mais aussi la lipophilie",
+          "L'éthyle améliore la résistance à l'hydrolyse mais augmente la lipophilie",
+          "Une charge est ajoutée pour compenser la lipophilie",
+          "Tout le schéma conduit à une baisse de lipophilie",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Les trois annotations a, b, c figurent sur le schéma.",
+        "source": {
+          "extrait": "Voir diapositives du cours"
+        },
+        "difficulte": 3,
+        "tags": [
+          "RSA"
+        ],
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/cas-003",
+    "titre": "Morphine et codéine",
+    "enonce": "Un étudiant compare la morphine à la codéine, issue de sa pharmaco-modulation.",
+    "questions": [
+      {
+        "id": "pharmacologie/14-relation-structure-activite/cas-003-q1",
+        "type": "multiple",
+        "enonce": "Selon le tableau du cours, par rapport à la morphine, la codéine présente :",
+        "options": [
+          "Une absence de dépendance psychique",
+          "Un effet analgésique plus faible",
+          "Un effet antitussif plus marqué",
+          "Un effet indésirable moins marqué",
+          "Toutes les propositions sont correctes"
+        ],
+        "correctes": [
+          4
+        ],
+        "explication": "Les quatre propositions sont inscrites dans le tableau de la diapositive 29.",
+        "source": {
+          "extrait": "Voir diapositives du cours"
+        },
+        "difficulte": 1,
+        "tags": [
+          "RSA"
+        ],
+        "origine": "genere"
+      },
+      {
+        "id": "pharmacologie/14-relation-structure-activite/cas-003-q2",
+        "type": "multiple",
+        "enonce": "Le tableau R1/R2 du cours indique pour la codéine :",
+        "options": [
+          "R1 = OCH₃",
+          "R2 = OH",
+          "R1 = OC₂H₅",
+          "R1 = OH et R2 = OH",
+          "Aucune réponse n'est juste"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Codéine : OCH₃ / OH. OC₂H₅ concerne la codéthyline ; OH/OH la morphine.",
+        "source": {
+          "extrait": "Voir diapositives du cours"
+        },
+        "difficulte": 2,
+        "tags": [
+          "RSA"
+        ],
+        "origine": "genere"
+      }
+    ]
+  }
+]

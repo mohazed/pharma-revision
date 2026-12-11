@@ -1,0 +1,218 @@
+[
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-001",
+    "nom": "Adrénaline",
+    "smiles": "CNCC(O)c1ccc(O)c(O)c1",
+    "classe": "Catécholamine",
+    "question": "Quelle modification de l'adrénaline conduit à la noradrénaline selon le cours ?",
+    "options": [
+      "Suppression du méthyle sur l'azote",
+      "Ajout d'un isopropyle sur l'azote",
+      "Suppression de l'hydroxyle du carbone β",
+      "Ajout d'un groupement acétyle",
+      "Ajout d'un cycle isoxazole"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La noradrénaline s'obtient par suppression du groupement méthyle sur l'azote."
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-002",
+    "nom": "Isoprénaline",
+    "smiles": "CC(C)NCC(O)c1ccc(O)c(O)c1",
+    "classe": "Catécholamine à activité β accrue",
+    "question": "Quel substituant sur l'azote caractérise l'isoprénaline ?",
+    "options": [
+      "Isopropyle",
+      "Méthyle",
+      "Acétyle",
+      "Aucun",
+      "Phényle"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "L'isoprénaline porte un groupement isopropyle sur l'azote (activité β accrue, bronchodilatation)."
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-003",
+    "nom": "Dopamine",
+    "smiles": "NCCc1ccc(O)c(O)c1",
+    "classe": "Catécholamine",
+    "question": "Selon le cours, quelle est la caractéristique de la dopamine ?",
+    "options": [
+      "Elle traverse mal la barrière hémato-encéphalique",
+      "Elle est bronchodilatatrice",
+      "Elle est vasoconstrictrice par les récepteurs α",
+      "Elle est hypnotique",
+      "Elle est antagoniste pur"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La diapositive indique que la dopamine traverse mal la barrière hémato-encéphalique."
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-004",
+    "nom": "Acide acétylsalicylique",
+    "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+    "classe": "Dérivé salicylé",
+    "question": "Quel groupement distingue l'acide acétylsalicylique de l'acide salicylique ?",
+    "options": [
+      "Acétyle",
+      "Isopropyle",
+      "Isoxazole",
+      "Pyrimidine",
+      "Nitro"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "L'ajout du groupement acétyle donne l'acide acétylsalicylique (activité antiagrégante, irritation gastrique)."
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-005",
+    "nom": "Sulfaméthoxazole",
+    "smiles": "Cc1cc(NS(=O)(=O)c2ccc(N)cc2)no1",
+    "classe": "Sulfamide antibactérien",
+    "question": "Quel cycle est ajouté au sulfanilamide pour donner le sulfaméthoxazole ?",
+    "options": [
+      "Isoxazole",
+      "Pyrimidine",
+      "Triazole",
+      "Cycle β-lactame",
+      "Cycle benzénique supplémentaire"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cycle isoxazole améliore l'affinité pour la dihydroptéroate synthétase."
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-006",
+    "nom": "Sulfadiazine",
+    "smiles": "Nc1ccc(cc1)S(=O)(=O)Nc1ncccn1",
+    "classe": "Sulfamide antibactérien",
+    "question": "Quel noyau substitué caractérise la sulfadiazine ?",
+    "options": [
+      "Pyrimidine",
+      "Isoxazole",
+      "Pipéridine",
+      "Cyclohexane",
+      "Furane"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La substitution par un noyau pyrimidine améliore la diffusion dans le LCR."
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-007",
+    "nom": "Carbutamide",
+    "smiles": "CCCCNC(=O)NS(=O)(=O)c1ccc(N)cc1",
+    "classe": "Sulfamide",
+    "question": "Quel groupe de la carbutamide est remplacé par un méthyle pour donner le tolbutamide ?",
+    "options": [
+      "Le groupe amino",
+      "Le groupe butyle",
+      "Le groupe sulfonyle",
+      "Le carbonyle",
+      "Le noyau benzénique"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le remplacement du groupe amino par un méthyle donne le tolbutamide, sans effet antibiotique."
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-008",
+    "nom": "Tolbutamide",
+    "smiles": "CCCCNC(=O)NS(=O)(=O)c1ccc(C)cc1",
+    "classe": "Sulfonylurée antidiabétique",
+    "question": "Quel effet est absent chez le tolbutamide par rapport à la carbutamide ?",
+    "options": [
+      "L'effet antibiotique",
+      "L'effet antidiabétique",
+      "Les deux effets",
+      "Aucun effet n'est absent",
+      "L'effet analgésique"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le tolbutamide est antidiabétique sans effet antibiotique."
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-009",
+    "nom": "Diazépam",
+    "smiles": "CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21",
+    "classe": "Benzodiazépine",
+    "question": "Selon le cours, que confère un chlore en position 7 aux benzodiazépines ?",
+    "options": [
+      "Une action anxiolytique",
+      "Une action hypnotique",
+      "Une action antagoniste",
+      "Un usage en anesthésiologie",
+      "Une action antitussive"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Cl en 7 : anxiolytiques."
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-010",
+    "nom": "Nitrazépam",
+    "smiles": "O=C1CN=C(c2ccccc2)c2cc([N+](=O)[O-])ccc2N1",
+    "classe": "Benzodiazépine",
+    "question": "Quel groupement du nitrazépam est associé à une action hypnotique ?",
+    "options": [
+      "NO₂",
+      "Cl en 7",
+      "Cétone en 5",
+      "Méthyle en 4",
+      "NH₂"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "NO₂ : action hypnotique (ex. nitrazépam)."
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-011",
+    "nom": "Morphine",
+    "smiles": "CN1CCC23c4c5ccc(O)c4OC2C(O)C=CC3C1C5",
+    "classe": "Alcaloïde opiacé",
+    "question": "Quelle modification sur la morphine diminue l'activité antalgique selon le cours ?",
+    "options": [
+      "Clivage du pont O entre C4 et C5",
+      "Modification sur l'azote",
+      "Substitution R1 = OCH₃",
+      "Aucune modification",
+      "Ajout d'un isopropyle"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Clivage du pont O entre C4 et C5 : diminution de l'activité antalgique ; modification sur l'azote : antagoniste pur."
+  },
+  {
+    "id": "pharmacologie/14-relation-structure-activite/struct-012",
+    "nom": "Codéine",
+    "smiles": "CN1CCC23c4c5ccc(OC)c4OC2C(O)C=CC3C1C5",
+    "classe": "Alcaloïde opiacé",
+    "question": "Quel substituant R1 distingue la codéine de la morphine dans le tableau du cours ?",
+    "options": [
+      "OCH₃",
+      "OC₂H₅",
+      "OH",
+      "NH₂",
+      "Cl"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Codéine : R1 = OCH₃ et R2 = OH ; morphine : R1 = OH."
+  }
+]

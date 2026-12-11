@@ -1,0 +1,86 @@
+{
+  "id": "semiologie/12-semiologie-dermatologique/fiche",
+  "titre": "Sémiologie dermatologique",
+  "sections": [
+    {
+      "titre": "Principes de l'examen",
+      "points": [
+        "Trois dimensions : **aspect morphologique** (forme, taille, relief, couleur, texture), **distribution topographique**, **évolution temporelle**.",
+        "Cinq étapes : interrogatoire, inspection, palpation, description standardisée, synthèse diagnostique.",
+        "Conditions : éclairage naturel ou lumière blanche, patient déshabillé selon les zones, respect de la pudeur."
+      ]
+    },
+    {
+      "titre": "Lésions élémentaires primaires",
+      "points": [
+        "Elles apparaissent directement sur **peau saine**.",
+        "**Macule** : changement de couleur, plane, sans relief. Érythémateuse (s'efface à la vitropression), pigmentaire, achromique, purpurique (ne s'efface pas).",
+        "**Papule** : solide, surélevée, **< 1 cm**. **Nodule** : solide, **> 1 cm**, en profondeur (derme, hypoderme).",
+        "**Vésicule** : liquide clair, **< 1 cm** (bouquet : herpès). **Bulle** (phlyctène) : liquide, **> 1 cm**. **Pustule** : pus.",
+        "**Plaque** : surélevée, étendue en surface, > 1 cm, surface lisse, squameuse ou infiltrée."
+      ]
+    },
+    {
+      "titre": "Autres lésions décrites",
+      "points": [
+        "**Squame** : lamelles de couche cornée (fines, épaisses, nacrées, farineuses, squames-croûtes).",
+        "**Érosion** : perte épidermique, suintante, sans cicatrice. **Ulcération** : atteint le derme et au-delà, cicatrice définitive.",
+        "**Atrophie** : amincissement (épidermique, dermique, mixte), généralement irréversible.",
+        "**Lésions kératosiques** : hyperkératose (verruqueuse, squameuse, folliculaire)."
+      ]
+    },
+    {
+      "titre": "Morphologie, disposition, couleur",
+      "points": [
+        "Forme générale, contours, taille, surface.",
+        "Dispositions : isolée, groupée (bouquet, placard), linéaire, annulaire, diffuse, serpigineuse.",
+        "Symétrie : causes endogènes ; asymétrie : plutôt causes exogènes.",
+        "Couleurs : rouge (érythème), brun, blanc (achromie), noir, violacé (purpura), jaune (lipides, carotène)."
+      ]
+    },
+    {
+      "titre": "Vitropression",
+      "points": [
+        "Lame de verre appuyée sur la lésion.",
+        "**Effacement** : lésion vasculaire (érythème, angiome plan). **Non-effacement** : purpura ou lésion pigmentaire. **Gelée de pomme** : lupus ou sarcoïdose."
+      ]
+    },
+    {
+      "titre": "Topographie et évolution",
+      "points": [
+        "Zones photo-exposées, plis, séborrhéiques, de pression, extrémités.",
+        "Apparition brutale (minutes-heures), rapide (jours), progressive (semaines-mois), chronique (années).",
+        "Évolution par poussées, régressive spontanée, persistante, cicatricielle."
+      ]
+    },
+    {
+      "titre": "Manœuvres sémiologiques",
+      "points": [
+        "**Nikolsky** : décollement au frottement doux (pemphigus, Stevens-Johnson, Lyell).",
+        "**Dermographisme** : érythème ou urticaire après frottement ferme.",
+        "**Signe de la bougie** : squames nacrées, pellicule brillante, rosée sanglante (Auspitz) : psoriasis.",
+        "**Darier** : urticaire localisée après frottement : mastocytose."
+      ]
+    },
+    {
+      "titre": "Description, examens complémentaires, urgences",
+      "points": [
+        "Description : type élémentaire, taille et forme, couleur, surface et contours, disposition, localisation.",
+        "Biopsie, prélèvements mycologiques et bactériologiques, bilan sanguin, tests allergologiques selon le contexte.",
+        "Urgences : **purpura fulminans**, **Stevens-Johnson / Lyell**, **érysipèle / cellulite nécrosante** (fasciite : urgence chirurgicale), **DRESS**."
+      ]
+    }
+  ],
+  "aRetenir": [
+    "Douze lésions listées en fin de cours : macule, papule, nodule, vésicule, bulle, pustule, plaque, squame, érosion, ulcération, atrophie, lésion kératosique.",
+    "Morphologie, topographie et évolution : les trois piliers.",
+    "La vitropression différencie l'érythème (s'efface) du purpura (persiste).",
+    "Papule et vésicule < 1 cm ; nodule et bulle > 1 cm."
+  ],
+  "pieges": [
+    "Ne pas confondre bulles flasques intra-épidermiques (pemphigus) et tendues sous-épidermiques (pemphigoïde bulleuse).",
+    "Érosion (épiderme, sans cicatrice) ≠ ulcération (derme, cicatrice).",
+    "Nikolsky (décollement) ≠ Darier (urticaire localisée) ≠ signe de la bougie (psoriasis).",
+    "Le purpura ne s'efface pas à la vitropression, l'érythème s'efface."
+  ]
+}

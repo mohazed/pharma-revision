@@ -1,0 +1,275 @@
+[
+  {
+    "id": "semiologie/12-semiologie-dermatologique/cas-001",
+    "titre": "Plaques squameuses des coudes et des genoux",
+    "enonce": "Un patient de 35 ans présente des plaques érythémato-squameuses bien limitées, ovalaires, de 3 à 8 cm, recouvertes de squames nacrées épaisses et adhérentes. Elles sont bilatérales et symétriques, prédominant sur les coudes, les genoux et la région lombosacrée. Les ongles montrent des dépressions punctiformes. Au grattage, on observe des squames nacrées successives puis une rosée sanglante.",
+    "questions": [
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-001-q1",
+        "type": "unique",
+        "enonce": "La lésion élémentaire dominante est :",
+        "options": [
+          "Une plaque squameuse",
+          "Une bulle",
+          "Une pustule",
+          "Une macule purpurique",
+          "Une ulcération"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Les lésions sont surélevées, étendues en surface (3 à 8 cm) et recouvertes de squames : plaques squameuses.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-001-q2",
+        "type": "multiple",
+        "enonce": "La symétrie et la localisation orientent vers :",
+        "options": [
+          "Une cause endogène",
+          "Une dermatose inflammatoire comme le psoriasis",
+          "Une zone de pression (coudes, genoux, sacrum)",
+          "Une cause exclusivement exogène",
+          "Une atteinte des zones photo-exposées"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Les atteintes symétriques évoquent une cause endogène ; coudes, genoux et sacrum sont des zones de pression où siège le psoriasis.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-001-q3",
+        "type": "multiple",
+        "enonce": "Le grattage méthodique réalisé correspond :",
+        "options": [
+          "Au signe de la bougie",
+          "Au signe d'Auspitz pour la rosée sanglante",
+          "Au signe de Nikolsky",
+          "Au signe de Darier",
+          "À la vitropression"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Le signe de la bougie révèle des squames nacrées successives puis une rosée sanglante (signe d'Auspitz), quasi pathognomonique du psoriasis.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-001-q4",
+        "type": "unique",
+        "enonce": "Le tableau est évocateur de :",
+        "options": [
+          "Psoriasis vulgaire en plaques avec atteinte unguéale",
+          "Pemphigus",
+          "Purpura fulminans",
+          "Mastocytose cutanée",
+          "Vitiligo"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Plaques érythémato-squameuses nacrées, signe de la bougie positif et dépressions unguéales évoquent un psoriasis vulgaire en plaques.",
+        "difficulte": 1,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/cas-002",
+    "titre": "Éruption purpurique fébrile",
+    "enonce": "Un patient fébrile présente des lésions rouges-violacées étendues, dont certaines nécrotiques. Une lame de verre appuyée sur les lésions ne les efface pas.",
+    "questions": [
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-002-q1",
+        "type": "unique",
+        "enonce": "L'absence d'effacement à la vitropression oriente vers :",
+        "options": [
+          "Un purpura (extravasation sanguine)",
+          "Un érythème par vasodilatation",
+          "Un angiome plan",
+          "Un vitiligo",
+          "Un lipome"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Les lésions qui ne s'effacent pas sont purpuriques (extravasation sanguine) ou pigmentaires ; la couleur rouge-violacée évoque le purpura.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-002-q2",
+        "type": "multiple",
+        "enonce": "Un purpura nécrotique extensif avec fièvre évoque :",
+        "options": [
+          "Un purpura fulminans (méningococcémie)",
+          "Une urgence absolue",
+          "Une dermatose sans gravité",
+          "Une indication de patch-tests",
+          "Un signe de la bougie"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "L'association purpura nécrotique extensif et fièvre est un purpura fulminans, urgence absolue.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-002-q3",
+        "type": "multiple",
+        "enonce": "La conduite à tenir est :",
+        "options": [
+          "Hospitalisation immédiate",
+          "Antibiothérapie urgente avant tout examen",
+          "Biopsie cutanée avant tout traitement",
+          "Abstention thérapeutique",
+          "Prélèvement mycologique en attente de résultats"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Le cours précise : hospitalisation immédiate et antibiothérapie urgente avant tout examen.",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/cas-003",
+    "titre": "Décollement cutané après un nouveau médicament",
+    "enonce": "Un patient présente un décollement cutané étendu avec atteinte sévère des muqueuses, après l'introduction récente d'un médicament. Le frottement doux de la peau saine périlésionnelle décolle l'épiderme.",
+    "questions": [
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-003-q1",
+        "type": "unique",
+        "enonce": "Le signe recherché est :",
+        "options": [
+          "Le signe de Nikolsky",
+          "Le signe de Darier",
+          "Le signe de la bougie",
+          "Le dermographisme",
+          "La vitropression"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Le décollement au frottement doux de la peau saine périlésionnelle définit le signe de Nikolsky.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-003-q2",
+        "type": "multiple",
+        "enonce": "Le signe de Nikolsky est positif dans :",
+        "options": [
+          "Le pemphigus",
+          "Le syndrome de Stevens-Johnson",
+          "La nécrolyse épidermique toxique",
+          "Le psoriasis",
+          "La mastocytose"
+        ],
+        "correctes": [
+          0,
+          1,
+          2
+        ],
+        "explication": "Il est positif dans le pemphigus, le Stevens-Johnson et la nécrolyse épidermique toxique, et constitue un signe de gravité.",
+        "difficulte": 2,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-003-q3",
+        "type": "multiple",
+        "enonce": "Ce tableau correspond à :",
+        "options": [
+          "Un syndrome de Stevens-Johnson / Lyell",
+          "Une urgence vitale nécessitant des soins intensifs",
+          "Une dermatose bénigne régressive",
+          "Un psoriasis",
+          "Un vitiligo"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Décollement étendu, atteinte muqueuse sévère, contexte médicamenteux et Nikolsky positif : Stevens-Johnson / Lyell, urgence vitale.",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  },
+  {
+    "id": "semiologie/12-semiologie-dermatologique/cas-004",
+    "titre": "Vésicules en bouquet",
+    "enonce": "Un patient présente des vésicules regroupées en bouquet, à liquide clair, de moins de 1 cm, sur une zone unilatérale. Certaines se sont rompues, laissant des zones rouges, humides et suintantes.",
+    "questions": [
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-004-q1",
+        "type": "multiple",
+        "enonce": "Les lésions élémentaires observées sont :",
+        "options": [
+          "Des vésicules",
+          "Des érosions après rupture",
+          "Des bulles de plus de 1 cm",
+          "Des pustules à contenu purulent",
+          "Des macules achromiques"
+        ],
+        "correctes": [
+          0,
+          1
+        ],
+        "explication": "Les vésicules (liquide clair, < 1 cm) peuvent laisser des érosions après rupture : zones rouges, humides et suintantes.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-004-q2",
+        "type": "unique",
+        "enonce": "Le regroupement en bouquet est évocateur de :",
+        "options": [
+          "Une infection herpétique",
+          "Un lipome",
+          "Un lupus",
+          "Un purpura",
+          "Une atrophie"
+        ],
+        "correctes": [
+          0
+        ],
+        "explication": "Le regroupement des vésicules en bouquet est évocateur d'une infection herpétique.",
+        "difficulte": 1,
+        "origine": "genere"
+      },
+      {
+        "id": "semiologie/12-semiologie-dermatologique/cas-004-q3",
+        "type": "multiple",
+        "enonce": "Concernant la localisation unilatérale :",
+        "options": [
+          "Elle est plutôt en faveur d'une cause exogène",
+          "Elle est évocatrice d'une cause endogène",
+          "Les infections comme l'herpès et le zona sont citées parmi les atteintes asymétriques",
+          "Une distribution unilatérale oriente vers une cause externe ou locorégionale",
+          "Elle exclut toute infection"
+        ],
+        "correctes": [
+          0,
+          2,
+          3
+        ],
+        "explication": "Les atteintes asymétriques sont plutôt en faveur de causes exogènes (infections herpès, zona, contact, traumatismes, tumeurs).",
+        "difficulte": 2,
+        "origine": "genere"
+      }
+    ]
+  }
+]

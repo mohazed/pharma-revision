@@ -1,0 +1,2039 @@
+[
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-001",
+    "type": "multiple",
+    "enonce": "Concernant la définition clinique de la dyspnée, cochez la ou les proposition(s) correcte(s) :",
+    "options": [
+      "C'est une « difficulté à respirer »",
+      "Elle traduit une augmentation anormale du travail ventilatoire",
+      "Elle traduit une diminution anormale du travail ventilatoire",
+      "Elle est anormale lorsqu'elle survient au repos",
+      "Elle est anormale lorsqu'elle survient pour un effort physique réduit"
+    ],
+    "correctes": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explication": "La dyspnée est une difficulté à respirer qui traduit une augmentation, et non une diminution, du travail ventilatoire. Elle est anormale au repos ou pour un effort physique réduit.",
+    "source": {
+      "page": 3,
+      "extrait": "traduisant une augmentation anormale du travail ventilatoire"
+    },
+    "difficulte": 1,
+    "tags": [
+      "dyspnée"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-002",
+    "type": "multiple",
+    "enonce": "Les composantes de la dyspnée comprennent :",
+    "options": [
+      "Une composante subjective : la gêne éprouvée par le patient",
+      "Une composante objective : une anomalie ventilatoire observée par le médecin",
+      "Une composante subjective : l'anomalie ventilatoire observée par le médecin",
+      "Une composante objective : la gêne éprouvée par le patient",
+      "Le patient est souvent anxieux"
+    ],
+    "correctes": [
+      0,
+      1,
+      4
+    ],
+    "explication": "La gêne ressentie par le patient (souvent anxieux) est la composante subjective ; l'anomalie ventilatoire constatée par le médecin est la composante objective.",
+    "source": {
+      "page": 3,
+      "extrait": "Composante subjective : gêne éprouvée par le patient (souvent anxieux)."
+    },
+    "difficulte": 1,
+    "tags": [
+      "dyspnée"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-003",
+    "type": "multiple",
+    "enonce": "Au cours du cycle ventilatoire normal au repos :",
+    "options": [
+      "L'inspiration est active",
+      "L'inspiration est passive",
+      "L'expiration est passive",
+      "L'expiration est de durée plus longue que l'inspiration",
+      "L'expiration est active et plus brève que l'inspiration"
+    ],
+    "correctes": [
+      0,
+      2,
+      3
+    ],
+    "explication": "Au repos, l'inspiration est active, tandis que l'expiration est passive et dure plus longtemps.",
+    "source": {
+      "page": 3,
+      "extrait": "inspiration active et expiration passive de durée plus longue"
+    },
+    "difficulte": 1,
+    "tags": [
+      "respiration normale"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-004",
+    "type": "unique",
+    "enonce": "La fréquence respiratoire normale au repos indiquée dans le cours est de :",
+    "options": [
+      "6 à 8 cycles par minute",
+      "8 à 12 cycles par minute",
+      "12 à 18 cycles par minute",
+      "20 à 25 cycles par minute",
+      "25 à 30 cycles par minute"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "La fréquence respiratoire normale est de 12 à 18 cycles par minute. L'intervalle « 6 à 8 » correspond à la ventilation minute exprimée en litres.",
+    "source": {
+      "page": 3,
+      "extrait": "Fréquence respiratoire (FR) : 12 à 18 cycles / minute."
+    },
+    "difficulte": 1,
+    "tags": [
+      "respiration normale"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-005",
+    "type": "unique",
+    "enonce": "La ventilation minute au repos est de :",
+    "options": [
+      "1 à 2 litres par minute",
+      "3 à 4 litres par minute",
+      "6 à 8 litres par minute",
+      "12 à 18 litres par minute",
+      "20 à 25 litres par minute"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "La ventilation minute au repos est de 6 à 8 litres par minute.",
+    "source": {
+      "page": 3,
+      "extrait": "Ventilation minute : 6 à 8 litres / minute au repos."
+    },
+    "difficulte": 1,
+    "tags": [
+      "respiration normale"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-006",
+    "type": "multiple",
+    "enonce": "Concernant la position et la dyspnée :",
+    "options": [
+      "L'orthopnée est aggravée en position couchée",
+      "L'orthopnée oriente vers une origine cardiaque",
+      "La platypnée est aggravée en position assise ou debout",
+      "La platypnée est aggravée en position couchée",
+      "L'orthopnée est aggravée en position debout"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'orthopnée est aggravée couché et oriente vers une origine cardiaque ; la platypnée, à l'inverse, est aggravée en position assise ou debout.",
+    "source": {
+      "page": 4,
+      "extrait": "orthopnée (aggravée couché, origine cardiaque) vs platypnée (aggravée assis/debout)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "interrogatoire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-007",
+    "type": "multiple",
+    "enonce": "L'interrogatoire d'un patient dyspnéique précise :",
+    "options": [
+      "Le mode d'installation, aigu ou chronique",
+      "La survenue au repos ou à l'effort",
+      "La position qui aggrave la gêne",
+      "L'horaire et les facteurs déclenchants (tabac, allergènes)",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Installation, circonstances de survenue (repos ou effort), position, horaire et contexte sont les éléments clés de l'interrogatoire.",
+    "source": {
+      "page": 4,
+      "extrait": "Installation : aiguë vs chronique ; survenue au repos ou à l'effort."
+    },
+    "difficulte": 2,
+    "tags": [
+      "interrogatoire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-008",
+    "type": "multiple",
+    "enonce": "Une dyspnée de survenue nocturne peut évoquer, d'après le cours :",
+    "options": [
+      "Un asthme (en fin de nuit)",
+      "Une insuffisance cardiaque",
+      "Un pneumothorax",
+      "Une anémie aiguë",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le cours cite, pour la dyspnée nocturne, l'asthme en fin de nuit et l'insuffisance cardiaque (IC).",
+    "source": {
+      "page": 4,
+      "extrait": "nocturne (asthme en fin de nuit, IC)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "interrogatoire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-009",
+    "type": "unique",
+    "enonce": "Une dyspnée survenant pour des efforts importants habituels (marche rapide, 2 étages ou plus) correspond au stade NYHA :",
+    "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le stade II correspond à la dyspnée pour les efforts importants habituels, comme la marche rapide ou la montée d'au moins deux étages.",
+    "source": {
+      "page": 4,
+      "extrait": "Dyspnée pour les efforts importants habituels (marche rapide, ≥ 2 étages)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "NYHA"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-010",
+    "type": "unique",
+    "enonce": "Un patient est dyspnéique pour la marche en terrain plat et la montée de moins de deux étages. Son stade NYHA est :",
+    "options": [
+      "Stade I",
+      "Stade II",
+      "Stade III",
+      "Stade IV",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "La dyspnée pour des efforts peu intenses (terrain plat, moins de 2 étages) définit le stade III.",
+    "source": {
+      "page": 4,
+      "extrait": "Dyspnée pour des efforts peu intenses (terrain plat, < 2 étages)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "NYHA"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-011",
+    "type": "multiple",
+    "enonce": "Concernant la classification fonctionnelle de la NYHA :",
+    "options": [
+      "Elle évalue l'intensité de la dyspnée",
+      "Le stade I correspond à l'absence de dyspnée pour les efforts habituels",
+      "Le stade IV correspond à une dyspnée permanente de repos ou pour des efforts minimes",
+      "Le stade II correspond à une dyspnée au moment de l'habillage",
+      "Le stade III correspond à une dyspnée permanente de repos"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La NYHA gradue le retentissement fonctionnel de I à IV. La dyspnée à l'habillage (effort minime) ou permanente au repos relève du stade IV.",
+    "source": {
+      "page": 4,
+      "extrait": "Dyspnée permanente de repos ou pour des efforts minimes (habillage)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "NYHA"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-012",
+    "type": "unique",
+    "enonce": "Une dyspnée inspiratoire évoque, d'après le cours :",
+    "options": [
+      "Un obstacle haut",
+      "Une acidose métabolique",
+      "Une insuffisance cardiaque grave",
+      "Une anémie aiguë",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "La dyspnée inspiratoire oriente vers un obstacle haut.",
+    "source": {
+      "page": 5,
+      "extrait": "Dyspnée inspiratoire (obstacle haut), expiratoire ou aux deux temps"
+    },
+    "difficulte": 1,
+    "tags": [
+      "examen ventilatoire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-013",
+    "type": "multiple",
+    "enonce": "Concernant les anomalies de la ventilation :",
+    "options": [
+      "La polypnée est une respiration rapide et superficielle",
+      "La polypnée s'accompagne d'une augmentation de la ventilation",
+      "L'hypopnée correspond à une baisse de la ventilation",
+      "La tachypnée désigne une augmentation de la fréquence respiratoire",
+      "La bradypnée désigne une diminution de la fréquence respiratoire"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Selon le tableau de l'examen ventilatoire, la tachypnée et la bradypnée portent sur la fréquence ; la polypnée (rapide, superficielle, ventilation augmentée) et l'hypopnée portent sur la ventilation minute.",
+    "source": {
+      "page": 5,
+      "extrait": "Polypnée (rapide/superficielle, ↑ ventilation) vs Hypopnée (↓ ventilation)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "examen ventilatoire"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-014",
+    "type": "unique",
+    "enonce": "Le rythme de Kussmaul se caractérise par :",
+    "options": [
+      "Une polypnée croissante puis décroissante avec des périodes d'apnée",
+      "Une alternance inspiration – pause – expiration – pause",
+      "Une dyspnée aggravée en position couchée",
+      "Une dyspnée uniquement expiratoire",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le rythme de Kussmaul alterne inspiration, pause, expiration, pause ; il évoque une acidose métabolique. La description avec apnées est celle de Cheyne-Stokes.",
+    "source": {
+      "page": 5,
+      "extrait": "Alternance inspiration – pause – expiration – pause (acidose métabolique)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "rythmes respiratoires"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-015",
+    "type": "unique",
+    "enonce": "Le rythme de Kussmaul oriente vers :",
+    "options": [
+      "Une acidose métabolique",
+      "Une insuffisance cardiaque grave",
+      "Un obstacle haut",
+      "Une pleurésie",
+      "Un asthme"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Dans le cours, le rythme de Kussmaul est associé à l'acidose métabolique.",
+    "source": {
+      "page": 5,
+      "extrait": "expiration – pause (acidose métabolique)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "rythmes respiratoires"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-016",
+    "type": "multiple",
+    "enonce": "Le rythme de Cheyne-Stokes :",
+    "options": [
+      "Comporte une polypnée croissante puis décroissante",
+      "Comporte des périodes d'apnée",
+      "S'observe en cas d'insuffisance cardiaque grave",
+      "Correspond à l'alternance inspiration – pause – expiration – pause",
+      "Évoque avant tout une acidose métabolique"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le rythme de Cheyne-Stokes associe une polypnée croissante puis décroissante à des apnées (IC grave). Les propositions d et e décrivent le rythme de Kussmaul.",
+    "source": {
+      "page": 5,
+      "extrait": "Polypnée croissante puis décroissante + périodes d'apnée (IC grave)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "rythmes respiratoires"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-017",
+    "type": "multiple",
+    "enonce": "Devant une dyspnée aiguë, les paramètres vitaux suivants sont des signes de gravité :",
+    "options": [
+      "Une fréquence respiratoire supérieure à 30 par minute",
+      "Une fréquence respiratoire inférieure à 10 par minute",
+      "Une SpO2 inférieure à 90 %",
+      "Une fréquence cardiaque supérieure à 120 par minute",
+      "Une tension artérielle systolique inférieure à 80 mmHg"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Le cours retient comme critères d'urgence : FR > 30 ou < 10 par minute, SpO2 < 90 % (ou < 88 %), FC > 120 par minute et TAS < 80 mmHg.",
+    "source": {
+      "page": 6,
+      "extrait": "FR > 30/min ou < 10/min | SpO2 < 90 % (ou < 88 %)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "signes de gravité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-018",
+    "type": "multiple",
+    "enonce": "Les signes de lutte ventilatoire comprennent :",
+    "options": [
+      "Un tirage sus-sternal",
+      "Un tirage sus-claviculaire",
+      "Un tirage intercostal",
+      "Un balancement thoraco-abdominal",
+      "Un astérixis"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La lutte ventilatoire associe tirage (sus-sternal, sus-claviculaire ou intercostal) et balancement thoraco-abdominal. L'astérixis relève du retentissement neurologique.",
+    "source": {
+      "page": 6,
+      "extrait": "Lutte ventilatoire : tirage sus-sternal, sus-claviculaire ou intercostal, balancement thoraco-abdominal."
+    },
+    "difficulte": 2,
+    "tags": [
+      "signes de gravité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-019",
+    "type": "multiple",
+    "enonce": "Parmi les signes respiratoires de gravité d'une dyspnée aiguë, on retient :",
+    "options": [
+      "La cyanose",
+      "Les sueurs",
+      "L'incapacité à parler ou à tousser",
+      "Le silence auscultatoire",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Cyanose, sueurs, incapacité à parler ou tousser et silence auscultatoire sont des signes respiratoires de gravité.",
+    "source": {
+      "page": 6,
+      "extrait": "cyanose, sueurs, incapacité à parler/tousser, silence auscultatoire"
+    },
+    "difficulte": 2,
+    "tags": [
+      "signes de gravité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-020",
+    "type": "multiple",
+    "enonce": "Le retentissement neurologique d'une dyspnée aiguë grave peut se traduire par :",
+    "options": [
+      "Un astérixis",
+      "Une agitation",
+      "Une somnolence",
+      "Un coma",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "L'encéphalopathie respiratoire (astérixis), l'agitation, la somnolence et le coma traduisent le retentissement neurologique.",
+    "source": {
+      "page": 6,
+      "extrait": "encéphalopathie respiratoire (astérixis), agitation, somnolence, coma"
+    },
+    "difficulte": 2,
+    "tags": [
+      "signes de gravité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-021",
+    "type": "multiple",
+    "enonce": "Des râles sibilants orientent principalement vers :",
+    "options": [
+      "Un asthme",
+      "Une BPCO en décompensation",
+      "Un pneumothorax",
+      "Une embolie pulmonaire",
+      "Une acidose métabolique"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Les sibilants orientent vers l'asthme et la BPCO en décompensation. L'embolie pulmonaire et l'acidose métabolique figurent parmi les causes à auscultation normale.",
+    "source": {
+      "page": 7,
+      "extrait": "Râles sibilants Asthme, BPCO en décompensation"
+    },
+    "difficulte": 1,
+    "tags": [
+      "auscultation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-022",
+    "type": "multiple",
+    "enonce": "Des râles crépitants peuvent se rencontrer dans :",
+    "options": [
+      "L'insuffisance cardiaque gauche (OAP)",
+      "La pneumopathie infectieuse",
+      "La fibrose",
+      "La pleurésie",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le cours associe les crépitants à l'insuffisance cardiaque gauche (OAP), à la pneumopathie infectieuse et à la fibrose. La pleurésie donne une asymétrie auscultatoire.",
+    "source": {
+      "page": 7,
+      "extrait": "Insuffisance cardiaque gauche (OAP), pneumopathie infectieuse, fibrose"
+    },
+    "difficulte": 2,
+    "tags": [
+      "auscultation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-023",
+    "type": "multiple",
+    "enonce": "Les ronchus (râles ronflants) orientent vers :",
+    "options": [
+      "La bronchite chronique",
+      "La dilatation des bronches",
+      "L'atélectasie aiguë",
+      "L'embolie pulmonaire",
+      "L'anémie aiguë"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Les ronchus évoquent la bronchite chronique et la dilatation des bronches (DDB).",
+    "source": {
+      "page": 7,
+      "extrait": "Ronchus (râles ronflants) Bronchite chronique, dilatation des bronches (DDB)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "auscultation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-024",
+    "type": "multiple",
+    "enonce": "Une asymétrie auscultatoire doit faire évoquer :",
+    "options": [
+      "Un pneumothorax",
+      "Une pleurésie",
+      "Une atélectasie aiguë (corps étranger)",
+      "Une acidose métabolique",
+      "Une anémie aiguë"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Pneumothorax, pleurésie et atélectasie aiguë par corps étranger donnent une asymétrie auscultatoire.",
+    "source": {
+      "page": 7,
+      "extrait": "Pneumothorax, pleurésie, atélectasie aiguë (corps étranger)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "auscultation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-025",
+    "type": "multiple",
+    "enonce": "Une dyspnée avec auscultation pulmonaire normale peut être due à :",
+    "options": [
+      "Une embolie pulmonaire",
+      "Une acidose métabolique",
+      "Une anémie aiguë",
+      "Un asthme avec râles sibilants",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'auscultation peut être normale dans l'embolie pulmonaire, l'acidose métabolique et l'anémie aiguë.",
+    "source": {
+      "page": 7,
+      "extrait": "Auscultation normale Embolie pulmonaire (EP), acidose métabolique, anémie aiguë"
+    },
+    "difficulte": 2,
+    "tags": [
+      "auscultation"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-026",
+    "type": "multiple",
+    "enonce": "Parmi les examens initiaux devant une dyspnée, on trouve :",
+    "options": [
+      "L'oxymétrie ou la gazométrie",
+      "L'électrocardiogramme",
+      "La radiographie du thorax",
+      "La spirométrie (EFR)",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Les quatre examens cités constituent les examens initiaux de 1ère intention.",
+    "source": {
+      "page": 8,
+      "extrait": "Oxymétrie / Gazométrie"
+    },
+    "difficulte": 1,
+    "tags": [
+      "examens complémentaires"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-027",
+    "type": "multiple",
+    "enonce": "L'évaluation clinique initiale d'une dyspnée comprend :",
+    "options": [
+      "Une anamnèse ciblée",
+      "La prise des constantes et de la SpO2",
+      "L'auscultation cardio-pulmonaire",
+      "La recherche de signes de gravité",
+      "Le dosage des D-dimères"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "L'évaluation clinique précède les examens ; les D-dimères appartiennent à la biologie ciblée.",
+    "source": {
+      "page": 8,
+      "extrait": "Recherche de signes de gravité"
+    },
+    "difficulte": 2,
+    "tags": [
+      "examens complémentaires"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-028",
+    "type": "multiple",
+    "enonce": "La biologie ciblée devant une dyspnée comprend :",
+    "options": [
+      "Les D-dimères",
+      "Le BNP ou NT-proBNP",
+      "La NFS",
+      "L'ionogramme",
+      "La glycémie"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "D-dimères, BNP/NT-proBNP, NFS, ionogramme et glycémie composent la biologie ciblée.",
+    "source": {
+      "page": 8,
+      "extrait": "NFS, ionogramme, glycémie"
+    },
+    "difficulte": 2,
+    "tags": [
+      "biomarqueurs"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-029",
+    "type": "unique",
+    "enonce": "D'après le cours, une valeur inférieure à 300 pg/mL permet d'exclure une insuffisance cardiaque pour :",
+    "options": [
+      "Le BNP / NT-proBNP",
+      "Les D-dimères",
+      "La glycémie",
+      "La SpO2",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Un BNP/NT-proBNP inférieur à 300 pg/mL exclut l'insuffisance cardiaque selon le cours.",
+    "source": {
+      "page": 8,
+      "extrait": "BNP / NT-proBNP (exclut IC si < 300 pg/mL)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "biomarqueurs"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-030",
+    "type": "unique",
+    "enonce": "Des D-dimères inférieurs à 500 (seuil du cours) permettent d'exclure :",
+    "options": [
+      "Une insuffisance cardiaque",
+      "Une embolie pulmonaire",
+      "Une BPCO",
+      "Un asthme",
+      "Une pneumonie"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Dans le cours, des D-dimères sous le seuil de 500 excluent l'embolie pulmonaire (EP).",
+    "source": {
+      "page": 8,
+      "extrait": "exclut EP"
+    },
+    "difficulte": 2,
+    "tags": [
+      "biomarqueurs"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-031",
+    "type": "multiple",
+    "enonce": "Concernant les limites du NT-proBNP :",
+    "options": [
+      "Il peut être élevé chez le patient BPCO sans insuffisance cardiaque gauche",
+      "Chez le BPCO, cette élévation peut s'expliquer par une hypertension pulmonaire",
+      "Chez le BPCO, cette élévation peut s'expliquer par une surcharge droite",
+      "Il suffit à lui seul à trancher entre IC et BPCO chez le sujet âgé",
+      "Chez le patient BPCO, il est toujours normal en l'absence d'IC gauche"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Chez le BPCO, l'hypertension pulmonaire et la surcharge droite peuvent élever le NT-proBNP sans IC gauche. Chez le sujet âgé, il faut combiner plusieurs approches.",
+    "source": {
+      "page": 8,
+      "extrait": "le NT-proBNP peut être élevé sans insuffisance cardiaque gauche"
+    },
+    "difficulte": 3,
+    "tags": [
+      "biomarqueurs"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-032",
+    "type": "multiple",
+    "enonce": "Chez le sujet âgé, le chevauchement entre insuffisance cardiaque et BPCO impose de combiner :",
+    "options": [
+      "La clinique",
+      "L'imagerie",
+      "L'échocardiographie",
+      "La spirométrie",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Le cours recommande de combiner clinique, imagerie, échocardiographie et spirométrie.",
+    "source": {
+      "page": 8,
+      "extrait": "combiner clinique, imagerie, échocardiographie et spirométrie"
+    },
+    "difficulte": 3,
+    "tags": [
+      "biomarqueurs"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-033",
+    "type": "multiple",
+    "enonce": "La toux :",
+    "options": [
+      "Est une expulsion brusque et sonore de l'air des poumons",
+      "Est un réflexe de défense des voies aériennes",
+      "Doit être distinguée du hemmage",
+      "Est identique au hemmage, raclement de gorge volontaire",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La toux est un réflexe de défense avec expulsion brusque et sonore d'air. Le hemmage, raclement volontaire, est son diagnostic différentiel.",
+    "source": {
+      "page": 9,
+      "extrait": "à distinguer du hemmage (raclement de gorge volontaire)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "toux"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-034",
+    "type": "unique",
+    "enonce": "Le hemmage désigne :",
+    "options": [
+      "Un rejet de sang",
+      "Un raclement de gorge volontaire",
+      "Un rejet massif de pus",
+      "Une toux bitonale",
+      "Une expectoration mousseuse"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Le hemmage est un raclement de gorge volontaire ; le rejet de sang correspond à l'hémoptysie.",
+    "source": {
+      "page": 9,
+      "extrait": "hemmage (raclement de gorge volontaire)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "toux"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-035",
+    "type": "multiple",
+    "enonce": "Concernant les récepteurs de la toux :",
+    "options": [
+      "Ils sont mécaniques et chimiques",
+      "Ils siègent dans les voies aériennes",
+      "Ils siègent dans la sphère ORL",
+      "Ils siègent dans la sphère digestive",
+      "Ils sont uniquement chimiques"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Les récepteurs de la toux sont mécaniques et chimiques, situés dans les voies aériennes, la sphère ORL et la sphère digestive.",
+    "source": {
+      "page": 9,
+      "extrait": "Mécaniques et chimiques"
+    },
+    "difficulte": 2,
+    "tags": [
+      "arc réflexe"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-036",
+    "type": "multiple",
+    "enonce": "Les voies afférentes de l'arc réflexe de la toux empruntent :",
+    "options": [
+      "Le nerf vague (X)",
+      "Le nerf laryngé supérieur",
+      "Le nerf phrénique",
+      "Les nerfs intercostaux",
+      "Le nerf récurrent"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "L'afférence passe par le nerf vague (X) et le laryngé supérieur ; phrénique, intercostaux et récurrent sont des voies efférentes.",
+    "source": {
+      "page": 9,
+      "extrait": "Afférence : nerf vague (X), laryngé"
+    },
+    "difficulte": 2,
+    "tags": [
+      "arc réflexe"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-037",
+    "type": "multiple",
+    "enonce": "Les voies efférentes de l'arc réflexe de la toux comprennent :",
+    "options": [
+      "Le nerf phrénique",
+      "Les nerfs intercostaux",
+      "Le nerf récurrent",
+      "Le nerf laryngé supérieur",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'efférence est assurée par le phrénique, les intercostaux et le récurrent. Le laryngé supérieur est afférent.",
+    "source": {
+      "page": 9,
+      "extrait": "Efférence : phrénique, intercostaux,"
+    },
+    "difficulte": 2,
+    "tags": [
+      "arc réflexe"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-038",
+    "type": "unique",
+    "enonce": "Une toux subaiguë dure :",
+    "options": [
+      "Moins de 3 semaines",
+      "De 3 à 8 semaines",
+      "De 8 à 12 semaines",
+      "Plus de 8 semaines",
+      "Plus de 3 mois"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La toux est aiguë avant 3 semaines, subaiguë de 3 à 8 semaines et chronique au-delà de 8 semaines.",
+    "source": {
+      "page": 9,
+      "extrait": "Toux subaiguë : 3 à 8 semaines"
+    },
+    "difficulte": 1,
+    "tags": [
+      "durée"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-039",
+    "type": "multiple",
+    "enonce": "Concernant la classification de la toux selon sa durée :",
+    "options": [
+      "La toux aiguë dure moins de 3 semaines",
+      "La toux chronique dure plus de 8 semaines",
+      "La toux subaiguë dure de 3 à 8 semaines",
+      "La toux chronique dure plus de 3 semaines",
+      "La toux aiguë dure moins de 8 semaines"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les bornes du cours sont 3 semaines et 8 semaines.",
+    "source": {
+      "page": 9,
+      "extrait": "Toux chronique : > 8 semaines"
+    },
+    "difficulte": 1,
+    "tags": [
+      "durée"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-040",
+    "type": "multiple",
+    "enonce": "Une toux matinale évoque, d'après le cours :",
+    "options": [
+      "Une dilatation des bronches",
+      "Une bronchite chronique",
+      "Un reflux gastro-œsophagien",
+      "Un asthme",
+      "Un OAP"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "La toux matinale évoque la DDB et la bronchite chronique ; le RGO, l'asthme et l'OAP donnent plutôt une toux nocturne.",
+    "source": {
+      "page": 10,
+      "extrait": "Horaire : matinale (DDB, bronchite chronique) vs nocturne (RGO, asthme, OAP)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "caractères de la toux"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-041",
+    "type": "multiple",
+    "enonce": "Une toux nocturne évoque, d'après le cours :",
+    "options": [
+      "Un reflux gastro-œsophagien",
+      "Un asthme",
+      "Un œdème aigu du poumon",
+      "Une dilatation des bronches",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "RGO, asthme et OAP sont les causes citées de toux nocturne ; la DDB donne une toux matinale.",
+    "source": {
+      "page": 10,
+      "extrait": "nocturne (RGO, asthme, OAP)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "caractères de la toux"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-042",
+    "type": "unique",
+    "enonce": "Une toux bitonale évoque :",
+    "options": [
+      "Une atteinte du larynx avec toux aboyante",
+      "Une paralysie récurrentielle",
+      "Un reflux gastro-œsophagien",
+      "Une pneumonie",
+      "Une pleurésie"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "La toux bitonale traduit une paralysie récurrentielle ; la toux rauque ou aboyante oriente vers le larynx.",
+    "source": {
+      "page": 10,
+      "extrait": "bitonale (paralysie récurrentielle)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "tonalité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-043",
+    "type": "unique",
+    "enonce": "Une toux rauque ou aboyante oriente vers une atteinte :",
+    "options": [
+      "Du larynx",
+      "De la plèvre",
+      "Du parenchyme pulmonaire",
+      "Du diaphragme",
+      "De l'œsophage"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Dans le cours, la tonalité rauque ou aboyante est rapportée au larynx.",
+    "source": {
+      "page": 10,
+      "extrait": "rauque/aboyante (larynx)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "tonalité"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-044",
+    "type": "multiple",
+    "enonce": "Parmi les caractères sémiologiques de la toux à préciser figurent :",
+    "options": [
+      "La productivité (sèche ou grasse)",
+      "L'horaire",
+      "La tonalité (coqueluchoïde, rauque, bitonale, émétisante)",
+      "Une toux grasse s'accompagne d'expectoration",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Productivité, horaire et tonalité sont les caractères à préciser ; la toux grasse est une toux avec expectoration.",
+    "source": {
+      "page": 10,
+      "extrait": "Productivité : toux sèche (non productive) vs toux grasse (avec expectoration)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "caractères de la toux"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-045",
+    "type": "multiple",
+    "enonce": "Devant une toux, les signes d'alerte imposant un bilan rapide sont :",
+    "options": [
+      "L'hémoptysie",
+      "L'altération de l'état général",
+      "Un syndrome infectieux marqué",
+      "La modification de la toux chez un patient fumeur",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Hémoptysie, AEG ou syndrome infectieux marqué, apparition ou modification de la toux chez un fumeur sont des signes d'alerte.",
+    "source": {
+      "page": 10,
+      "extrait": "Apparition ou modification de la toux chez un patient fumeur."
+    },
+    "difficulte": 1,
+    "tags": [
+      "signes d'alerte"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-046",
+    "type": "multiple",
+    "enonce": "Les signes associés à une toux qui doivent alerter comprennent :",
+    "options": [
+      "Une dysphonie",
+      "Une dysphagie",
+      "Des fausses routes",
+      "Une dyspnée importante",
+      "Un simple hemmage"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Dysphonie, dysphagie, fausses routes ou dyspnée importante associées imposent un bilan rapide.",
+    "source": {
+      "page": 10,
+      "extrait": "Dysphonie, dysphagie, fausses routes ou dyspnée importante associée."
+    },
+    "difficulte": 2,
+    "tags": [
+      "signes d'alerte"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-047",
+    "type": "multiple",
+    "enonce": "Parmi les étiologies d'une toux aiguë, on retient :",
+    "options": [
+      "Une rhinopharyngite",
+      "Une bronchite aiguë",
+      "Une pneumonie",
+      "L'inhalation d'un corps étranger",
+      "Une exacerbation d'asthme ou de BPCO"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "Les cinq situations figurent parmi les étiologies aiguës (moins de 3 semaines).",
+    "source": {
+      "page": 11,
+      "extrait": "Infections basses (bronchite aiguë, pneumonie)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "étiologies"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-048",
+    "type": "multiple",
+    "enonce": "Les médicaments cités comme cause de toux chronique sont :",
+    "options": [
+      "Les inhibiteurs de l'enzyme de conversion",
+      "Les gliptines",
+      "Les antitussifs opiacés",
+      "Les mucomodificateurs",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le cours cite les IEC et les gliptines parmi les causes médicamenteuses de toux chronique.",
+    "source": {
+      "page": 11,
+      "extrait": "IEC (inhibiteurs de l'enzyme de conversion), gliptines"
+    },
+    "difficulte": 3,
+    "tags": [
+      "étiologies"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-049",
+    "type": "multiple",
+    "enonce": "Parmi les étiologies d'une toux chronique, on cite :",
+    "options": [
+      "Le syndrome de toux des voies aériennes supérieures",
+      "Le cancer bronchique",
+      "La pneumopathie interstitielle diffuse (PID)",
+      "Le syndrome d'apnées du sommeil (SAOS)",
+      "La toux psychogène"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "explication": "STOVAS, cancer bronchique, PID, SAOS et toux psychogène figurent dans la colonne des étiologies chroniques.",
+    "source": {
+      "page": 11,
+      "extrait": "Cancer bronchique, PID, ICG, SAOS, toux psychogène"
+    },
+    "difficulte": 3,
+    "tags": [
+      "étiologies"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-050",
+    "type": "multiple",
+    "enonce": "Les causes citées à la fois dans les étiologies aiguës et chroniques de la toux sont :",
+    "options": [
+      "Le reflux gastro-œsophagien",
+      "L'insuffisance cardiaque gauche",
+      "Le pneumothorax",
+      "L'inhalation d'un corps étranger",
+      "Les gliptines"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "Le RGO et l'ICG apparaissent dans les deux colonnes. Pneumothorax et corps étranger sont des causes aiguës ; les gliptines une cause chronique.",
+    "source": {
+      "page": 11,
+      "extrait": "RGO ; plus rarement : ICG, embolie pulmonaire,"
+    },
+    "difficulte": 3,
+    "tags": [
+      "étiologies"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-051",
+    "type": "unique",
+    "enonce": "Une toux d'installation brutale, dans un contexte évocateur, doit faire penser à :",
+    "options": [
+      "L'inhalation d'un corps étranger",
+      "Un syndrome d'apnées du sommeil",
+      "Une toux psychogène",
+      "Une pneumopathie interstitielle diffuse",
+      "Une prise de gliptines"
+    ],
+    "correctes": [
+      0
+    ],
+    "explication": "Le cours associe le contexte brutal à l'inhalation de corps étranger.",
+    "source": {
+      "page": 11,
+      "extrait": "Inhalation de corps étranger (contexte brutal)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "étiologies"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-052",
+    "type": "multiple",
+    "enonce": "Les complications mécaniques de la toux comprennent :",
+    "options": [
+      "Des fractures de côtes",
+      "Une incontinence urinaire",
+      "Une hernie",
+      "Une paralysie récurrentielle",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Fractures de côtes, incontinence urinaire (2/3 des femmes) et hernie sont les complications mécaniques citées.",
+    "source": {
+      "page": 12,
+      "extrait": "Complications mécaniques : fractures de côtes, incontinence urinaire (2/3 des femmes), hernie."
+    },
+    "difficulte": 2,
+    "tags": [
+      "complications"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-053",
+    "type": "multiple",
+    "enonce": "Les retentissements possibles de la toux sont :",
+    "options": [
+      "Un handicap social important",
+      "L'anxiété et la dépression",
+      "Une toux insomniante",
+      "L'asthénie et les céphalées",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Impact psychosocial, troubles du sommeil, asthénie et céphalées sont des complications de la toux.",
+    "source": {
+      "page": 12,
+      "extrait": "Impact psychosocial : handicap social important, anxiété, dépression."
+    },
+    "difficulte": 1,
+    "tags": [
+      "complications"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-054",
+    "type": "multiple",
+    "enonce": "Concernant les règles thérapeutiques de la toux :",
+    "options": [
+      "Le traitement étiologique passe avant tout",
+      "Il faut arrêter le tabagisme actif ou passif",
+      "Il faut arrêter les traitements inducteurs comme les IEC",
+      "Une toux sèche invalidante peut être traitée par antitussifs sur une courte durée",
+      "Une toux grasse doit être bloquée par un antitussif"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "On supprime d'abord la cause ; les antitussifs sont réservés à la toux sèche invalidante, sur une courte durée. La toux grasse doit être respectée.",
+    "source": {
+      "page": 12,
+      "extrait": "antitussifs (opiacés ou non opiacés) sur une courte durée si invalidante"
+    },
+    "difficulte": 2,
+    "tags": [
+      "traitement"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-055",
+    "type": "multiple",
+    "enonce": "Devant une toux grasse, on peut recourir à :",
+    "options": [
+      "La kinésithérapie respiratoire",
+      "Des mucomodificateurs",
+      "Des antitussifs opiacés",
+      "Des antitussifs non opiacés",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "La toux grasse se respecte : kinésithérapie respiratoire et mucomodificateurs. La toux productive contre-indique les antitussifs.",
+    "source": {
+      "page": 12,
+      "extrait": "Toux grasse : respecter la toux (kinésithérapie respiratoire, mucomodificateurs)."
+    },
+    "difficulte": 2,
+    "tags": [
+      "traitement"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-056",
+    "type": "multiple",
+    "enonce": "Les contre-indications absolues des antitussifs sont :",
+    "options": [
+      "La toux productive",
+      "Le petit enfant",
+      "Le vieillard",
+      "L'insuffisance respiratoire chronique",
+      "La toux sèche invalidante"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Toux productive, petit enfant, vieillard et insuffisance respiratoire chronique contre-indiquent les antitussifs ; la toux sèche invalidante est au contraire leur indication.",
+    "source": {
+      "page": 12,
+      "extrait": "toux productive, petit enfant, vieillard, insuffisance respiratoire chronique"
+    },
+    "difficulte": 2,
+    "tags": [
+      "contre-indications"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-057",
+    "type": "multiple",
+    "enonce": "L'expectoration :",
+    "options": [
+      "Est une expulsion par la bouche",
+      "Survient lors d'un effort de toux",
+      "Concerne des produits pathologiques bronchopulmonaires",
+      "Est un raclement de gorge volontaire",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'expectoration est le rejet par la bouche, lors d'un effort de toux, de produits pathologiques bronchopulmonaires. Le raclement volontaire est le hemmage.",
+    "source": {
+      "page": 13,
+      "extrait": "lors d'un effort de toux, de produits pathologiques bronchopulmonaires"
+    },
+    "difficulte": 1,
+    "tags": [
+      "expectoration"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-058",
+    "type": "multiple",
+    "enonce": "Concernant la physiologie du mucus bronchique :",
+    "options": [
+      "Sa production est d'environ 100 mL par jour",
+      "Il contient environ 95 % d'eau",
+      "Il est sécrété par les glandes bronchiques",
+      "Il est drainé par les cils vibratiles",
+      "Il contient environ 95 % de substances solides"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Le mucus (environ 100 mL par jour) comporte 95 % d'eau et 5 % de solide ; il est sécrété par les glandes bronchiques et drainé par les cils vibratiles.",
+    "source": {
+      "page": 13,
+      "extrait": "~100 mL/jour (95 % eau, 5 % solide), sécrété par glandes bronchiques"
+    },
+    "difficulte": 2,
+    "tags": [
+      "mucus"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-059",
+    "type": "multiple",
+    "enonce": "Pour le recueil de l'expectoration :",
+    "options": [
+      "L'examen est quotidien, dans un verre gradué",
+      "Chez l'enfant de moins de 12 ans, on peut recourir au tubage gastrique à jeun",
+      "Le tubage gastrique se justifie car l'enfant déglutit",
+      "Le tubage gastrique chez l'enfant se fait après un repas",
+      "L'examen se fait une seule fois par semaine"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "On examine quotidiennement les crachats dans un verre gradué ; chez l'enfant de moins de 12 ans, qui déglutit, on pratique un tubage gastrique à jeun.",
+    "source": {
+      "page": 13,
+      "extrait": "tubage gastrique à jeun chez l'enfant < 12 ans (qui déglutit)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "recueil"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-060",
+    "type": "multiple",
+    "enonce": "L'analyse sémiologique d'une expectoration précise :",
+    "options": [
+      "L'abondance",
+      "L'horaire",
+      "La couleur et la transparence",
+      "L'odeur",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Abondance, horaire, couleur, transparence et odeur sont les critères d'analyse au lit du patient.",
+    "source": {
+      "page": 13,
+      "extrait": "De quelques mL à > 200 mL/24h ; horaire matinal"
+    },
+    "difficulte": 2,
+    "tags": [
+      "critères d'analyse"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-061",
+    "type": "multiple",
+    "enonce": "Concernant les caractères de l'expectoration :",
+    "options": [
+      "Un aspect blanchâtre correspond à une expectoration muqueuse",
+      "Une couleur jaune correspond à une expectoration purulente",
+      "Une odeur fétide évoque des germes anaérobies",
+      "L'horaire matinal est appelé « toilette des bronches »",
+      "Un aspect blanchâtre correspond à une expectoration purulente"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "Blanchâtre signifie muqueuse, jaune signifie purulente ; la fétidité évoque les anaérobies et l'expectoration matinale est la « toilette des bronches ».",
+    "source": {
+      "page": 13,
+      "extrait": "Blanchâtre (muqueuse), jaune (purulente)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "critères d'analyse"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-062",
+    "type": "multiple",
+    "enonce": "L'expectoration muqueuse :",
+    "options": [
+      "Est transparente, visqueuse et filante",
+      "Peut prendre l'aspect de crachats perlés",
+      "S'observe dans la crise d'asthme",
+      "S'observe dans la bronchite chronique non surinfectée",
+      "Est fluide, mousseuse et teintée rose-saumon"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "L'expectoration muqueuse est transparente, visqueuse et filante (crachats perlés) ; l'aspect rose-saumon mousseux est celui de l'expectoration séreuse.",
+    "source": {
+      "page": 14,
+      "extrait": "Transparente, visqueuse, filante (crachats perlés)"
+    },
+    "difficulte": 1,
+    "tags": [
+      "types d'expectoration"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-063",
+    "type": "unique",
+    "enonce": "Une expectoration fluide, mousseuse, teintée rose-saumon est pathognomonique :",
+    "options": [
+      "D'un abcès du poumon",
+      "D'un œdème aigu du poumon",
+      "D'une crise d'asthme",
+      "D'une pneumonie",
+      "D'un abcès amibien"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Cet aspect définit l'expectoration séreuse, pathognomonique de l'OAP.",
+    "source": {
+      "page": 14,
+      "extrait": "Fluide, mousseuse, teintée rose-saumon"
+    },
+    "difficulte": 1,
+    "tags": [
+      "types d'expectoration"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-064",
+    "type": "multiple",
+    "enonce": "L'expectoration purulente :",
+    "options": [
+      "Est faite de pus franc jaune",
+      "Peut être inodore ou putride",
+      "Une odeur putride évoque des anaérobies",
+      "Oriente vers une suppuration pulmonaire (abcès du poumon)",
+      "Est caractéristique de la crise d'asthme"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "L'expectoration purulente est un pus franc jaune, inodore ou putride (anaérobies), évocateur d'une suppuration pulmonaire.",
+    "source": {
+      "page": 14,
+      "extrait": "Pus franc jaune, inodore ou putride (anaérobies)"
+    },
+    "difficulte": 2,
+    "tags": [
+      "types d'expectoration"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-065",
+    "type": "multiple",
+    "enonce": "Concernant l'expectoration muco-purulente :",
+    "options": [
+      "Elle associe une expectoration muqueuse et du pus",
+      "Au-delà de 150 à 200 mL par jour, on parle de bronchorrhée",
+      "La bronchorrhée comporte 4 couches",
+      "Elle oriente vers la dilatation des bronches ou la bronchite chronique",
+      "Elle est pathognomonique de l'œdème aigu du poumon"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La muco-purulente mêle mucus et pus ; très abondante, elle réalise une bronchorrhée à 4 couches. Elle évoque la DDB ou la bronchite chronique.",
+    "source": {
+      "page": 14,
+      "extrait": "si > 150–200 mL/j : bronchorrhée (4"
+    },
+    "difficulte": 3,
+    "tags": [
+      "types d'expectoration"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-066",
+    "type": "multiple",
+    "enonce": "Une expectoration hémoptoïque peut évoquer :",
+    "options": [
+      "Une tuberculose",
+      "Une dilatation des bronches",
+      "Un cancer bronchopulmonaire",
+      "Une crise d'asthme",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "L'expectoration teintée de sang (hémoptysie de petite abondance) oriente vers la tuberculose, la DDB ou le cancer bronchopulmonaire.",
+    "source": {
+      "page": 14,
+      "extrait": "Tuberculose, DDB, cancer bronchopulmonaire"
+    },
+    "difficulte": 2,
+    "tags": [
+      "types d'expectoration"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-067",
+    "type": "unique",
+    "enonce": "Des crachats rouillés (rouge brique à J3–J4) évoquent :",
+    "options": [
+      "Un abcès amibien",
+      "Une pneumonie",
+      "Un œdème aigu du poumon",
+      "Une crise d'asthme",
+      "Un kyste hydatique"
+    ],
+    "correctes": [
+      1
+    ],
+    "explication": "Les crachats rouillés sont pathognomoniques de la pneumonie.",
+    "source": {
+      "page": 14,
+      "extrait": "Crachats rouillés (rouge brique à J3–J4) : pneumonie"
+    },
+    "difficulte": 2,
+    "tags": [
+      "aspects pathognomoniques"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-068",
+    "type": "unique",
+    "enonce": "Des crachats marron chocolat orientent vers :",
+    "options": [
+      "Une pneumonie",
+      "Une tuberculose",
+      "Un abcès amibien",
+      "Une dilatation des bronches",
+      "Une pleurésie purulente"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "Les crachats marron chocolat sont caractéristiques de l'abcès amibien.",
+    "source": {
+      "page": 14,
+      "extrait": "Crachats marron chocolat : abcès amibien"
+    },
+    "difficulte": 2,
+    "tags": [
+      "aspects pathognomoniques"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-069",
+    "type": "multiple",
+    "enonce": "La vomique :",
+    "options": [
+      "Est un rejet brutal et souvent massif",
+      "Se fait par la bouche",
+      "Peut être faite de pus",
+      "Peut être faite de liquide ayant pénétré par effraction dans les bronches",
+      "Toutes les propositions sont fausses"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La vomique est le rejet brutal, souvent massif, par la bouche de pus ou de liquide ayant fait effraction dans les bronches.",
+    "source": {
+      "page": 15,
+      "extrait": "rejet brutal et souvent massif par la bouche de pus ou de liquide"
+    },
+    "difficulte": 1,
+    "tags": [
+      "vomique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-070",
+    "type": "multiple",
+    "enonce": "La vomique purulente :",
+    "options": [
+      "Peut être massive, fractionnée ou masquée",
+      "Peut être due à un abcès du poumon",
+      "Peut être due à une pleurésie purulente",
+      "Peut être due à un abcès sous-phrénique",
+      "Est un liquide clair, limpide, de saveur salée"
+    ],
+    "correctes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explication": "La vomique purulente est un rejet de pus franc ; le liquide clair et salé correspond à la vomique « eau de roche ».",
+    "source": {
+      "page": 15,
+      "extrait": "abcès du poumon, pleurésie purulente,"
+    },
+    "difficulte": 2,
+    "tags": [
+      "vomique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-071",
+    "type": "unique",
+    "enonce": "Une vomique « eau de roche », claire et de saveur salée, évoque :",
+    "options": [
+      "Un abcès sous-phrénique",
+      "Une pleurésie purulente",
+      "La rupture d'un kyste hydatique pulmonaire dans les bronches",
+      "Un abcès du poumon",
+      "Un œdème aigu du poumon"
+    ],
+    "correctes": [
+      2
+    ],
+    "explication": "La vomique « eau de roche » traduit la rupture d'un kyste hydatique pulmonaire dans les bronches.",
+    "source": {
+      "page": 15,
+      "extrait": "rupture d'un kyste hydatique pulmonaire dans"
+    },
+    "difficulte": 1,
+    "tags": [
+      "vomique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-072",
+    "type": "multiple",
+    "enonce": "Concernant le croisement des courbes en phase de foyer ouvert :",
+    "options": [
+      "La phase de rétention associe expectoration faible et fièvre",
+      "La phase de détersion associe vomique et défervescence",
+      "Les courbes d'expectoration et de fièvre se croisent",
+      "La phase de rétention associe vomique et défervescence",
+      "La phase de détersion associe expectoration faible et fièvre"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Les phases de rétention (expectoration faible, fièvre) alternent avec des phases de détersion (vomique, défervescence), d'où le croisement des courbes.",
+    "source": {
+      "page": 15,
+      "extrait": "les courbes"
+    },
+    "difficulte": 3,
+    "tags": [
+      "vomique"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-073",
+    "type": "multiple",
+    "enonce": "Les 4 réflexes essentiels du pharmacien face aux symptômes respiratoires comprennent :",
+    "options": [
+      "Repérer l'urgence",
+      "Dépister la iatrogénie",
+      "Sécuriser la délivrance",
+      "Orienter la chronicité",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Repérer l'urgence, dépister la iatrogénie, sécuriser la délivrance et orienter la chronicité sont les quatre réflexes.",
+    "source": {
+      "page": 16,
+      "extrait": "4 réflexes essentiels à l'officine et à l'hôpital"
+    },
+    "difficulte": 1,
+    "tags": [
+      "rôle du pharmacien"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-074",
+    "type": "multiple",
+    "enonce": "Devant toute toux chronique persistante, le pharmacien recherche systématiquement une prise :",
+    "options": [
+      "D'inhibiteurs de l'enzyme de conversion",
+      "De gliptines",
+      "De mucomodificateurs",
+      "D'antitussifs opiacés",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1
+    ],
+    "explication": "La recherche d'une iatrogénie porte sur les IEC et les gliptines.",
+    "source": {
+      "page": 16,
+      "extrait": "prise d'IEC ou de"
+    },
+    "difficulte": 2,
+    "tags": [
+      "rôle du pharmacien"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-075",
+    "type": "multiple",
+    "enonce": "Le pharmacien ne doit pas délivrer d'antitussif :",
+    "options": [
+      "En cas de toux grasse",
+      "Chez le petit enfant",
+      "Chez le sujet âgé",
+      "Chez l'insuffisant respiratoire chronique",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "La délivrance d'antitussif est exclue dans ces quatre situations.",
+    "source": {
+      "page": 16,
+      "extrait": "Ne jamais délivrer d'antitussif en cas de toux grasse"
+    },
+    "difficulte": 2,
+    "tags": [
+      "rôle du pharmacien"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-076",
+    "type": "multiple",
+    "enonce": "Le pharmacien adresse le patient vers un avis médical devant :",
+    "options": [
+      "Une toux durant plus de 8 semaines",
+      "Toute modification de la toux chez un fumeur",
+      "Toute dyspnée inexpliquée",
+      "Une toux de moins de 3 semaines sans aucun signe de gravité ni d'alerte",
+      "Aucune réponse n'est juste"
+    ],
+    "correctes": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Le cours demande d'orienter toute toux de plus de 8 semaines, toute modification de la toux chez un fumeur et toute dyspnée inexpliquée.",
+    "source": {
+      "page": 16,
+      "extrait": "toute modification de toux chez un fumeur"
+    },
+    "difficulte": 2,
+    "tags": [
+      "rôle du pharmacien"
+    ],
+    "origine": "genere"
+  },
+  {
+    "id": "semiologie/13-dyspnee-toux-expectoration/qcm-077",
+    "type": "multiple",
+    "enonce": "Parmi les messages clés du cours :",
+    "options": [
+      "La dyspnée associe une gêne subjective et des signes objectifs",
+      "L'auscultation et les biomarqueurs aident à distinguer les causes cardiaques et pulmonaires",
+      "La toux grasse est un réflexe de défense à respecter",
+      "L'expectoration et la vomique sont toujours pathologiques",
+      "Toutes les propositions sont correctes"
+    ],
+    "correctes": [
+      4
+    ],
+    "explication": "Ces quatre affirmations reprennent les messages clés de la dernière diapositive.",
+    "source": {
+      "page": 17,
+      "extrait": "Expectoration et vomique : toujours pathologiques"
+    },
+    "difficulte": 2,
+    "tags": [
+      "messages clés"
+    ],
+    "origine": "genere"
+  }
+]
