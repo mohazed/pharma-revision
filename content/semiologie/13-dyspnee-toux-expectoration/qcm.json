@@ -420,7 +420,7 @@
   {
     "id": "semiologie/13-dyspnee-toux-expectoration/qcm-017",
     "type": "multiple",
-    "enonce": "Devant une dyspnée aiguë, les paramètres vitaux suivants sont des signes de gravité :",
+    "enonce": "Devant une dyspnée aiguë, les paramètres vitaux suivants sont, selon le cours, des signes de gravité :",
     "options": [
       "Une fréquence respiratoire supérieure à 30 par minute",
       "Une fréquence respiratoire inférieure à 10 par minute",
@@ -927,7 +927,7 @@
   {
     "id": "semiologie/13-dyspnee-toux-expectoration/qcm-036",
     "type": "multiple",
-    "enonce": "Les voies afférentes de l'arc réflexe de la toux empruntent :",
+    "enonce": "Selon le cours, les voies afférentes de l'arc réflexe de la toux empruntent :",
     "options": [
       "Le nerf vague (X)",
       "Le nerf laryngé supérieur",
@@ -942,7 +942,7 @@
     "explication": "L'afférence passe par le nerf vague (X) et le laryngé supérieur ; phrénique, intercostaux et récurrent sont des voies efférentes.",
     "source": {
       "page": 9,
-      "extrait": "Afférence : nerf vague (X), laryngé"
+      "extrait": "Afférence : nerf vague (X), laryngé sup."
     },
     "difficulte": 2,
     "tags": [
@@ -953,7 +953,7 @@
   {
     "id": "semiologie/13-dyspnee-toux-expectoration/qcm-037",
     "type": "multiple",
-    "enonce": "Les voies efférentes de l'arc réflexe de la toux comprennent :",
+    "enonce": "Selon le cours, les voies efférentes de l'arc réflexe de la toux comprennent :",
     "options": [
       "Le nerf phrénique",
       "Les nerfs intercostaux",
@@ -969,7 +969,7 @@
     "explication": "L'efférence est assurée par le phrénique, les intercostaux et le récurrent. Le laryngé supérieur est afférent.",
     "source": {
       "page": 9,
-      "extrait": "Efférence : phrénique, intercostaux,"
+      "extrait": "Efférence : phrénique, intercostaux, récurrent"
     },
     "difficulte": 2,
     "tags": [
@@ -1087,7 +1087,7 @@
     "type": "unique",
     "enonce": "Une toux bitonale évoque :",
     "options": [
-      "Une atteinte du larynx avec toux aboyante",
+      "Une pneumopathie interstitielle diffuse",
       "Une paralysie récurrentielle",
       "Un reflux gastro-œsophagien",
       "Une pneumonie",
@@ -1140,13 +1140,15 @@
       "La productivité (sèche ou grasse)",
       "L'horaire",
       "La tonalité (coqueluchoïde, rauque, bitonale, émétisante)",
-      "Une toux grasse s'accompagne d'expectoration",
+      "Le stade de la classification NYHA",
       "Toutes les propositions sont correctes"
     ],
     "correctes": [
-      4
+      0,
+      1,
+      2
     ],
-    "explication": "Productivité, horaire et tonalité sont les caractères à préciser ; la toux grasse est une toux avec expectoration.",
+    "explication": "Productivité, horaire et tonalité sont les caractères sémiologiques de la toux à préciser ; la classification NYHA concerne l'intensité de la dyspnée.",
     "source": {
       "page": 10,
       "extrait": "Productivité : toux sèche (non productive) vs toux grasse (avec expectoration)."
@@ -1312,7 +1314,7 @@
     "explication": "Le RGO et l'ICG apparaissent dans les deux colonnes. Pneumothorax et corps étranger sont des causes aiguës ; les gliptines une cause chronique.",
     "source": {
       "page": 11,
-      "extrait": "RGO ; plus rarement : ICG, embolie pulmonaire,"
+      "extrait": "RGO ; plus rarement : ICG, embolie pulmonaire, pneumothorax"
     },
     "difficulte": 3,
     "tags": [
@@ -1715,7 +1717,7 @@
     "explication": "La muco-purulente mêle mucus et pus ; très abondante, elle réalise une bronchorrhée à 4 couches. Elle évoque la DDB ou la bronchite chronique.",
     "source": {
       "page": 14,
-      "extrait": "si > 150–200 mL/j : bronchorrhée (4"
+      "extrait": "si > 150–200 mL/j : bronchorrhée (4 couches)"
     },
     "difficulte": 3,
     "tags": [
@@ -1900,7 +1902,7 @@
     "explication": "Les phases de rétention (expectoration faible, fièvre) alternent avec des phases de détersion (vomique, défervescence), d'où le croisement des courbes.",
     "source": {
       "page": 15,
-      "extrait": "les courbes"
+      "extrait": "les courbes d'expectoration et de fièvre se croisent"
     },
     "difficulte": 3,
     "tags": [
@@ -1951,7 +1953,7 @@
     "explication": "La recherche d'une iatrogénie porte sur les IEC et les gliptines.",
     "source": {
       "page": 16,
-      "extrait": "prise d'IEC ou de"
+      "extrait": "prise d'IEC ou de gliptines"
     },
     "difficulte": 2,
     "tags": [

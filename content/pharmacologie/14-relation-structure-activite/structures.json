@@ -3,7 +3,7 @@
     "id": "pharmacologie/14-relation-structure-activite/struct-001",
     "nom": "Adrénaline",
     "smiles": "CNCC(O)c1ccc(O)c(O)c1",
-    "classe": "Catécholamine",
+    "classe": "Molécule de départ",
     "question": "Quelle modification de l'adrénaline conduit à la noradrénaline selon le cours ?",
     "options": [
       "Suppression du méthyle sur l'azote",
@@ -21,7 +21,7 @@
     "id": "pharmacologie/14-relation-structure-activite/struct-002",
     "nom": "Isoprénaline",
     "smiles": "CC(C)NCC(O)c1ccc(O)c(O)c1",
-    "classe": "Catécholamine à activité β accrue",
+    "classe": "Dérivé de l'adrénaline à activité β accrue",
     "question": "Quel substituant sur l'azote caractérise l'isoprénaline ?",
     "options": [
       "Isopropyle",
@@ -39,7 +39,7 @@
     "id": "pharmacologie/14-relation-structure-activite/struct-003",
     "nom": "Dopamine",
     "smiles": "NCCc1ccc(O)c(O)c1",
-    "classe": "Catécholamine",
+    "classe": "Dérivé de l'adrénaline",
     "question": "Selon le cours, quelle est la caractéristique de la dopamine ?",
     "options": [
       "Elle traverse mal la barrière hémato-encéphalique",
@@ -129,7 +129,7 @@
     "id": "pharmacologie/14-relation-structure-activite/struct-008",
     "nom": "Tolbutamide",
     "smiles": "CCCCNC(=O)NS(=O)(=O)c1ccc(C)cc1",
-    "classe": "Sulfonylurée antidiabétique",
+    "classe": "Sulfamide antidiabétique",
     "question": "Quel effet est absent chez le tolbutamide par rapport à la carbutamide ?",
     "options": [
       "L'effet antibiotique",
@@ -184,18 +184,18 @@
     "nom": "Morphine",
     "smiles": "CN1CCC23c4c5ccc(O)c4OC2C(O)C=CC3C1C5",
     "classe": "Alcaloïde opiacé",
-    "question": "Quelle modification sur la morphine diminue l'activité antalgique selon le cours ?",
+    "question": "Selon le cours, quelle modification de la morphine la rend antagoniste pur ?",
     "options": [
-      "Clivage du pont O entre C4 et C5",
       "Modification sur l'azote",
-      "Substitution R1 = OCH₃",
+      "Clivage du pont O entre C4 et C5",
+      "Remplacement de R1 (OH) par OCH₃",
       "Aucune modification",
-      "Ajout d'un isopropyle"
+      "Ajout d'un groupement acétyle"
     ],
     "correctes": [
       0
     ],
-    "explication": "Clivage du pont O entre C4 et C5 : diminution de l'activité antalgique ; modification sur l'azote : antagoniste pur."
+    "explication": "Modification sur l'azote : antagoniste pur. Le clivage du pont O entre C4 et C5 diminue l'activité antalgique ; R1 = OCH₃ correspond à la codéine."
   },
   {
     "id": "pharmacologie/14-relation-structure-activite/struct-012",
