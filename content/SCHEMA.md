@@ -123,3 +123,4 @@ Glossary files: one per agent, `glossaire/<module>.json` (or `<module>-a.json` /
 4. French with correct accents and medical terminology.
 5. Volume target per course: QCM 30–100+ (scale with course length), flashcards 20–60, 1 fiche, 2–5 cas cliniques where clinically relevant, calculs where the course has formulas, structures for chimie thérapeutique/pharmacognosie when certain, 1–3 tableaux, 2–6 mnémos, glossary terms.
 6. Validate every file with `node scripts/validate-content.mjs` before finishing.
+7. **Ne jamais désigner une proposition par sa lettre** dans `explication`, `enonce` ou les propositions (écrire « la proposition sur la diffusion facilitée est fausse », pas « la proposition c est fausse ») : l’ordre des propositions est mélangé à l’affichage (`src/lib/melange.ts`). Une question qui cite des lettres n’est pas mélangée. Les propositions « Toutes les propositions sont… » / « Aucune réponse n’est juste » restent en dernière position.

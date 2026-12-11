@@ -4,6 +4,7 @@ import type { IndexDonnees, Qcm } from "../../lib/types";
 import { chargerIndex, chargerQuestions, trouverCours } from "../../lib/donnees";
 import { noterQuestion, surVingt, arrondi } from "../../lib/scoring";
 import { duree, lettre, nombre } from "../../lib/format";
+import { ordreAffichage, positionsBonnes } from "../../lib/melange";
 import { enregistrerReponse, getProgression, modifier, nouvelId, type Resultat, type Session } from "../../lib/store";
 import { estModeExamen, LIBELLES_MODE } from "../../lib/session";
 import { evenement } from "../../lib/evenements";
@@ -174,7 +175,8 @@ function Lecteur() {
       const idx = "abcde".indexOf(k) >= 0 ? "abcde".indexOf(k) : "12345".indexOf(k);
       if (idx >= 0 && k.length === 1) {
         e.preventDefault();
-        basculer(idx);
+        // idx = position à l'écran ; la progression utilise le numéro d'origine de la proposition.
+        if (q && idx < q.options.length) basculer(ordreAffichage(q)[idx]);
       } else if (e.key === "Enter") {
         if (cible?.tagName === "BUTTON" || cible?.tagName === "A") return;
         e.preventDefault();
@@ -189,7 +191,7 @@ function Lecteur() {
     };
     window.addEventListener("keydown", surTouche);
     return () => window.removeEventListener("keydown", surTouche);
-  }, [basculer, valider, suivant, aller, examen, validee, i]);
+  }, [basculer, valider, suivant, aller, examen, validee, i, q]);
 
   if (session === undefined) return <Chargement texte="Préparation de la session…" />;
   if (session === null)
@@ -350,7 +352,7 @@ function Lecteur() {
 
       {!examen && validee && note < 1 && (
         <p className="sr-only" role="status">
-          Réponse incomplète : {nombre(note, 2)} sur 1. Bonnes réponses : {q.correctes.map(lettre).join(", ")}.
+          Réponse incomplète : {nombre(note, 2)} sur 1. Bonnes réponses : {positionsBonnes(q).map(lettre).join(", ")}.
         </p>
       )}
     </div>

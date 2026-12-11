@@ -1,6 +1,7 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import type { Qcm } from "../../lib/types";
 import { lettre, nombre } from "../../lib/format";
+import { ordreAffichage, positionsBonnes } from "../../lib/melange";
 import { mdEnLigne } from "../../lib/markdown";
 import { lienSignalement } from "../../lib/signaler";
 import { eclatGelules } from "../../lib/effets";
@@ -59,6 +60,10 @@ function formuleNote(q: Qcm, cochees: number[], note: number) {
 export default function QuestionQcm({ q, cochees, onBasculer, corrige = false, note, numero, total, titreCours, fil, sansSignaler, anime = false }: Props) {
   const nomGroupe = `q-${q.id}`;
   const correctes = new Set(q.correctes);
+  // Ordre d'affichage (mélangé) : `i` ci-dessous reste le numéro d'origine de la proposition,
+  // `position` est sa place à l'écran. La progression n'enregistre que les numéros d'origine.
+  const ordre = useMemo(() => ordreAffichage(q), [q]);
+  const lettresBonnes = useMemo(() => positionsBonnes(q).map((p) => lettre(p).toLowerCase()), [q]);
   const noteRef = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
@@ -88,7 +93,8 @@ export default function QuestionQcm({ q, cochees, onBasculer, corrige = false, n
           {q.type === "unique" ? "Cochez la proposition correcte" : "Cochez la ou les proposition(s) correcte(s)"}
         </p>
         <ul className="flex flex-col gap-2.5">
-          {q.options.map((opt, i) => {
+          {ordre.map((i, position) => {
+            const opt = q.options[i];
             const coche = cochees.includes(i);
             const juste = correctes.has(i);
             let etat = "";
@@ -110,7 +116,7 @@ export default function QuestionQcm({ q, cochees, onBasculer, corrige = false, n
                     onChange={() => onBasculer?.(i)}
                   />
                   <span className="touche" aria-hidden="true">
-                    {lettre(i).toLowerCase()}
+                    {lettre(position).toLowerCase()}
                   </span>
                   <span className="flex-1 pt-0.5" dangerouslySetInnerHTML={{ __html: mdEnLigne(opt) }} />
                   {etiquette && (
@@ -139,7 +145,7 @@ export default function QuestionQcm({ q, cochees, onBasculer, corrige = false, n
             </h3>
             <p className="texte-riche mt-1.5" dangerouslySetInnerHTML={{ __html: mdEnLigne(q.explication) }} />
             <p className="mt-1 text-sm text-ink-muted">
-              Bonne(s) réponse(s) : <strong className="text-ink">{q.correctes.map((c) => lettre(c).toLowerCase()).join(", ")}</strong>
+              Bonne(s) réponse(s) : <strong className="text-ink">{lettresBonnes.join(", ")}</strong>
             </p>
             <div className="source mt-3 flex flex-wrap items-center justify-between gap-2 pt-3 text-sm">
               <span className="font-semibold text-primary-ink">
